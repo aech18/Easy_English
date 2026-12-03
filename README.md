@@ -32,3 +32,5 @@ npm run audio:generate
 2. Registra la nueva unidad en `src/data/units/index.ts` dentro del arreglo `UNITS`.
 3. Ejecuta `npm run audio:generate` para sintetizar únicamente los nuevos términos, verbos y oraciones en `public/audio/`.
 4. Ejecuta `npm run build` para desplegar en Vercel o GitHub Pages.
+
+Despliegue en Vercel: https://easyenglish-ivory.vercel.app
