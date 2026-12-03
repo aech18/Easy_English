@@ -1,0 +1,5102 @@
+{
+  "a": {
+    "rate": "-15%",
+    "text": "A.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "a-few-few": {
+    "rate": "-15%",
+    "text": "A few, Few",
+    "voice": "en-US-AndrewNeural"
+  },
+  "a-little-little": {
+    "rate": "-15%",
+    "text": "A little, Little",
+    "voice": "en-US-AndrewNeural"
+  },
+  "a-lot-of": {
+    "rate": "-15%",
+    "text": "A lot of",
+    "voice": "en-US-AndrewNeural"
+  },
+  "accept": {
+    "rate": "-15%",
+    "text": "Accept",
+    "voice": "en-US-AndrewNeural"
+  },
+  "accept-accepted": {
+    "rate": "-15%",
+    "text": "Accept. Accepted.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "accepted": {
+    "rate": "-15%",
+    "text": "Accepted",
+    "voice": "en-US-AndrewNeural"
+  },
+  "after-working-at-the-company-for-thirty-years-he-finally-retired-last-year": {
+    "rate": "-15%",
+    "text": "After working at the company for thirty years, he finally retired last year.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "always": {
+    "rate": "-15%",
+    "text": "Always",
+    "voice": "en-US-AndrewNeural"
+  },
+  "angry": {
+    "rate": "-15%",
+    "text": "Angry",
+    "voice": "en-US-AndrewNeural"
+  },
+  "answer": {
+    "rate": "-15%",
+    "text": "Answer",
+    "voice": "en-US-AndrewNeural"
+  },
+  "answer-answered": {
+    "rate": "-15%",
+    "text": "Answer. Answered.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "answered": {
+    "rate": "-15%",
+    "text": "Answered",
+    "voice": "en-US-AndrewNeural"
+  },
+  "any": {
+    "rate": "-15%",
+    "text": "Any",
+    "voice": "en-US-AndrewNeural"
+  },
+  "are-you-listening-to-music-at-the-moment": {
+    "rate": "-15%",
+    "text": "Are you listening to music at the moment?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "are-you-listening-to-music-now": {
+    "rate": "-15%",
+    "text": "Are you listening to music now?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "are-you-ready-for-the-class": {
+    "rate": "-15%",
+    "text": "Are you ready for the class?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "arise": {
+    "rate": "-15%",
+    "text": "Arise",
+    "voice": "en-US-AndrewNeural"
+  },
+  "arise-arose-arisen": {
+    "rate": "-15%",
+    "text": "Arise. Arose. Arisen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "arisen": {
+    "rate": "-15%",
+    "text": "Arisen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "arose": {
+    "rate": "-15%",
+    "text": "Arose",
+    "voice": "en-US-AndrewNeural"
+  },
+  "arrive": {
+    "rate": "-15%",
+    "text": "Arrive",
+    "voice": "en-US-AndrewNeural"
+  },
+  "arrive-arrived": {
+    "rate": "-15%",
+    "text": "Arrive. Arrived.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "arrived": {
+    "rate": "-15%",
+    "text": "Arrived",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ask": {
+    "rate": "-15%",
+    "text": "Ask",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ask-asked": {
+    "rate": "-15%",
+    "text": "Ask. Asked.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "asked": {
+    "rate": "-15%",
+    "text": "Asked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "at": {
+    "rate": "-15%",
+    "text": "At",
+    "voice": "en-US-AndrewNeural"
+  },
+  "at-8-o-clock-at-night-at-home": {
+    "rate": "-15%",
+    "text": "at 8 o'clock, at night, at home",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ate": {
+    "rate": "-15%",
+    "text": "Ate",
+    "voice": "en-US-AndrewNeural"
+  },
+  "aunt": {
+    "rate": "-15%",
+    "text": "Aunt",
+    "voice": "en-US-AndrewNeural"
+  },
+  "awake": {
+    "rate": "-15%",
+    "text": "Awake",
+    "voice": "en-US-AndrewNeural"
+  },
+  "awake-awoke-awoken": {
+    "rate": "-15%",
+    "text": "Awake. Awoke. Awoken.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "awoke": {
+    "rate": "-15%",
+    "text": "Awoke",
+    "voice": "en-US-AndrewNeural"
+  },
+  "awoken": {
+    "rate": "-15%",
+    "text": "Awoken",
+    "voice": "en-US-AndrewNeural"
+  },
+  "b": {
+    "rate": "-15%",
+    "text": "Bee.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "backpack": {
+    "rate": "-15%",
+    "text": "Backpack",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bad": {
+    "rate": "-15%",
+    "text": "Bad",
+    "voice": "en-US-AndrewNeural"
+  },
+  "badly": {
+    "rate": "-15%",
+    "text": "Badly",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bakery": {
+    "rate": "-15%",
+    "text": "Bakery",
+    "voice": "en-US-AndrewNeural"
+  },
+  "be": {
+    "rate": "-15%",
+    "text": "Be",
+    "voice": "en-US-AndrewNeural"
+  },
+  "be-was-were-been": {
+    "rate": "-15%",
+    "text": "Be. Was, Were. Been.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bear": {
+    "rate": "-15%",
+    "text": "Bear",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bear-bore-borne-born": {
+    "rate": "-15%",
+    "text": "Bear. Bore. Borne, Born.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "beat": {
+    "rate": "-15%",
+    "text": "Beat",
+    "voice": "en-US-AndrewNeural"
+  },
+  "beat-beat-beaten": {
+    "rate": "-15%",
+    "text": "Beat. Beat. Beaten.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "beaten": {
+    "rate": "-15%",
+    "text": "Beaten",
+    "voice": "en-US-AndrewNeural"
+  },
+  "beautiful": {
+    "rate": "-15%",
+    "text": "Beautiful",
+    "voice": "en-US-AndrewNeural"
+  },
+  "became": {
+    "rate": "-15%",
+    "text": "Became",
+    "voice": "en-US-AndrewNeural"
+  },
+  "become": {
+    "rate": "-15%",
+    "text": "Become",
+    "voice": "en-US-AndrewNeural"
+  },
+  "become-became-become": {
+    "rate": "-15%",
+    "text": "Become. Became. Become.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "been": {
+    "rate": "-15%",
+    "text": "Been",
+    "voice": "en-US-AndrewNeural"
+  },
+  "began": {
+    "rate": "-15%",
+    "text": "Began",
+    "voice": "en-US-AndrewNeural"
+  },
+  "begin": {
+    "rate": "-15%",
+    "text": "Begin",
+    "voice": "en-US-AndrewNeural"
+  },
+  "begin-began-begun": {
+    "rate": "-15%",
+    "text": "Begin. Began. Begun.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "begun": {
+    "rate": "-15%",
+    "text": "Begun",
+    "voice": "en-US-AndrewNeural"
+  },
+  "belong": {
+    "rate": "-15%",
+    "text": "Belong",
+    "voice": "en-US-AndrewNeural"
+  },
+  "belong-belonged": {
+    "rate": "-15%",
+    "text": "Belong. Belonged.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "belonged": {
+    "rate": "-15%",
+    "text": "Belonged",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bend": {
+    "rate": "-15%",
+    "text": "Bend",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bend-bent-bent": {
+    "rate": "-15%",
+    "text": "Bend. Bent. Bent.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bent": {
+    "rate": "-15%",
+    "text": "Bent",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bet": {
+    "rate": "-15%",
+    "text": "Bet",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bet-bet-bet": {
+    "rate": "-15%",
+    "text": "Bet. Bet. Bet.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bid": {
+    "rate": "-15%",
+    "text": "Bid",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bid-bid-bid": {
+    "rate": "-15%",
+    "text": "Bid. Bid. Bid.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "big": {
+    "rate": "-15%",
+    "text": "Big",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bind": {
+    "rate": "-15%",
+    "text": "Bind",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bind-bound-bound": {
+    "rate": "-15%",
+    "text": "Bind. Bound. Bound.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bit": {
+    "rate": "-15%",
+    "text": "Bit",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bite": {
+    "rate": "-15%",
+    "text": "Bite",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bite-bit-bitten": {
+    "rate": "-15%",
+    "text": "Bite. Bit. Bitten.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bitten": {
+    "rate": "-15%",
+    "text": "Bitten",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bled": {
+    "rate": "-15%",
+    "text": "Bled",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bleed": {
+    "rate": "-15%",
+    "text": "Bleed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bleed-bled-bled": {
+    "rate": "-15%",
+    "text": "Bleed. Bled. Bled.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "blew": {
+    "rate": "-15%",
+    "text": "Blew",
+    "voice": "en-US-AndrewNeural"
+  },
+  "blow": {
+    "rate": "-15%",
+    "text": "Blow",
+    "voice": "en-US-AndrewNeural"
+  },
+  "blow-blew-blown": {
+    "rate": "-15%",
+    "text": "Blow. Blew. Blown.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "blown": {
+    "rate": "-15%",
+    "text": "Blown",
+    "voice": "en-US-AndrewNeural"
+  },
+  "book": {
+    "rate": "-15%",
+    "text": "Book",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bore": {
+    "rate": "-15%",
+    "text": "Bore",
+    "voice": "en-US-AndrewNeural"
+  },
+  "borne-born": {
+    "rate": "-15%",
+    "text": "Borne, Born",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bought": {
+    "rate": "-15%",
+    "text": "Bought",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bound": {
+    "rate": "-15%",
+    "text": "Bound",
+    "voice": "en-US-AndrewNeural"
+  },
+  "break": {
+    "rate": "-15%",
+    "text": "Break",
+    "voice": "en-US-AndrewNeural"
+  },
+  "break-broke-broken": {
+    "rate": "-15%",
+    "text": "Break. Broke. Broken.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "breakfast": {
+    "rate": "-15%",
+    "text": "Breakfast",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bred": {
+    "rate": "-15%",
+    "text": "Bred",
+    "voice": "en-US-AndrewNeural"
+  },
+  "breed": {
+    "rate": "-15%",
+    "text": "Breed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "breed-bred-bred": {
+    "rate": "-15%",
+    "text": "Breed. Bred. Bred.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bring": {
+    "rate": "-15%",
+    "text": "Bring",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bring-brought-brought": {
+    "rate": "-15%",
+    "text": "Bring. Brought. Brought.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "broadcast": {
+    "rate": "-15%",
+    "text": "Broadcast",
+    "voice": "en-US-AndrewNeural"
+  },
+  "broadcast-broadcast-broadcast": {
+    "rate": "-15%",
+    "text": "Broadcast. Broadcast. Broadcast.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "broke": {
+    "rate": "-15%",
+    "text": "Broke",
+    "voice": "en-US-AndrewNeural"
+  },
+  "broken": {
+    "rate": "-15%",
+    "text": "Broken",
+    "voice": "en-US-AndrewNeural"
+  },
+  "brother": {
+    "rate": "-15%",
+    "text": "Brother",
+    "voice": "en-US-AndrewNeural"
+  },
+  "brought": {
+    "rate": "-15%",
+    "text": "Brought",
+    "voice": "en-US-AndrewNeural"
+  },
+  "build": {
+    "rate": "-15%",
+    "text": "Build",
+    "voice": "en-US-AndrewNeural"
+  },
+  "build-built-built": {
+    "rate": "-15%",
+    "text": "Build. Built. Built.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "built": {
+    "rate": "-15%",
+    "text": "Built",
+    "voice": "en-US-AndrewNeural"
+  },
+  "burn": {
+    "rate": "-15%",
+    "text": "Burn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "burn-burnt-burned-burnt-burned": {
+    "rate": "-15%",
+    "text": "Burn. Burnt, Burned. Burnt, Burned.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "burnt-burned": {
+    "rate": "-15%",
+    "text": "Burnt, Burned",
+    "voice": "en-US-AndrewNeural"
+  },
+  "burst": {
+    "rate": "-15%",
+    "text": "Burst",
+    "voice": "en-US-AndrewNeural"
+  },
+  "burst-burst-burst": {
+    "rate": "-15%",
+    "text": "Burst. Burst. Burst.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bus": {
+    "rate": "-15%",
+    "text": "Bus",
+    "voice": "en-US-AndrewNeural"
+  },
+  "buy": {
+    "rate": "-15%",
+    "text": "Buy",
+    "voice": "en-US-AndrewNeural"
+  },
+  "buy-bought-bought": {
+    "rate": "-15%",
+    "text": "Buy. Bought. Bought.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "by-car-by-train-by-plane": {
+    "rate": "-15%",
+    "text": "by car, by train, by plane",
+    "voice": "en-US-AndrewNeural"
+  },
+  "c": {
+    "rate": "-15%",
+    "text": "See.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "call-me-later": {
+    "rate": "-15%",
+    "text": "Call me later.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "came": {
+    "rate": "-15%",
+    "text": "Came",
+    "voice": "en-US-AndrewNeural"
+  },
+  "car": {
+    "rate": "-15%",
+    "text": "Car",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cast": {
+    "rate": "-15%",
+    "text": "Cast",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cast-cast-cast": {
+    "rate": "-15%",
+    "text": "Cast. Cast. Cast.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "catch": {
+    "rate": "-15%",
+    "text": "Catch",
+    "voice": "en-US-AndrewNeural"
+  },
+  "catch-caught-caught": {
+    "rate": "-15%",
+    "text": "Catch. Caught. Caught.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "caught": {
+    "rate": "-15%",
+    "text": "Caught",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cereal": {
+    "rate": "-15%",
+    "text": "Cereal",
+    "voice": "en-US-AndrewNeural"
+  },
+  "change": {
+    "rate": "-15%",
+    "text": "Change",
+    "voice": "en-US-AndrewNeural"
+  },
+  "change-changed": {
+    "rate": "-15%",
+    "text": "Change. Changed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "changed": {
+    "rate": "-15%",
+    "text": "Changed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "child-children": {
+    "rate": "-15%",
+    "text": "child, children",
+    "voice": "en-US-AndrewNeural"
+  },
+  "children": {
+    "rate": "-15%",
+    "text": "Children",
+    "voice": "en-US-AndrewNeural"
+  },
+  "choose": {
+    "rate": "-15%",
+    "text": "Choose",
+    "voice": "en-US-AndrewNeural"
+  },
+  "choose-chose-chosen": {
+    "rate": "-15%",
+    "text": "Choose. Chose. Chosen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "chose": {
+    "rate": "-15%",
+    "text": "Chose",
+    "voice": "en-US-AndrewNeural"
+  },
+  "chosen": {
+    "rate": "-15%",
+    "text": "Chosen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "classroom": {
+    "rate": "-15%",
+    "text": "Classroom",
+    "voice": "en-US-AndrewNeural"
+  },
+  "clean": {
+    "rate": "-15%",
+    "text": "Clean",
+    "voice": "en-US-AndrewNeural"
+  },
+  "clean-cleaned": {
+    "rate": "-15%",
+    "text": "Clean. Cleaned.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cleaned": {
+    "rate": "-15%",
+    "text": "Cleaned",
+    "voice": "en-US-AndrewNeural"
+  },
+  "climb": {
+    "rate": "-15%",
+    "text": "Climb",
+    "voice": "en-US-AndrewNeural"
+  },
+  "climb-climbed": {
+    "rate": "-15%",
+    "text": "Climb. Climbed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "climbed": {
+    "rate": "-15%",
+    "text": "Climbed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cling": {
+    "rate": "-15%",
+    "text": "Cling",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cling-clung-clung": {
+    "rate": "-15%",
+    "text": "Cling. Clung. Clung.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "close": {
+    "rate": "-15%",
+    "text": "Close",
+    "voice": "en-US-AndrewNeural"
+  },
+  "close-closed": {
+    "rate": "-15%",
+    "text": "Close. Closed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "closed": {
+    "rate": "-15%",
+    "text": "Closed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "clung": {
+    "rate": "-15%",
+    "text": "Clung",
+    "voice": "en-US-AndrewNeural"
+  },
+  "come": {
+    "rate": "-15%",
+    "text": "Come",
+    "voice": "en-US-AndrewNeural"
+  },
+  "come-came-come": {
+    "rate": "-15%",
+    "text": "Come. Came. Come.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "come-with-us-to-the-park": {
+    "rate": "-15%",
+    "text": "Come with us to the park.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "comma": {
+    "rate": "-15%",
+    "text": "Comma",
+    "voice": "en-US-AndrewNeural"
+  },
+  "consider": {
+    "rate": "-15%",
+    "text": "Consider",
+    "voice": "en-US-AndrewNeural"
+  },
+  "consider-considered": {
+    "rate": "-15%",
+    "text": "Consider. Considered.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "considered": {
+    "rate": "-15%",
+    "text": "Considered",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cook": {
+    "rate": "-15%",
+    "text": "Cook",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cook-cooked": {
+    "rate": "-15%",
+    "text": "Cook. Cooked.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cooked": {
+    "rate": "-15%",
+    "text": "Cooked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cost": {
+    "rate": "-15%",
+    "text": "Cost",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cost-cost-cost": {
+    "rate": "-15%",
+    "text": "Cost. Cost. Cost.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "count": {
+    "rate": "-15%",
+    "text": "Count",
+    "voice": "en-US-AndrewNeural"
+  },
+  "count-counted": {
+    "rate": "-15%",
+    "text": "Count. Counted.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "counted": {
+    "rate": "-15%",
+    "text": "Counted",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cousin": {
+    "rate": "-15%",
+    "text": "Cousin",
+    "voice": "en-US-AndrewNeural"
+  },
+  "creep": {
+    "rate": "-15%",
+    "text": "Creep",
+    "voice": "en-US-AndrewNeural"
+  },
+  "creep-crept-crept": {
+    "rate": "-15%",
+    "text": "Creep. Crept. Crept.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "crept": {
+    "rate": "-15%",
+    "text": "Crept",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cut": {
+    "rate": "-15%",
+    "text": "Cut",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cut-cut-cut": {
+    "rate": "-15%",
+    "text": "Cut. Cut. Cut.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "d": {
+    "rate": "-15%",
+    "text": "Dee.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dance": {
+    "rate": "-15%",
+    "text": "Dance",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dance-danced": {
+    "rate": "-15%",
+    "text": "Dance. Danced.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "danced": {
+    "rate": "-15%",
+    "text": "Danced",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dare": {
+    "rate": "-15%",
+    "text": "Dare",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dare-dared": {
+    "rate": "-15%",
+    "text": "Dare. Dared.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dared": {
+    "rate": "-15%",
+    "text": "Dared",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dash": {
+    "rate": "-15%",
+    "text": "Dash",
+    "voice": "en-US-AndrewNeural"
+  },
+  "date": {
+    "rate": "-15%",
+    "text": "Date",
+    "voice": "en-US-AndrewNeural"
+  },
+  "date-dated": {
+    "rate": "-15%",
+    "text": "Date. Dated.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dated": {
+    "rate": "-15%",
+    "text": "Dated",
+    "voice": "en-US-AndrewNeural"
+  },
+  "daughter": {
+    "rate": "-15%",
+    "text": "Daughter",
+    "voice": "en-US-AndrewNeural"
+  },
+  "deal": {
+    "rate": "-15%",
+    "text": "Deal",
+    "voice": "en-US-AndrewNeural"
+  },
+  "deal-dealt-dealt": {
+    "rate": "-15%",
+    "text": "Deal. Dealt. Dealt.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dealt": {
+    "rate": "-15%",
+    "text": "Dealt",
+    "voice": "en-US-AndrewNeural"
+  },
+  "deliver": {
+    "rate": "-15%",
+    "text": "Deliver",
+    "voice": "en-US-AndrewNeural"
+  },
+  "deliver-delivered": {
+    "rate": "-15%",
+    "text": "Deliver. Delivered.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "delivered": {
+    "rate": "-15%",
+    "text": "Delivered",
+    "voice": "en-US-AndrewNeural"
+  },
+  "desk": {
+    "rate": "-15%",
+    "text": "Desk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dictionary": {
+    "rate": "-15%",
+    "text": "Dictionary",
+    "voice": "en-US-AndrewNeural"
+  },
+  "did": {
+    "rate": "-15%",
+    "text": "Did",
+    "voice": "en-US-AndrewNeural"
+  },
+  "did-my-brother-buy-a-new-laptop-last-week": {
+    "rate": "-15%",
+    "text": "Did my brother buy a new laptop last week?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "did-they-finish-their-project-late-yesterday": {
+    "rate": "-15%",
+    "text": "Did they finish their project late yesterday?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "did-you-watch-that-new-documentary-on-tv-last-night": {
+    "rate": "-15%",
+    "text": "Did you watch that new documentary on TV last night?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dig": {
+    "rate": "-15%",
+    "text": "Dig",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dig-dug-dug": {
+    "rate": "-15%",
+    "text": "Dig. Dug. Dug.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dinner": {
+    "rate": "-15%",
+    "text": "Dinner",
+    "voice": "en-US-AndrewNeural"
+  },
+  "do": {
+    "rate": "-15%",
+    "text": "Do",
+    "voice": "en-US-AndrewNeural"
+  },
+  "do-did-done": {
+    "rate": "-15%",
+    "text": "Do. Did. Done.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "don-t-worry-we-still-have-a-little-time-before-the-bus-leaves": {
+    "rate": "-15%",
+    "text": "Don't worry, we still have a little time before the bus leaves.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "done": {
+    "rate": "-15%",
+    "text": "Done",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dot": {
+    "rate": "-15%",
+    "text": "Dot",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drank": {
+    "rate": "-15%",
+    "text": "Drank",
+    "voice": "en-US-AndrewNeural"
+  },
+  "draw": {
+    "rate": "-15%",
+    "text": "Draw",
+    "voice": "en-US-AndrewNeural"
+  },
+  "draw-drew-drawn": {
+    "rate": "-15%",
+    "text": "Draw. Drew. Drawn.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drawn": {
+    "rate": "-15%",
+    "text": "Drawn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dream": {
+    "rate": "-15%",
+    "text": "Dream",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dream-dreamt-dreamed-dreamt-dreamed": {
+    "rate": "-15%",
+    "text": "Dream. Dreamt, Dreamed. Dreamt, Dreamed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dreamt-dreamed": {
+    "rate": "-15%",
+    "text": "Dreamt, Dreamed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dress": {
+    "rate": "-15%",
+    "text": "Dress",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dress-dressed": {
+    "rate": "-15%",
+    "text": "Dress. Dressed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dressed": {
+    "rate": "-15%",
+    "text": "Dressed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drew": {
+    "rate": "-15%",
+    "text": "Drew",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drink": {
+    "rate": "-15%",
+    "text": "Drink",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drink-drank-drunk": {
+    "rate": "-15%",
+    "text": "Drink. Drank. Drunk.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drive": {
+    "rate": "-15%",
+    "text": "Drive",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drive-drove-driven": {
+    "rate": "-15%",
+    "text": "Drive. Drove. Driven.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "driven": {
+    "rate": "-15%",
+    "text": "Driven",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drove": {
+    "rate": "-15%",
+    "text": "Drove",
+    "voice": "en-US-AndrewNeural"
+  },
+  "drunk": {
+    "rate": "-15%",
+    "text": "Drunk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "dug": {
+    "rate": "-15%",
+    "text": "Dug",
+    "voice": "en-US-AndrewNeural"
+  },
+  "e": {
+    "rate": "-15%",
+    "text": "Ee.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "eat": {
+    "rate": "-15%",
+    "text": "Eat",
+    "voice": "en-US-AndrewNeural"
+  },
+  "eat-ate-eaten": {
+    "rate": "-15%",
+    "text": "Eat. Ate. Eaten.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "eaten": {
+    "rate": "-15%",
+    "text": "Eaten",
+    "voice": "en-US-AndrewNeural"
+  },
+  "end": {
+    "rate": "-15%",
+    "text": "End",
+    "voice": "en-US-AndrewNeural"
+  },
+  "end-ended": {
+    "rate": "-15%",
+    "text": "End. Ended.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ended": {
+    "rate": "-15%",
+    "text": "Ended",
+    "voice": "en-US-AndrewNeural"
+  },
+  "enjoy": {
+    "rate": "-15%",
+    "text": "Enjoy",
+    "voice": "en-US-AndrewNeural"
+  },
+  "enjoy-enjoyed": {
+    "rate": "-15%",
+    "text": "Enjoy. Enjoyed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "enjoy-yourselves-at-the-party": {
+    "rate": "-15%",
+    "text": "Enjoy yourselves at the party!",
+    "voice": "en-US-AndrewNeural"
+  },
+  "enjoyed": {
+    "rate": "-15%",
+    "text": "Enjoyed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "erase": {
+    "rate": "-15%",
+    "text": "Erase",
+    "voice": "en-US-AndrewNeural"
+  },
+  "erase-erased": {
+    "rate": "-15%",
+    "text": "Erase. Erased.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "erased": {
+    "rate": "-15%",
+    "text": "Erased",
+    "voice": "en-US-AndrewNeural"
+  },
+  "expect": {
+    "rate": "-15%",
+    "text": "Expect",
+    "voice": "en-US-AndrewNeural"
+  },
+  "expect-expected": {
+    "rate": "-15%",
+    "text": "Expect. Expected.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "expected": {
+    "rate": "-15%",
+    "text": "Expected",
+    "voice": "en-US-AndrewNeural"
+  },
+  "f": {
+    "rate": "-15%",
+    "text": "Ef.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fall": {
+    "rate": "-15%",
+    "text": "Fall",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fall-fell-fallen": {
+    "rate": "-15%",
+    "text": "Fall. Fell. Fallen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fallen": {
+    "rate": "-15%",
+    "text": "Fallen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fast": {
+    "rate": "-15%",
+    "text": "Fast",
+    "voice": "en-US-AndrewNeural"
+  },
+  "father": {
+    "rate": "-15%",
+    "text": "Father",
+    "voice": "en-US-AndrewNeural"
+  },
+  "father-dad": {
+    "rate": "-15%",
+    "text": "Father (Dad)",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fed": {
+    "rate": "-15%",
+    "text": "Fed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "feed": {
+    "rate": "-15%",
+    "text": "Feed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "feed-fed-fed": {
+    "rate": "-15%",
+    "text": "Feed. Fed. Fed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "feel": {
+    "rate": "-15%",
+    "text": "Feel",
+    "voice": "en-US-AndrewNeural"
+  },
+  "feel-felt-felt": {
+    "rate": "-15%",
+    "text": "Feel. Felt. Felt.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fell": {
+    "rate": "-15%",
+    "text": "Fell",
+    "voice": "en-US-AndrewNeural"
+  },
+  "felt": {
+    "rate": "-15%",
+    "text": "Felt",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fight": {
+    "rate": "-15%",
+    "text": "Fight",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fight-fought-fought": {
+    "rate": "-15%",
+    "text": "Fight. Fought. Fought.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fill": {
+    "rate": "-15%",
+    "text": "Fill",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fill-filled": {
+    "rate": "-15%",
+    "text": "Fill. Filled.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "filled": {
+    "rate": "-15%",
+    "text": "Filled",
+    "voice": "en-US-AndrewNeural"
+  },
+  "find": {
+    "rate": "-15%",
+    "text": "Find",
+    "voice": "en-US-AndrewNeural"
+  },
+  "find-found-found": {
+    "rate": "-15%",
+    "text": "Find. Found. Found.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "finish": {
+    "rate": "-15%",
+    "text": "Finish",
+    "voice": "en-US-AndrewNeural"
+  },
+  "finish-finished": {
+    "rate": "-15%",
+    "text": "Finish. Finished.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "finish-your-projects-before-friday": {
+    "rate": "-15%",
+    "text": "Finish your projects before Friday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "finished": {
+    "rate": "-15%",
+    "text": "Finished",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fled": {
+    "rate": "-15%",
+    "text": "Fled",
+    "voice": "en-US-AndrewNeural"
+  },
+  "flee": {
+    "rate": "-15%",
+    "text": "Flee",
+    "voice": "en-US-AndrewNeural"
+  },
+  "flee-fled-fled": {
+    "rate": "-15%",
+    "text": "Flee. Fled. Fled.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "flew": {
+    "rate": "-15%",
+    "text": "Flew",
+    "voice": "en-US-AndrewNeural"
+  },
+  "flown": {
+    "rate": "-15%",
+    "text": "Flown",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fly": {
+    "rate": "-15%",
+    "text": "Fly",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fly-flew-flown": {
+    "rate": "-15%",
+    "text": "Fly. Flew. Flown.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "follow": {
+    "rate": "-15%",
+    "text": "Follow",
+    "voice": "en-US-AndrewNeural"
+  },
+  "follow-followed": {
+    "rate": "-15%",
+    "text": "Follow. Followed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "followed": {
+    "rate": "-15%",
+    "text": "Followed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "for-two-hours-for-breakfast": {
+    "rate": "-15%",
+    "text": "for two hours, for breakfast",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forbade": {
+    "rate": "-15%",
+    "text": "Forbade",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forbid": {
+    "rate": "-15%",
+    "text": "Forbid",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forbid-forbade-forbidden": {
+    "rate": "-15%",
+    "text": "Forbid. Forbade. Forbidden.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forbidden": {
+    "rate": "-15%",
+    "text": "Forbidden",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forgave": {
+    "rate": "-15%",
+    "text": "Forgave",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forget": {
+    "rate": "-15%",
+    "text": "Forget",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forget-forgot-forgotten": {
+    "rate": "-15%",
+    "text": "Forget. Forgot. Forgotten.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forgive": {
+    "rate": "-15%",
+    "text": "Forgive",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forgive-forgave-forgiven": {
+    "rate": "-15%",
+    "text": "Forgive. Forgave. Forgiven.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forgiven": {
+    "rate": "-15%",
+    "text": "Forgiven",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forgot": {
+    "rate": "-15%",
+    "text": "Forgot",
+    "voice": "en-US-AndrewNeural"
+  },
+  "forgotten": {
+    "rate": "-15%",
+    "text": "Forgotten",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fought": {
+    "rate": "-15%",
+    "text": "Fought",
+    "voice": "en-US-AndrewNeural"
+  },
+  "found": {
+    "rate": "-15%",
+    "text": "Found",
+    "voice": "en-US-AndrewNeural"
+  },
+  "freeze": {
+    "rate": "-15%",
+    "text": "Freeze",
+    "voice": "en-US-AndrewNeural"
+  },
+  "freeze-froze-frozen": {
+    "rate": "-15%",
+    "text": "Freeze. Froze. Frozen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "froze": {
+    "rate": "-15%",
+    "text": "Froze",
+    "voice": "en-US-AndrewNeural"
+  },
+  "frozen": {
+    "rate": "-15%",
+    "text": "Frozen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "g": {
+    "rate": "-15%",
+    "text": "Gee.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "gave": {
+    "rate": "-15%",
+    "text": "Gave",
+    "voice": "en-US-AndrewNeural"
+  },
+  "get": {
+    "rate": "-15%",
+    "text": "Get",
+    "voice": "en-US-AndrewNeural"
+  },
+  "get-got-got-gotten": {
+    "rate": "-15%",
+    "text": "Get. Got. Got, Gotten.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "give": {
+    "rate": "-15%",
+    "text": "Give",
+    "voice": "en-US-AndrewNeural"
+  },
+  "give-gave-given": {
+    "rate": "-15%",
+    "text": "Give. Gave. Given.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "given": {
+    "rate": "-15%",
+    "text": "Given",
+    "voice": "en-US-AndrewNeural"
+  },
+  "go": {
+    "rate": "-15%",
+    "text": "Go",
+    "voice": "en-US-AndrewNeural"
+  },
+  "go-went-gone": {
+    "rate": "-15%",
+    "text": "Go. Went. Gone.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "gone": {
+    "rate": "-15%",
+    "text": "Gone",
+    "voice": "en-US-AndrewNeural"
+  },
+  "good": {
+    "rate": "-15%",
+    "text": "Good",
+    "voice": "en-US-AndrewNeural"
+  },
+  "good-well": {
+    "rate": "-15%",
+    "text": "good, well",
+    "voice": "en-US-AndrewNeural"
+  },
+  "got": {
+    "rate": "-15%",
+    "text": "Got",
+    "voice": "en-US-AndrewNeural"
+  },
+  "got-gotten": {
+    "rate": "-15%",
+    "text": "Got, Gotten",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grandchildren": {
+    "rate": "-15%",
+    "text": "Grandchildren",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grandfather": {
+    "rate": "-15%",
+    "text": "Grandfather",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grandfather-grandpa": {
+    "rate": "-15%",
+    "text": "Grandfather (Grandpa)",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grandmother": {
+    "rate": "-15%",
+    "text": "Grandmother",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grandmother-grandma": {
+    "rate": "-15%",
+    "text": "Grandmother (Grandma)",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grew": {
+    "rate": "-15%",
+    "text": "Grew",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grind": {
+    "rate": "-15%",
+    "text": "Grind",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grind-ground-ground": {
+    "rate": "-15%",
+    "text": "Grind. Ground. Ground.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ground": {
+    "rate": "-15%",
+    "text": "Ground",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grow": {
+    "rate": "-15%",
+    "text": "Grow",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grow-grew-grown": {
+    "rate": "-15%",
+    "text": "Grow. Grew. Grown.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "grown": {
+    "rate": "-15%",
+    "text": "Grown",
+    "voice": "en-US-AndrewNeural"
+  },
+  "h": {
+    "rate": "-15%",
+    "text": "Aitch.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "had": {
+    "rate": "-15%",
+    "text": "Had",
+    "voice": "en-US-AndrewNeural"
+  },
+  "half-past": {
+    "rate": "-15%",
+    "text": "Half past",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hang": {
+    "rate": "-15%",
+    "text": "Hang",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hang-hung-hung": {
+    "rate": "-15%",
+    "text": "Hang. Hung. Hung.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "happy": {
+    "rate": "-15%",
+    "text": "Happy",
+    "voice": "en-US-AndrewNeural"
+  },
+  "have": {
+    "rate": "-15%",
+    "text": "Have",
+    "voice": "en-US-AndrewNeural"
+  },
+  "have-had-had": {
+    "rate": "-15%",
+    "text": "Have. Had. Had.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he": {
+    "rate": "-15%",
+    "text": "He",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-didn-t-like-spinach-when-he-was-a-child": {
+    "rate": "-15%",
+    "text": "He didn't like spinach when he was a child.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-doesn-t-like-early-mornings": {
+    "rate": "-15%",
+    "text": "He doesn't like early mornings.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-got-his-first-job-right-after-he-finished-school": {
+    "rate": "-15%",
+    "text": "He got his first job right after he finished school.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-has-few-friends-here-so-he-often-feels-lonely": {
+    "rate": "-15%",
+    "text": "He has few friends here, so he often feels lonely.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-him-his-his-himself": {
+    "rate": "-15%",
+    "text": "He. him. his. his. himself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-is-not-isn-t-running-in-the-park-now": {
+    "rate": "-15%",
+    "text": "He is not (isn't) running in the park now.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-is-not-running-in-the-park-now": {
+    "rate": "-15%",
+    "text": "He is not running in the park now.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-made-breakfast-himself": {
+    "rate": "-15%",
+    "text": "He made breakfast himself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-runs-fast": {
+    "rate": "-15%",
+    "text": "He runs fast.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-runs-fast-in-the-park-every-morning": {
+    "rate": "-15%",
+    "text": "He runs fast in the park every morning.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-sings-very-well": {
+    "rate": "-15%",
+    "text": "He sings very well.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "he-studies-english": {
+    "rate": "-15%",
+    "text": "He studies English.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hear": {
+    "rate": "-15%",
+    "text": "Hear",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hear-heard-heard": {
+    "rate": "-15%",
+    "text": "Hear. Heard. Heard.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "heard": {
+    "rate": "-15%",
+    "text": "Heard",
+    "voice": "en-US-AndrewNeural"
+  },
+  "held": {
+    "rate": "-15%",
+    "text": "Held",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hello-i-am-a-student-at-the-international-language-institute-i-a-65113b64": {
+    "rate": "-15%",
+    "text": "Hello! I am a student at the International Language Institute. I am from Brazil, but now I live in London. I speak Portuguese and a little English. In my backpack, I have a notebook, two pens, and an English dictionary. I am happy to meet my classmates!",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hello-my-name-is-marco-i-am-from-italy-my-best-friends-are-anna-82d25619": {
+    "rate": "-15%",
+    "text": "Hello! My name is Marco. I am from Italy. My best friends are Anna and Lucas. We are students at Elm High School. We are not tired today because we are happy to learn!",
+    "voice": "en-US-AndrewNeural"
+  },
+  "help": {
+    "rate": "-15%",
+    "text": "Help",
+    "voice": "en-US-AndrewNeural"
+  },
+  "help-helped": {
+    "rate": "-15%",
+    "text": "Help. Helped.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "helped": {
+    "rate": "-15%",
+    "text": "Helped",
+    "voice": "en-US-AndrewNeural"
+  },
+  "her": {
+    "rate": "-15%",
+    "text": "her",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hers": {
+    "rate": "-15%",
+    "text": "hers",
+    "voice": "en-US-AndrewNeural"
+  },
+  "herself": {
+    "rate": "-15%",
+    "text": "herself",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hi-alex-i-saw-your-post-on-the-online-penfriend-board-and-decide-4c466583": {
+    "rate": "-15%",
+    "text": "Hi Alex, I saw your post on the online penfriend board and decided to write to you right away! My name is Francesca, I'm 24 years old, and I live in Valencia. I work as a language teacher, but in my free time, I love sewing, trying out new recipes, and watching movies with my family. I'm writing to you because I'd love to practice my English with a native speaker and learn more about what everyday life is like in your country. I wonder if you could tell me a bit more about your hobbies? Also...",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hid": {
+    "rate": "-15%",
+    "text": "Hid",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hidden": {
+    "rate": "-15%",
+    "text": "Hidden",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hide": {
+    "rate": "-15%",
+    "text": "Hide",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hide-hid-hidden": {
+    "rate": "-15%",
+    "text": "Hide. Hid. Hidden.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "him": {
+    "rate": "-15%",
+    "text": "him",
+    "voice": "en-US-AndrewNeural"
+  },
+  "himself": {
+    "rate": "-15%",
+    "text": "himself",
+    "voice": "en-US-AndrewNeural"
+  },
+  "his": {
+    "rate": "-15%",
+    "text": "his",
+    "voice": "en-US-AndrewNeural"
+  },
+  "his-brother-bought-a-laptop": {
+    "rate": "-15%",
+    "text": "His brother bought a laptop.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hit": {
+    "rate": "-15%",
+    "text": "Hit",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hit-hit-hit": {
+    "rate": "-15%",
+    "text": "Hit. Hit. Hit.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hold": {
+    "rate": "-15%",
+    "text": "Hold",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hold-held-held": {
+    "rate": "-15%",
+    "text": "Hold. Held. Held.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "house": {
+    "rate": "-15%",
+    "text": "House",
+    "voice": "en-US-AndrewNeural"
+  },
+  "how-many-books-did-you-buy-yesterday": {
+    "rate": "-15%",
+    "text": "How many books did you buy yesterday?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "how-many-brothers-do-you-have": {
+    "rate": "-15%",
+    "text": "How many brothers do you have?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "how-many-students-are-in-the-classroom": {
+    "rate": "-15%",
+    "text": "How many students are in the classroom?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "how-much-money-do-we-need": {
+    "rate": "-15%",
+    "text": "How much money do we need?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hung": {
+    "rate": "-15%",
+    "text": "Hung",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hurried": {
+    "rate": "-15%",
+    "text": "Hurried",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hurry": {
+    "rate": "-15%",
+    "text": "Hurry",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hurry-hurried": {
+    "rate": "-15%",
+    "text": "Hurry. Hurried.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hurt": {
+    "rate": "-15%",
+    "text": "Hurt",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hurt-hurt-hurt": {
+    "rate": "-15%",
+    "text": "Hurt. Hurt. Hurt.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "husband": {
+    "rate": "-15%",
+    "text": "Husband",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i": {
+    "rate": "-15%",
+    "text": "Eye.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-am-not-hungry": {
+    "rate": "-15%",
+    "text": "I am not hungry.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-am-not-i-m-not-hungry": {
+    "rate": "-15%",
+    "text": "I am not (I'm not) hungry.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-am-reading-a-book-right-now": {
+    "rate": "-15%",
+    "text": "I am reading a book right now.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-am-ready-for-the-test": {
+    "rate": "-15%",
+    "text": "I am ready for the test.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-don-t-have-any-money": {
+    "rate": "-15%",
+    "text": "I don't have any money.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-don-t-have-any-questions-about-the-homework": {
+    "rate": "-15%",
+    "text": "I don't have any questions about the homework.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-don-t-have-much-time": {
+    "rate": "-15%",
+    "text": "I don't have much time.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-eat-cereal-for-breakfast": {
+    "rate": "-15%",
+    "text": "I eat cereal for breakfast.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-eat-cereal-for-breakfast-i-study-english-for-two-hours": {
+    "rate": "-15%",
+    "text": "I eat cereal for breakfast. I study English for two hours.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-go-to-school-at-8-o-clock": {
+    "rate": "-15%",
+    "text": "I go to school at 8 o'clock.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-go-to-school-at-8-o-clock-i-like-to-read-a-book-at-night": {
+    "rate": "-15%",
+    "text": "I go to school at 8 o'clock. I like to read a book at night.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-have-a-few-close-friends": {
+    "rate": "-15%",
+    "text": "I have a few close friends.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-like-to-read-a-book-at-night": {
+    "rate": "-15%",
+    "text": "I like to read a book at night.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-me-my-mine-myself": {
+    "rate": "-15%",
+    "text": "I. me. my. mine. myself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-saw-them-at-the-station": {
+    "rate": "-15%",
+    "text": "I saw them at the station.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-saw-your-post-on-the-online-penfriend-board-and-decided-to-wri-5562c37e": {
+    "rate": "-15%",
+    "text": "I saw your post on the online penfriend board and decided to write to you right away! My name is Francesca, I'm 24 years old, and I live in Valencia. I work as a language teacher, but in my free time, I love sewing, trying out new recipes, and watching movies with my family. I'm writing to you because I'd love to practice my English with a native speaker and learn more about what everyday life is like in your country. I wonder if you could tell me a bit more about your hobbies? Also...",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-study-english-every-day": {
+    "rate": "-15%",
+    "text": "I study English every day.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-study-english-for-two-hours": {
+    "rate": "-15%",
+    "text": "I study English for two hours.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-taught-myself-how-to-cook": {
+    "rate": "-15%",
+    "text": "I taught myself how to cook.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-will-help-you-tomorrow": {
+    "rate": "-15%",
+    "text": "I will help you tomorrow.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "in-march-in-the-afternoon": {
+    "rate": "-15%",
+    "text": "in March, in the afternoon",
+    "voice": "en-US-AndrewNeural"
+  },
+  "intend": {
+    "rate": "-15%",
+    "text": "Intend",
+    "voice": "en-US-AndrewNeural"
+  },
+  "intend-intended": {
+    "rate": "-15%",
+    "text": "Intend. Intended.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "intended": {
+    "rate": "-15%",
+    "text": "Intended",
+    "voice": "en-US-AndrewNeural"
+  },
+  "is-this-backpack-yours": {
+    "rate": "-15%",
+    "text": "Is this backpack yours?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it": {
+    "rate": "-15%",
+    "text": "It",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-is-a-quarter-past-six": {
+    "rate": "-15%",
+    "text": "It is a quarter past six.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-is-a-quarter-past-six-for-6-15": {
+    "rate": "-15%",
+    "text": "It is a quarter past six for 6:15.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-is-half-past-eight": {
+    "rate": "-15%",
+    "text": "It is half past eight.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-is-on-the-desk": {
+    "rate": "-15%",
+    "text": "It is on the desk.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-it-its-itself": {
+    "rate": "-15%",
+    "text": "It. it. its. itself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-6-30-in-traditional-format-it-s-half-past-six": {
+    "rate": "-15%",
+    "text": "It's 6:30. In traditional format, it's half past six.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-8-45-in-traditional-format-it-s-a-quarter-to-nine": {
+    "rate": "-15%",
+    "text": "It's 8:45. In traditional format, it's a quarter to nine.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-a-quarter-past-seven": {
+    "rate": "-15%",
+    "text": "It's a quarter past seven.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-a-quarter-to-eight": {
+    "rate": "-15%",
+    "text": "It's a quarter to eight.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-a-quarter-to-nine": {
+    "rate": "-15%",
+    "text": "It's a quarter to nine.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-five-past-seven": {
+    "rate": "-15%",
+    "text": "It's five past seven.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-five-to-eight": {
+    "rate": "-15%",
+    "text": "It's five to eight.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-half-past-seven": {
+    "rate": "-15%",
+    "text": "It's half past seven.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-half-past-six": {
+    "rate": "-15%",
+    "text": "It's half past six.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-midnight": {
+    "rate": "-15%",
+    "text": "It's midnight.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-noon-it-s-midday": {
+    "rate": "-15%",
+    "text": "It's noon. It's midday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-seven-fifteen": {
+    "rate": "-15%",
+    "text": "It's seven fifteen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-seven-fifty-five": {
+    "rate": "-15%",
+    "text": "It's seven fifty-five.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-seven-forty": {
+    "rate": "-15%",
+    "text": "It's seven forty.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-seven-forty-five": {
+    "rate": "-15%",
+    "text": "It's seven forty-five.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-seven-o-clock": {
+    "rate": "-15%",
+    "text": "It's seven o'clock.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-seven-oh-five": {
+    "rate": "-15%",
+    "text": "It's seven oh-five.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-seven-thirty": {
+    "rate": "-15%",
+    "text": "It's seven thirty.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-twelve-a-m": {
+    "rate": "-15%",
+    "text": "It's twelve a.m.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-twelve-p-m": {
+    "rate": "-15%",
+    "text": "It's twelve p.m.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "it-s-twenty-to-eight": {
+    "rate": "-15%",
+    "text": "It's twenty to eight.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "its": {
+    "rate": "-15%",
+    "text": "its",
+    "voice": "en-US-AndrewNeural"
+  },
+  "itself": {
+    "rate": "-15%",
+    "text": "itself",
+    "voice": "en-US-AndrewNeural"
+  },
+  "j": {
+    "rate": "-15%",
+    "text": "Jay.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "jump": {
+    "rate": "-15%",
+    "text": "Jump",
+    "voice": "en-US-AndrewNeural"
+  },
+  "jump-jumped": {
+    "rate": "-15%",
+    "text": "Jump. Jumped.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "jumped": {
+    "rate": "-15%",
+    "text": "Jumped",
+    "voice": "en-US-AndrewNeural"
+  },
+  "k": {
+    "rate": "-15%",
+    "text": "Kay.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "keep": {
+    "rate": "-15%",
+    "text": "Keep",
+    "voice": "en-US-AndrewNeural"
+  },
+  "keep-kept-kept": {
+    "rate": "-15%",
+    "text": "Keep. Kept. Kept.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "kept": {
+    "rate": "-15%",
+    "text": "Kept",
+    "voice": "en-US-AndrewNeural"
+  },
+  "kneel": {
+    "rate": "-15%",
+    "text": "Kneel",
+    "voice": "en-US-AndrewNeural"
+  },
+  "kneel-knelt-knelt": {
+    "rate": "-15%",
+    "text": "Kneel. Knelt. Knelt.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "knelt": {
+    "rate": "-15%",
+    "text": "Knelt",
+    "voice": "en-US-AndrewNeural"
+  },
+  "knew": {
+    "rate": "-15%",
+    "text": "Knew",
+    "voice": "en-US-AndrewNeural"
+  },
+  "knit": {
+    "rate": "-15%",
+    "text": "Knit",
+    "voice": "en-US-AndrewNeural"
+  },
+  "knit-knit-knit": {
+    "rate": "-15%",
+    "text": "Knit. Knit. Knit.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "know": {
+    "rate": "-15%",
+    "text": "Know",
+    "voice": "en-US-AndrewNeural"
+  },
+  "know-knew-known": {
+    "rate": "-15%",
+    "text": "Know. Knew. Known.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "known": {
+    "rate": "-15%",
+    "text": "Known",
+    "voice": "en-US-AndrewNeural"
+  },
+  "l": {
+    "rate": "-15%",
+    "text": "El.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "laid": {
+    "rate": "-15%",
+    "text": "Laid",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lain": {
+    "rate": "-15%",
+    "text": "Lain",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lay": {
+    "rate": "-15%",
+    "text": "Lay",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lay-laid-laid": {
+    "rate": "-15%",
+    "text": "Lay. Laid. Laid.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lead": {
+    "rate": "-15%",
+    "text": "Lead",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lead-led-led": {
+    "rate": "-15%",
+    "text": "Lead. Led. Led.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lean": {
+    "rate": "-15%",
+    "text": "Lean",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lean-leant-leant": {
+    "rate": "-15%",
+    "text": "Lean. Leant. Leant.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "leant": {
+    "rate": "-15%",
+    "text": "Leant",
+    "voice": "en-US-AndrewNeural"
+  },
+  "leap": {
+    "rate": "-15%",
+    "text": "Leap",
+    "voice": "en-US-AndrewNeural"
+  },
+  "leap-leapt-leapt": {
+    "rate": "-15%",
+    "text": "Leap. Leapt. Leapt.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "leapt": {
+    "rate": "-15%",
+    "text": "Leapt",
+    "voice": "en-US-AndrewNeural"
+  },
+  "learn": {
+    "rate": "-15%",
+    "text": "Learn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "learn-learned": {
+    "rate": "-15%",
+    "text": "Learn. Learned.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "learn-learnt-learned-learnt-learned": {
+    "rate": "-15%",
+    "text": "Learn. Learnt, Learned. Learnt, Learned.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "learned": {
+    "rate": "-15%",
+    "text": "Learned",
+    "voice": "en-US-AndrewNeural"
+  },
+  "learnt-learned": {
+    "rate": "-15%",
+    "text": "Learnt, Learned",
+    "voice": "en-US-AndrewNeural"
+  },
+  "leave": {
+    "rate": "-15%",
+    "text": "Leave",
+    "voice": "en-US-AndrewNeural"
+  },
+  "leave-left-left": {
+    "rate": "-15%",
+    "text": "Leave. Left. Left.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "led": {
+    "rate": "-15%",
+    "text": "Led",
+    "voice": "en-US-AndrewNeural"
+  },
+  "left": {
+    "rate": "-15%",
+    "text": "Left",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lend": {
+    "rate": "-15%",
+    "text": "Lend",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lend-lent-lent": {
+    "rate": "-15%",
+    "text": "Lend. Lent. Lent.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lent": {
+    "rate": "-15%",
+    "text": "Lent",
+    "voice": "en-US-AndrewNeural"
+  },
+  "let": {
+    "rate": "-15%",
+    "text": "Let",
+    "voice": "en-US-AndrewNeural"
+  },
+  "let-let-let": {
+    "rate": "-15%",
+    "text": "Let. Let. Let.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lie": {
+    "rate": "-15%",
+    "text": "Lie",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lie-lay-lain": {
+    "rate": "-15%",
+    "text": "Lie. Lay. Lain.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "light": {
+    "rate": "-15%",
+    "text": "Light",
+    "voice": "en-US-AndrewNeural"
+  },
+  "light-lit-lit": {
+    "rate": "-15%",
+    "text": "Light. Lit. Lit.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "like": {
+    "rate": "-15%",
+    "text": "Like",
+    "voice": "en-US-AndrewNeural"
+  },
+  "like-liked": {
+    "rate": "-15%",
+    "text": "Like. Liked.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "liked": {
+    "rate": "-15%",
+    "text": "Liked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "listen": {
+    "rate": "-15%",
+    "text": "Listen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "listen-listened": {
+    "rate": "-15%",
+    "text": "Listen. Listened.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "listened": {
+    "rate": "-15%",
+    "text": "Listened",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lit": {
+    "rate": "-15%",
+    "text": "Lit",
+    "voice": "en-US-AndrewNeural"
+  },
+  "live": {
+    "rate": "-15%",
+    "text": "Live",
+    "voice": "en-US-AndrewNeural"
+  },
+  "live-lived": {
+    "rate": "-15%",
+    "text": "Live. Lived.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lived": {
+    "rate": "-15%",
+    "text": "Lived",
+    "voice": "en-US-AndrewNeural"
+  },
+  "look": {
+    "rate": "-15%",
+    "text": "Look",
+    "voice": "en-US-AndrewNeural"
+  },
+  "look-looked": {
+    "rate": "-15%",
+    "text": "Look. Looked.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "looked": {
+    "rate": "-15%",
+    "text": "Looked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lose": {
+    "rate": "-15%",
+    "text": "Lose",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lose-lost-lost": {
+    "rate": "-15%",
+    "text": "Lose. Lost. Lost.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lost": {
+    "rate": "-15%",
+    "text": "Lost",
+    "voice": "en-US-AndrewNeural"
+  },
+  "love": {
+    "rate": "-15%",
+    "text": "Love",
+    "voice": "en-US-AndrewNeural"
+  },
+  "love-loved": {
+    "rate": "-15%",
+    "text": "Love. Loved.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "loved": {
+    "rate": "-15%",
+    "text": "Loved",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lunch": {
+    "rate": "-15%",
+    "text": "Lunch",
+    "voice": "en-US-AndrewNeural"
+  },
+  "m": {
+    "rate": "-15%",
+    "text": "Em.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "made": {
+    "rate": "-15%",
+    "text": "Made",
+    "voice": "en-US-AndrewNeural"
+  },
+  "make": {
+    "rate": "-15%",
+    "text": "Make",
+    "voice": "en-US-AndrewNeural"
+  },
+  "make-made-made": {
+    "rate": "-15%",
+    "text": "Make. Made. Made.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "many": {
+    "rate": "-15%",
+    "text": "Many",
+    "voice": "en-US-AndrewNeural"
+  },
+  "me": {
+    "rate": "-15%",
+    "text": "me",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mean": {
+    "rate": "-15%",
+    "text": "Mean",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mean-meant-meant": {
+    "rate": "-15%",
+    "text": "Mean. Meant. Meant.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "meant": {
+    "rate": "-15%",
+    "text": "Meant",
+    "voice": "en-US-AndrewNeural"
+  },
+  "meet": {
+    "rate": "-15%",
+    "text": "Meet",
+    "voice": "en-US-AndrewNeural"
+  },
+  "meet-met-met": {
+    "rate": "-15%",
+    "text": "Meet. Met. Met.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "met": {
+    "rate": "-15%",
+    "text": "Met",
+    "voice": "en-US-AndrewNeural"
+  },
+  "midnight": {
+    "rate": "-15%",
+    "text": "Midnight",
+    "voice": "en-US-AndrewNeural"
+  },
+  "milk": {
+    "rate": "-15%",
+    "text": "Milk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mine": {
+    "rate": "-15%",
+    "text": "mine",
+    "voice": "en-US-AndrewNeural"
+  },
+  "miss": {
+    "rate": "-15%",
+    "text": "Miss",
+    "voice": "en-US-AndrewNeural"
+  },
+  "miss-missed": {
+    "rate": "-15%",
+    "text": "Miss. Missed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "missed": {
+    "rate": "-15%",
+    "text": "Missed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mistake": {
+    "rate": "-15%",
+    "text": "Mistake",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mistake-mistook-mistaken": {
+    "rate": "-15%",
+    "text": "Mistake. Mistook. Mistaken.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mistaken": {
+    "rate": "-15%",
+    "text": "Mistaken",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mistook": {
+    "rate": "-15%",
+    "text": "Mistook",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mother": {
+    "rate": "-15%",
+    "text": "Mother",
+    "voice": "en-US-AndrewNeural"
+  },
+  "mother-mom": {
+    "rate": "-15%",
+    "text": "Mother (Mom)",
+    "voice": "en-US-AndrewNeural"
+  },
+  "much": {
+    "rate": "-15%",
+    "text": "Much",
+    "voice": "en-US-AndrewNeural"
+  },
+  "my": {
+    "rate": "-15%",
+    "text": "my",
+    "voice": "en-US-AndrewNeural"
+  },
+  "my-birthday-is-in-march": {
+    "rate": "-15%",
+    "text": "My birthday is in March.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "my-birthday-is-in-march-we-play-football-in-the-afternoon": {
+    "rate": "-15%",
+    "text": "My birthday is in March. We play football in the afternoon.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "my-brother-bought-a-new-laptop-last-week": {
+    "rate": "-15%",
+    "text": "My brother bought a new laptop last week.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "my-brother-didn-t-buy-a-new-laptop-last-week": {
+    "rate": "-15%",
+    "text": "My brother didn't buy a new laptop last week.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "my-brother-is-a-doctor": {
+    "rate": "-15%",
+    "text": "My brother is a doctor.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "my-brother-is-at-home": {
+    "rate": "-15%",
+    "text": "My brother is at home.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "myself": {
+    "rate": "-15%",
+    "text": "myself",
+    "voice": "en-US-AndrewNeural"
+  },
+  "n": {
+    "rate": "-15%",
+    "text": "En.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "name": {
+    "rate": "-15%",
+    "text": "Name",
+    "voice": "en-US-AndrewNeural"
+  },
+  "name-named": {
+    "rate": "-15%",
+    "text": "Name. Named.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "named": {
+    "rate": "-15%",
+    "text": "Named",
+    "voice": "en-US-AndrewNeural"
+  },
+  "need": {
+    "rate": "-15%",
+    "text": "Need",
+    "voice": "en-US-AndrewNeural"
+  },
+  "need-needed": {
+    "rate": "-15%",
+    "text": "Need. Needed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "needed": {
+    "rate": "-15%",
+    "text": "Needed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "nephew": {
+    "rate": "-15%",
+    "text": "Nephew",
+    "voice": "en-US-AndrewNeural"
+  },
+  "never": {
+    "rate": "-15%",
+    "text": "Never",
+    "voice": "en-US-AndrewNeural"
+  },
+  "niece": {
+    "rate": "-15%",
+    "text": "Niece",
+    "voice": "en-US-AndrewNeural"
+  },
+  "noon-midday": {
+    "rate": "-15%",
+    "text": "Noon, Midday",
+    "voice": "en-US-AndrewNeural"
+  },
+  "notebook": {
+    "rate": "-15%",
+    "text": "Notebook",
+    "voice": "en-US-AndrewNeural"
+  },
+  "o": {
+    "rate": "-15%",
+    "text": "Oh.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "o-clock": {
+    "rate": "-15%",
+    "text": "O'clock",
+    "voice": "en-US-AndrewNeural"
+  },
+  "on-sunday-on-christmas-day": {
+    "rate": "-15%",
+    "text": "on Sunday, on Christmas Day",
+    "voice": "en-US-AndrewNeural"
+  },
+  "open": {
+    "rate": "-15%",
+    "text": "Open",
+    "voice": "en-US-AndrewNeural"
+  },
+  "open-opened": {
+    "rate": "-15%",
+    "text": "Open. Opened.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "opened": {
+    "rate": "-15%",
+    "text": "Opened",
+    "voice": "en-US-AndrewNeural"
+  },
+  "order": {
+    "rate": "-15%",
+    "text": "Order",
+    "voice": "en-US-AndrewNeural"
+  },
+  "order-ordered": {
+    "rate": "-15%",
+    "text": "Order. Ordered.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ordered": {
+    "rate": "-15%",
+    "text": "Ordered",
+    "voice": "en-US-AndrewNeural"
+  },
+  "our": {
+    "rate": "-15%",
+    "text": "our",
+    "voice": "en-US-AndrewNeural"
+  },
+  "our-class-starts-at-8-00-am": {
+    "rate": "-15%",
+    "text": "Our class starts at 8:00 AM.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ours": {
+    "rate": "-15%",
+    "text": "ours",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ourselves": {
+    "rate": "-15%",
+    "text": "ourselves",
+    "voice": "en-US-AndrewNeural"
+  },
+  "overcame": {
+    "rate": "-15%",
+    "text": "Overcame",
+    "voice": "en-US-AndrewNeural"
+  },
+  "overcome": {
+    "rate": "-15%",
+    "text": "Overcome",
+    "voice": "en-US-AndrewNeural"
+  },
+  "overcome-overcame-overcome": {
+    "rate": "-15%",
+    "text": "Overcome. Overcame. Overcome.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "p": {
+    "rate": "-15%",
+    "text": "Pee.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "paid": {
+    "rate": "-15%",
+    "text": "Paid",
+    "voice": "en-US-AndrewNeural"
+  },
+  "parents": {
+    "rate": "-15%",
+    "text": "Parents",
+    "voice": "en-US-AndrewNeural"
+  },
+  "pay": {
+    "rate": "-15%",
+    "text": "Pay",
+    "voice": "en-US-AndrewNeural"
+  },
+  "pay-paid-paid": {
+    "rate": "-15%",
+    "text": "Pay. Paid. Paid.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "pen": {
+    "rate": "-15%",
+    "text": "Pen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "pencil": {
+    "rate": "-15%",
+    "text": "Pencil",
+    "voice": "en-US-AndrewNeural"
+  },
+  "plan": {
+    "rate": "-15%",
+    "text": "Plan",
+    "voice": "en-US-AndrewNeural"
+  },
+  "plan-planned": {
+    "rate": "-15%",
+    "text": "Plan. Planned.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "plane": {
+    "rate": "-15%",
+    "text": "Plane",
+    "voice": "en-US-AndrewNeural"
+  },
+  "planned": {
+    "rate": "-15%",
+    "text": "Planned",
+    "voice": "en-US-AndrewNeural"
+  },
+  "plant": {
+    "rate": "-15%",
+    "text": "Plant",
+    "voice": "en-US-AndrewNeural"
+  },
+  "plant-planted": {
+    "rate": "-15%",
+    "text": "Plant. Planted.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "planted": {
+    "rate": "-15%",
+    "text": "Planted",
+    "voice": "en-US-AndrewNeural"
+  },
+  "play": {
+    "rate": "-15%",
+    "text": "Play",
+    "voice": "en-US-AndrewNeural"
+  },
+  "play-played": {
+    "rate": "-15%",
+    "text": "Play. Played.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "played": {
+    "rate": "-15%",
+    "text": "Played",
+    "voice": "en-US-AndrewNeural"
+  },
+  "please-tell-her-the-news": {
+    "rate": "-15%",
+    "text": "Please tell her the news.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "point": {
+    "rate": "-15%",
+    "text": "Point",
+    "voice": "en-US-AndrewNeural"
+  },
+  "point-pointed": {
+    "rate": "-15%",
+    "text": "Point. Pointed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "pointed": {
+    "rate": "-15%",
+    "text": "Pointed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "practice": {
+    "rate": "-15%",
+    "text": "Practice",
+    "voice": "en-US-AndrewNeural"
+  },
+  "practice-practiced": {
+    "rate": "-15%",
+    "text": "Practice. Practiced.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "practiced": {
+    "rate": "-15%",
+    "text": "Practiced",
+    "voice": "en-US-AndrewNeural"
+  },
+  "push": {
+    "rate": "-15%",
+    "text": "Push",
+    "voice": "en-US-AndrewNeural"
+  },
+  "push-pushed": {
+    "rate": "-15%",
+    "text": "Push. Pushed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "pushed": {
+    "rate": "-15%",
+    "text": "Pushed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "put": {
+    "rate": "-15%",
+    "text": "Put",
+    "voice": "en-US-AndrewNeural"
+  },
+  "put-put-put": {
+    "rate": "-15%",
+    "text": "Put. Put. Put.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "q": {
+    "rate": "-15%",
+    "text": "Cue.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "quarter-past": {
+    "rate": "-15%",
+    "text": "Quarter past",
+    "voice": "en-US-AndrewNeural"
+  },
+  "quarter-to": {
+    "rate": "-15%",
+    "text": "Quarter to",
+    "voice": "en-US-AndrewNeural"
+  },
+  "r": {
+    "rate": "-15%",
+    "text": "Are.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rain": {
+    "rate": "-15%",
+    "text": "Rain",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rain-rained": {
+    "rate": "-15%",
+    "text": "Rain. Rained.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rained": {
+    "rate": "-15%",
+    "text": "Rained",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ran": {
+    "rate": "-15%",
+    "text": "Ran",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rang": {
+    "rate": "-15%",
+    "text": "Rang",
+    "voice": "en-US-AndrewNeural"
+  },
+  "read": {
+    "rate": "-15%",
+    "text": "read",
+    "voice": "en-US-AndrewNeural"
+  },
+  "read-past": {
+    "rate": "-15%",
+    "text": "red",
+    "voice": "en-US-AndrewNeural"
+  },
+  "read-read-read": {
+    "rate": "-15%",
+    "text": "read. red. red.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "remember": {
+    "rate": "-15%",
+    "text": "Remember",
+    "voice": "en-US-AndrewNeural"
+  },
+  "remember-remembered": {
+    "rate": "-15%",
+    "text": "Remember. Remembered.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "remembered": {
+    "rate": "-15%",
+    "text": "Remembered",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rent": {
+    "rate": "-15%",
+    "text": "Rent",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rent-rented": {
+    "rate": "-15%",
+    "text": "Rent. Rented.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rented": {
+    "rate": "-15%",
+    "text": "Rented",
+    "voice": "en-US-AndrewNeural"
+  },
+  "repeat": {
+    "rate": "-15%",
+    "text": "Repeat",
+    "voice": "en-US-AndrewNeural"
+  },
+  "repeat-repeated": {
+    "rate": "-15%",
+    "text": "Repeat. Repeated.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "repeated": {
+    "rate": "-15%",
+    "text": "Repeated",
+    "voice": "en-US-AndrewNeural"
+  },
+  "resist": {
+    "rate": "-15%",
+    "text": "Resist",
+    "voice": "en-US-AndrewNeural"
+  },
+  "resist-resisted": {
+    "rate": "-15%",
+    "text": "Resist. Resisted.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "resisted": {
+    "rate": "-15%",
+    "text": "Resisted",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ridden": {
+    "rate": "-15%",
+    "text": "Ridden",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ride": {
+    "rate": "-15%",
+    "text": "Ride",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ride-rode-ridden": {
+    "rate": "-15%",
+    "text": "Ride. Rode. Ridden.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ring": {
+    "rate": "-15%",
+    "text": "Ring",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ring-rang-rung": {
+    "rate": "-15%",
+    "text": "Ring. Rang. Rung.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rise": {
+    "rate": "-15%",
+    "text": "Rise",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rise-rose-risen": {
+    "rate": "-15%",
+    "text": "Rise. Rose. Risen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "risen": {
+    "rate": "-15%",
+    "text": "Risen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rode": {
+    "rate": "-15%",
+    "text": "Rode",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rose": {
+    "rate": "-15%",
+    "text": "Rose",
+    "voice": "en-US-AndrewNeural"
+  },
+  "run": {
+    "rate": "-15%",
+    "text": "Run",
+    "voice": "en-US-AndrewNeural"
+  },
+  "run-ran-run": {
+    "rate": "-15%",
+    "text": "Run. Ran. Run.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "rung": {
+    "rate": "-15%",
+    "text": "Rung",
+    "voice": "en-US-AndrewNeural"
+  },
+  "s": {
+    "rate": "-15%",
+    "text": "Ess.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sad": {
+    "rate": "-15%",
+    "text": "Sad",
+    "voice": "en-US-AndrewNeural"
+  },
+  "said": {
+    "rate": "-15%",
+    "text": "Said",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sang": {
+    "rate": "-15%",
+    "text": "Sang",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sank": {
+    "rate": "-15%",
+    "text": "Sank",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sat": {
+    "rate": "-15%",
+    "text": "Sat",
+    "voice": "en-US-AndrewNeural"
+  },
+  "saw": {
+    "rate": "-15%",
+    "text": "Saw",
+    "voice": "en-US-AndrewNeural"
+  },
+  "say": {
+    "rate": "-15%",
+    "text": "Say",
+    "voice": "en-US-AndrewNeural"
+  },
+  "say-said-said": {
+    "rate": "-15%",
+    "text": "Say. Said. Said.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "school": {
+    "rate": "-15%",
+    "text": "School",
+    "voice": "en-US-AndrewNeural"
+  },
+  "see": {
+    "rate": "-15%",
+    "text": "See",
+    "voice": "en-US-AndrewNeural"
+  },
+  "see-saw-seen": {
+    "rate": "-15%",
+    "text": "See. Saw. Seen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "seek": {
+    "rate": "-15%",
+    "text": "Seek",
+    "voice": "en-US-AndrewNeural"
+  },
+  "seek-sought-sought": {
+    "rate": "-15%",
+    "text": "Seek. Sought. Sought.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "seen": {
+    "rate": "-15%",
+    "text": "Seen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sell": {
+    "rate": "-15%",
+    "text": "Sell",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sell-sold-sold": {
+    "rate": "-15%",
+    "text": "Sell. Sold. Sold.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "send": {
+    "rate": "-15%",
+    "text": "Send",
+    "voice": "en-US-AndrewNeural"
+  },
+  "send-sent-sent": {
+    "rate": "-15%",
+    "text": "Send. Sent. Sent.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sent": {
+    "rate": "-15%",
+    "text": "Sent",
+    "voice": "en-US-AndrewNeural"
+  },
+  "set": {
+    "rate": "-15%",
+    "text": "Set",
+    "voice": "en-US-AndrewNeural"
+  },
+  "set-set-set": {
+    "rate": "-15%",
+    "text": "Set. Set. Set.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sew": {
+    "rate": "-15%",
+    "text": "Sew",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sew-sewed-sewed-sewn": {
+    "rate": "-15%",
+    "text": "Sew. Sewed. Sewed, Sewn.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sewed": {
+    "rate": "-15%",
+    "text": "Sewed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sewed-sewn": {
+    "rate": "-15%",
+    "text": "Sewed, Sewn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shake": {
+    "rate": "-15%",
+    "text": "Shake",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shake-shook-shaken": {
+    "rate": "-15%",
+    "text": "Shake. Shook. Shaken.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shaken": {
+    "rate": "-15%",
+    "text": "Shaken",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she": {
+    "rate": "-15%",
+    "text": "She",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-didn-t-go-to-the-supermarket-yesterday-afternoon": {
+    "rate": "-15%",
+    "text": "She didn't go to the supermarket yesterday afternoon.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-drinks-a-little-water-every-morning": {
+    "rate": "-15%",
+    "text": "She drinks a little water every morning.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-her-her-hers-herself": {
+    "rate": "-15%",
+    "text": "She. her. her. hers. herself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-is-a-good-singer": {
+    "rate": "-15%",
+    "text": "She is a good singer.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-is-a-good-singer-he-sings-very-well": {
+    "rate": "-15%",
+    "text": "She is a good singer. He sings very well.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-is-a-talented-musician": {
+    "rate": "-15%",
+    "text": "She is a talented musician.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-is-not-isn-t-tired-today": {
+    "rate": "-15%",
+    "text": "She is not (isn't) tired today.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-is-not-tired-today": {
+    "rate": "-15%",
+    "text": "She is not tired today.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-made-it-herself": {
+    "rate": "-15%",
+    "text": "She made it herself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-moved-in-a-small-town-before-moving-to-the-city-for-university": {
+    "rate": "-15%",
+    "text": "She moved in a small town before moving to the city for university.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-plays-soccer": {
+    "rate": "-15%",
+    "text": "She plays soccer.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-visits-her-grandma-on-sunday": {
+    "rate": "-15%",
+    "text": "She visits her grandma on Sunday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shear": {
+    "rate": "-15%",
+    "text": "Shear",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shear-shore-shorn": {
+    "rate": "-15%",
+    "text": "Shear. Shore. Shorn.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shine": {
+    "rate": "-15%",
+    "text": "Shine",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shine-shone-shone": {
+    "rate": "-15%",
+    "text": "Shine. Shone. Shone.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ship": {
+    "rate": "-15%",
+    "text": "Ship",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shone": {
+    "rate": "-15%",
+    "text": "Shone",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shook": {
+    "rate": "-15%",
+    "text": "Shook",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shoot": {
+    "rate": "-15%",
+    "text": "Shoot",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shoot-shot-shot": {
+    "rate": "-15%",
+    "text": "Shoot. Shot. Shot.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shop": {
+    "rate": "-15%",
+    "text": "Shop",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shop-shopped": {
+    "rate": "-15%",
+    "text": "Shop. Shopped.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shopped": {
+    "rate": "-15%",
+    "text": "Shopped",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shore": {
+    "rate": "-15%",
+    "text": "Shore",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shorn": {
+    "rate": "-15%",
+    "text": "Shorn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "short": {
+    "rate": "-15%",
+    "text": "Short",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shot": {
+    "rate": "-15%",
+    "text": "Shot",
+    "voice": "en-US-AndrewNeural"
+  },
+  "show": {
+    "rate": "-15%",
+    "text": "Show",
+    "voice": "en-US-AndrewNeural"
+  },
+  "show-showed": {
+    "rate": "-15%",
+    "text": "Show. Showed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "show-showed-shown": {
+    "rate": "-15%",
+    "text": "Show. Showed. Shown.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "showed": {
+    "rate": "-15%",
+    "text": "Showed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shown": {
+    "rate": "-15%",
+    "text": "Shown",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shrank": {
+    "rate": "-15%",
+    "text": "Shrank",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shrink": {
+    "rate": "-15%",
+    "text": "Shrink",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shrink-shrank-shrunk": {
+    "rate": "-15%",
+    "text": "Shrink. Shrank. Shrunk.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shrunk": {
+    "rate": "-15%",
+    "text": "Shrunk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shut": {
+    "rate": "-15%",
+    "text": "Shut",
+    "voice": "en-US-AndrewNeural"
+  },
+  "shut-shut-shut": {
+    "rate": "-15%",
+    "text": "Shut. Shut. Shut.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "siblings": {
+    "rate": "-15%",
+    "text": "Siblings",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sing": {
+    "rate": "-15%",
+    "text": "Sing",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sing-sang-sung": {
+    "rate": "-15%",
+    "text": "Sing. Sang. Sung.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sink": {
+    "rate": "-15%",
+    "text": "Sink",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sink-sank-sunk": {
+    "rate": "-15%",
+    "text": "Sink. Sank. Sunk.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sister": {
+    "rate": "-15%",
+    "text": "Sister",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sit": {
+    "rate": "-15%",
+    "text": "Sit",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sit-sat-sat": {
+    "rate": "-15%",
+    "text": "Sit. Sat. Sat.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "slash": {
+    "rate": "-15%",
+    "text": "Slash",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sleep": {
+    "rate": "-15%",
+    "text": "Sleep",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sleep-slept-slept": {
+    "rate": "-15%",
+    "text": "Sleep. Slept. Slept.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "slept": {
+    "rate": "-15%",
+    "text": "Slept",
+    "voice": "en-US-AndrewNeural"
+  },
+  "slid": {
+    "rate": "-15%",
+    "text": "Slid",
+    "voice": "en-US-AndrewNeural"
+  },
+  "slide": {
+    "rate": "-15%",
+    "text": "Slide",
+    "voice": "en-US-AndrewNeural"
+  },
+  "slide-slid-slid": {
+    "rate": "-15%",
+    "text": "Slide. Slid. Slid.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "slow-slowly": {
+    "rate": "-15%",
+    "text": "slow, slowly",
+    "voice": "en-US-AndrewNeural"
+  },
+  "slowly": {
+    "rate": "-15%",
+    "text": "Slowly",
+    "voice": "en-US-AndrewNeural"
+  },
+  "small": {
+    "rate": "-15%",
+    "text": "Small",
+    "voice": "en-US-AndrewNeural"
+  },
+  "smell": {
+    "rate": "-15%",
+    "text": "Smell",
+    "voice": "en-US-AndrewNeural"
+  },
+  "smell-smelt-smelt": {
+    "rate": "-15%",
+    "text": "Smell. Smelt. Smelt.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "smelt": {
+    "rate": "-15%",
+    "text": "Smelt",
+    "voice": "en-US-AndrewNeural"
+  },
+  "smoke": {
+    "rate": "-15%",
+    "text": "Smoke",
+    "voice": "en-US-AndrewNeural"
+  },
+  "smoke-smoked": {
+    "rate": "-15%",
+    "text": "Smoke. Smoked.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "smoked": {
+    "rate": "-15%",
+    "text": "Smoked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sold": {
+    "rate": "-15%",
+    "text": "Sold",
+    "voice": "en-US-AndrewNeural"
+  },
+  "some": {
+    "rate": "-15%",
+    "text": "Some",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sometimes": {
+    "rate": "-15%",
+    "text": "Sometimes",
+    "voice": "en-US-AndrewNeural"
+  },
+  "son": {
+    "rate": "-15%",
+    "text": "Son",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sought": {
+    "rate": "-15%",
+    "text": "Sought",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sow": {
+    "rate": "-15%",
+    "text": "Sow",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sow-sowed-sowed-sown": {
+    "rate": "-15%",
+    "text": "Sow. Sowed. Sowed, Sown.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sowed": {
+    "rate": "-15%",
+    "text": "Sowed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sowed-sown": {
+    "rate": "-15%",
+    "text": "Sowed, Sown",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spat": {
+    "rate": "-15%",
+    "text": "Spat",
+    "voice": "en-US-AndrewNeural"
+  },
+  "speak": {
+    "rate": "-15%",
+    "text": "Speak",
+    "voice": "en-US-AndrewNeural"
+  },
+  "speak-spoke-spoken": {
+    "rate": "-15%",
+    "text": "Speak. Spoke. Spoken.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sped": {
+    "rate": "-15%",
+    "text": "Sped",
+    "voice": "en-US-AndrewNeural"
+  },
+  "speed": {
+    "rate": "-15%",
+    "text": "Speed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "speed-sped-sped": {
+    "rate": "-15%",
+    "text": "Speed. Sped. Sped.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spell": {
+    "rate": "-15%",
+    "text": "Spell",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spell-spelt-spelt": {
+    "rate": "-15%",
+    "text": "Spell. Spelt. Spelt.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spelt": {
+    "rate": "-15%",
+    "text": "Spelt",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spend": {
+    "rate": "-15%",
+    "text": "Spend",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spend-spent-spent": {
+    "rate": "-15%",
+    "text": "Spend. Spent. Spent.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spent": {
+    "rate": "-15%",
+    "text": "Spent",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spill": {
+    "rate": "-15%",
+    "text": "Spill",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spill-spilt-spilled-spilt-spilled": {
+    "rate": "-15%",
+    "text": "Spill. Spilt, Spilled. Spilt, Spilled.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spilt-spilled": {
+    "rate": "-15%",
+    "text": "Spilt, Spilled",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spin": {
+    "rate": "-15%",
+    "text": "Spin",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spin-spun-spun": {
+    "rate": "-15%",
+    "text": "Spin. Spun. Spun.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spit": {
+    "rate": "-15%",
+    "text": "Spit",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spit-spat-spat": {
+    "rate": "-15%",
+    "text": "Spit. Spat. Spat.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "split": {
+    "rate": "-15%",
+    "text": "Split",
+    "voice": "en-US-AndrewNeural"
+  },
+  "split-split-split": {
+    "rate": "-15%",
+    "text": "Split. Split. Split.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spoil": {
+    "rate": "-15%",
+    "text": "Spoil",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spoil-spoilt-spoiled-spoilt-spoiled": {
+    "rate": "-15%",
+    "text": "Spoil. Spoilt, Spoiled. Spoilt, Spoiled.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spoilt-spoiled": {
+    "rate": "-15%",
+    "text": "Spoilt, Spoiled",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spoke": {
+    "rate": "-15%",
+    "text": "Spoke",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spoken": {
+    "rate": "-15%",
+    "text": "Spoken",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sprang": {
+    "rate": "-15%",
+    "text": "Sprang",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spread": {
+    "rate": "-15%",
+    "text": "Spread",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spread-spread-spread": {
+    "rate": "-15%",
+    "text": "Spread. Spread. Spread.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spring": {
+    "rate": "-15%",
+    "text": "Spring",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spring-sprang-sprung": {
+    "rate": "-15%",
+    "text": "Spring. Sprang. Sprung.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sprung": {
+    "rate": "-15%",
+    "text": "Sprung",
+    "voice": "en-US-AndrewNeural"
+  },
+  "spun": {
+    "rate": "-15%",
+    "text": "Spun",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stand": {
+    "rate": "-15%",
+    "text": "Stand",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stand-stood-stood": {
+    "rate": "-15%",
+    "text": "Stand. Stood. Stood.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stank-stunk": {
+    "rate": "-15%",
+    "text": "Stank, Stunk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "start": {
+    "rate": "-15%",
+    "text": "Start",
+    "voice": "en-US-AndrewNeural"
+  },
+  "start-started": {
+    "rate": "-15%",
+    "text": "Start. Started.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "started": {
+    "rate": "-15%",
+    "text": "Started",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stay": {
+    "rate": "-15%",
+    "text": "Stay",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stay-stayed": {
+    "rate": "-15%",
+    "text": "Stay. Stayed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stayed": {
+    "rate": "-15%",
+    "text": "Stayed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "steal": {
+    "rate": "-15%",
+    "text": "Steal",
+    "voice": "en-US-AndrewNeural"
+  },
+  "steal-stole-stolen": {
+    "rate": "-15%",
+    "text": "Steal. Stole. Stolen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stick": {
+    "rate": "-15%",
+    "text": "Stick",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stick-stuck-stuck": {
+    "rate": "-15%",
+    "text": "Stick. Stuck. Stuck.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sting": {
+    "rate": "-15%",
+    "text": "Sting",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sting-stung-stung": {
+    "rate": "-15%",
+    "text": "Sting. Stung. Stung.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stink": {
+    "rate": "-15%",
+    "text": "Stink",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stink-stank-stunk-stunk": {
+    "rate": "-15%",
+    "text": "Stink. Stank, Stunk. Stunk.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stole": {
+    "rate": "-15%",
+    "text": "Stole",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stolen": {
+    "rate": "-15%",
+    "text": "Stolen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stood": {
+    "rate": "-15%",
+    "text": "Stood",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stop": {
+    "rate": "-15%",
+    "text": "Stop",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stop-stopped": {
+    "rate": "-15%",
+    "text": "Stop. Stopped.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stopped": {
+    "rate": "-15%",
+    "text": "Stopped",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stridden": {
+    "rate": "-15%",
+    "text": "Stridden",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stride": {
+    "rate": "-15%",
+    "text": "Stride",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stride-strode-stridden": {
+    "rate": "-15%",
+    "text": "Stride. Strode. Stridden.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "strike": {
+    "rate": "-15%",
+    "text": "Strike",
+    "voice": "en-US-AndrewNeural"
+  },
+  "strike-struck-struck": {
+    "rate": "-15%",
+    "text": "Strike. Struck. Struck.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "strode": {
+    "rate": "-15%",
+    "text": "Strode",
+    "voice": "en-US-AndrewNeural"
+  },
+  "struck": {
+    "rate": "-15%",
+    "text": "Struck",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stuck": {
+    "rate": "-15%",
+    "text": "Stuck",
+    "voice": "en-US-AndrewNeural"
+  },
+  "student": {
+    "rate": "-15%",
+    "text": "Student",
+    "voice": "en-US-AndrewNeural"
+  },
+  "studied": {
+    "rate": "-15%",
+    "text": "Studied",
+    "voice": "en-US-AndrewNeural"
+  },
+  "study": {
+    "rate": "-15%",
+    "text": "Study",
+    "voice": "en-US-AndrewNeural"
+  },
+  "study-studied": {
+    "rate": "-15%",
+    "text": "Study. Studied.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stung": {
+    "rate": "-15%",
+    "text": "Stung",
+    "voice": "en-US-AndrewNeural"
+  },
+  "stunk": {
+    "rate": "-15%",
+    "text": "Stunk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sue-and-noel-have-22-children-in-england": {
+    "rate": "-15%",
+    "text": "Sue and Noel have 22 children in England.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sue-and-noel-radford-have-22-children": {
+    "rate": "-15%",
+    "text": "Sue and Noel Radford have 22 children.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sue-and-noel-radford-have-22-children-making-them-britain-s-larg-b9e34fb1": {
+    "rate": "-15%",
+    "text": "Sue and Noel Radford have 22 children, making them Britain's largest family! They live in a large ten-bedroom house in Morecambe, England. Every morning, breakfast time is busy. The children eat 16 boxes of cereal and drink 13 liters of milk every day. Noel gets up at 4:50 AM to work at the family bakery, while Sue manages the household. The older children help the younger children get ready for school. Sue's daily routine includes doing six loads of laundry! Despite the noise and chaos, the parents say their family life is full of joy, and the brothers and sisters always have someone to play with.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sung": {
+    "rate": "-15%",
+    "text": "Sung",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sunk": {
+    "rate": "-15%",
+    "text": "Sunk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swam": {
+    "rate": "-15%",
+    "text": "Swam",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swear": {
+    "rate": "-15%",
+    "text": "Swear",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swear-swore-sworn": {
+    "rate": "-15%",
+    "text": "Swear. Swore. Sworn.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sweat": {
+    "rate": "-15%",
+    "text": "Sweat",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sweat-sweat-sweat": {
+    "rate": "-15%",
+    "text": "Sweat. Sweat. Sweat.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sweep": {
+    "rate": "-15%",
+    "text": "Sweep",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sweep-swept-swept": {
+    "rate": "-15%",
+    "text": "Sweep. Swept. Swept.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swell": {
+    "rate": "-15%",
+    "text": "Swell",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swell-swelled-swollen": {
+    "rate": "-15%",
+    "text": "Swell. Swelled. Swollen.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swelled": {
+    "rate": "-15%",
+    "text": "Swelled",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swept": {
+    "rate": "-15%",
+    "text": "Swept",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swim": {
+    "rate": "-15%",
+    "text": "Swim",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swim-swam-swum": {
+    "rate": "-15%",
+    "text": "Swim. Swam. Swum.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swing": {
+    "rate": "-15%",
+    "text": "Swing",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swing-swung-swung": {
+    "rate": "-15%",
+    "text": "Swing. Swung. Swung.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swollen": {
+    "rate": "-15%",
+    "text": "Swollen",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swore": {
+    "rate": "-15%",
+    "text": "Swore",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sworn": {
+    "rate": "-15%",
+    "text": "Sworn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swum": {
+    "rate": "-15%",
+    "text": "Swum",
+    "voice": "en-US-AndrewNeural"
+  },
+  "swung": {
+    "rate": "-15%",
+    "text": "Swung",
+    "voice": "en-US-AndrewNeural"
+  },
+  "t": {
+    "rate": "-15%",
+    "text": "Tee.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "take": {
+    "rate": "-15%",
+    "text": "Take",
+    "voice": "en-US-AndrewNeural"
+  },
+  "take-care-of-yourself": {
+    "rate": "-15%",
+    "text": "Take care of yourself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "take-took-taken": {
+    "rate": "-15%",
+    "text": "Take. Took. Taken.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "taken": {
+    "rate": "-15%",
+    "text": "Taken",
+    "voice": "en-US-AndrewNeural"
+  },
+  "talk": {
+    "rate": "-15%",
+    "text": "Talk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "talk-talked": {
+    "rate": "-15%",
+    "text": "Talk. Talked.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "talked": {
+    "rate": "-15%",
+    "text": "Talked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tall": {
+    "rate": "-15%",
+    "text": "Tall",
+    "voice": "en-US-AndrewNeural"
+  },
+  "taught": {
+    "rate": "-15%",
+    "text": "Taught",
+    "voice": "en-US-AndrewNeural"
+  },
+  "teach": {
+    "rate": "-15%",
+    "text": "Teach",
+    "voice": "en-US-AndrewNeural"
+  },
+  "teach-taught-taught": {
+    "rate": "-15%",
+    "text": "Teach. Taught. Taught.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "teacher": {
+    "rate": "-15%",
+    "text": "Teacher",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tear": {
+    "rate": "-15%",
+    "text": "tare",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tear-tore-torn": {
+    "rate": "-15%",
+    "text": "tare. Tore. Torn.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tell": {
+    "rate": "-15%",
+    "text": "Tell",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tell-told-told": {
+    "rate": "-15%",
+    "text": "Tell. Told. Told.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "that-car-is-fast": {
+    "rate": "-15%",
+    "text": "That car is fast.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "that-large-house-is-theirs": {
+    "rate": "-15%",
+    "text": "That large house is theirs.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "that-red-car-is-his": {
+    "rate": "-15%",
+    "text": "That red car is his.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "that-those": {
+    "rate": "-15%",
+    "text": "That, Those",
+    "voice": "en-US-AndrewNeural"
+  },
+  "the-big-house-is-theirs": {
+    "rate": "-15%",
+    "text": "The big house is theirs.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "the-blue-pen-is-hers": {
+    "rate": "-15%",
+    "text": "The blue pen is hers.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "the-class-starts-at-half-past-twelve": {
+    "rate": "-15%",
+    "text": "The class starts at half past twelve.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "the-dog-loves-its-food": {
+    "rate": "-15%",
+    "text": "The dog loves its food.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "the-door-closed-by-itself": {
+    "rate": "-15%",
+    "text": "The door closed by itself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "the-teacher-saw-you-at-school": {
+    "rate": "-15%",
+    "text": "The teacher saw you at school.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "the-turtle-is-slow-the-turtle-walks-slowly": {
+    "rate": "-15%",
+    "text": "The turtle is slow. The turtle walks slowly.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "the-turtle-walks-slowly": {
+    "rate": "-15%",
+    "text": "The turtle walks slowly.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "their": {
+    "rate": "-15%",
+    "text": "their",
+    "voice": "en-US-AndrewNeural"
+  },
+  "theirs": {
+    "rate": "-15%",
+    "text": "theirs",
+    "voice": "en-US-AndrewNeural"
+  },
+  "them": {
+    "rate": "-15%",
+    "text": "them",
+    "voice": "en-US-AndrewNeural"
+  },
+  "themselves": {
+    "rate": "-15%",
+    "text": "themselves",
+    "voice": "en-US-AndrewNeural"
+  },
+  "there-are-a-few-apples": {
+    "rate": "-15%",
+    "text": "There are a few apples.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "there-are-two-happy-girls-in-the-park": {
+    "rate": "-15%",
+    "text": "There are two happy girls in the park.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "there-is-little-water-in-the-bottle": {
+    "rate": "-15%",
+    "text": "There is little water in the bottle.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "there-isn-t-any-milk-in-the-fridge": {
+    "rate": "-15%",
+    "text": "There isn't any milk in the fridge.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "these-books-are-new": {
+    "rate": "-15%",
+    "text": "These books are new.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "these-seats-are-yours": {
+    "rate": "-15%",
+    "text": "These seats are yours.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they": {
+    "rate": "-15%",
+    "text": "They",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-are-at-the-park-right-now": {
+    "rate": "-15%",
+    "text": "They are at the park right now.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-are-not-aren-t-in-the-classroom": {
+    "rate": "-15%",
+    "text": "They are not (aren't) in the classroom.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-are-not-in-the-classroom": {
+    "rate": "-15%",
+    "text": "They are not in the classroom.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-didn-t-finish-their-project-late-yesterday": {
+    "rate": "-15%",
+    "text": "They didn't finish their project late yesterday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-emigrated-to-canada-in-2015-to-seek-new-work-opportunities": {
+    "rate": "-15%",
+    "text": "They emigrated to Canada in 2015 to seek new work opportunities.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-finished-their-project-late": {
+    "rate": "-15%",
+    "text": "They finished their project late.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-finished-their-project-late-yesterday": {
+    "rate": "-15%",
+    "text": "They finished their project late yesterday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-finished-their-project-yesterday": {
+    "rate": "-15%",
+    "text": "They finished their project yesterday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-prepared-themselves-for-the-test": {
+    "rate": "-15%",
+    "text": "They prepared themselves for the test.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-them-their-theirs-themselves": {
+    "rate": "-15%",
+    "text": "They. them. their. theirs. themselves.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-travel-to-london-by-train": {
+    "rate": "-15%",
+    "text": "They travel to London by train.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-were-very-tired-after-the-long-journey": {
+    "rate": "-15%",
+    "text": "They were very tired after the long journey.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-were-very-tired-so-they-slept-early": {
+    "rate": "-15%",
+    "text": "They were very tired, so they slept early.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "think": {
+    "rate": "-15%",
+    "text": "Think",
+    "voice": "en-US-AndrewNeural"
+  },
+  "think-thought-thought": {
+    "rate": "-15%",
+    "text": "Think. Thought. Thought.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "this-book-is-mine": {
+    "rate": "-15%",
+    "text": "This book is mine.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "this-classroom-is-ours": {
+    "rate": "-15%",
+    "text": "This classroom is ours.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "this-is-my-favorite-notebook-right-here": {
+    "rate": "-15%",
+    "text": "This is my favorite notebook right here.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "this-is-my-phone": {
+    "rate": "-15%",
+    "text": "This is my phone.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "this-pen-on-my-desk-is-blue": {
+    "rate": "-15%",
+    "text": "This pen on my desk is blue.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "this-pencil-is-mine": {
+    "rate": "-15%",
+    "text": "This pencil is mine.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "this-these": {
+    "rate": "-15%",
+    "text": "This, These",
+    "voice": "en-US-AndrewNeural"
+  },
+  "those-are-my-brothers": {
+    "rate": "-15%",
+    "text": "Those are my brothers.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "those-cars-are-expensive": {
+    "rate": "-15%",
+    "text": "Those cars are expensive.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "those-shoes-over-there-are-very-expensive": {
+    "rate": "-15%",
+    "text": "Those shoes over there are very expensive.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "thought": {
+    "rate": "-15%",
+    "text": "Thought",
+    "voice": "en-US-AndrewNeural"
+  },
+  "threw": {
+    "rate": "-15%",
+    "text": "Threw",
+    "voice": "en-US-AndrewNeural"
+  },
+  "throw": {
+    "rate": "-15%",
+    "text": "Throw",
+    "voice": "en-US-AndrewNeural"
+  },
+  "throw-threw-thrown": {
+    "rate": "-15%",
+    "text": "Throw. Threw. Thrown.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "thrown": {
+    "rate": "-15%",
+    "text": "Thrown",
+    "voice": "en-US-AndrewNeural"
+  },
+  "thrust": {
+    "rate": "-15%",
+    "text": "Thrust",
+    "voice": "en-US-AndrewNeural"
+  },
+  "thrust-thrust-thrust": {
+    "rate": "-15%",
+    "text": "Thrust. Thrust. Thrust.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tired": {
+    "rate": "-15%",
+    "text": "Tired",
+    "voice": "en-US-AndrewNeural"
+  },
+  "told": {
+    "rate": "-15%",
+    "text": "Told",
+    "voice": "en-US-AndrewNeural"
+  },
+  "took": {
+    "rate": "-15%",
+    "text": "Took",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tore": {
+    "rate": "-15%",
+    "text": "Tore",
+    "voice": "en-US-AndrewNeural"
+  },
+  "torn": {
+    "rate": "-15%",
+    "text": "Torn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "train": {
+    "rate": "-15%",
+    "text": "Train",
+    "voice": "en-US-AndrewNeural"
+  },
+  "travel": {
+    "rate": "-15%",
+    "text": "Travel",
+    "voice": "en-US-AndrewNeural"
+  },
+  "travel-traveled": {
+    "rate": "-15%",
+    "text": "Travel. Traveled.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "traveled": {
+    "rate": "-15%",
+    "text": "Traveled",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tread": {
+    "rate": "-15%",
+    "text": "Tread",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tread-trod-trodden": {
+    "rate": "-15%",
+    "text": "Tread. Trod. Trodden.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tried": {
+    "rate": "-15%",
+    "text": "Tried",
+    "voice": "en-US-AndrewNeural"
+  },
+  "trod": {
+    "rate": "-15%",
+    "text": "Trod",
+    "voice": "en-US-AndrewNeural"
+  },
+  "trodden": {
+    "rate": "-15%",
+    "text": "Trodden",
+    "voice": "en-US-AndrewNeural"
+  },
+  "try": {
+    "rate": "-15%",
+    "text": "Try",
+    "voice": "en-US-AndrewNeural"
+  },
+  "try-tried": {
+    "rate": "-15%",
+    "text": "Try. Tried.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "turn": {
+    "rate": "-15%",
+    "text": "Turn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "turn-turned": {
+    "rate": "-15%",
+    "text": "Turn. Turned.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "turned": {
+    "rate": "-15%",
+    "text": "Turned",
+    "voice": "en-US-AndrewNeural"
+  },
+  "u": {
+    "rate": "-15%",
+    "text": "You.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ugly": {
+    "rate": "-15%",
+    "text": "Ugly",
+    "voice": "en-US-AndrewNeural"
+  },
+  "uncle": {
+    "rate": "-15%",
+    "text": "Uncle",
+    "voice": "en-US-AndrewNeural"
+  },
+  "undergo": {
+    "rate": "-15%",
+    "text": "Undergo",
+    "voice": "en-US-AndrewNeural"
+  },
+  "undergo-underwent-undergone": {
+    "rate": "-15%",
+    "text": "Undergo. Underwent. Undergone.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "undergone": {
+    "rate": "-15%",
+    "text": "Undergone",
+    "voice": "en-US-AndrewNeural"
+  },
+  "underground": {
+    "rate": "-15%",
+    "text": "Underground",
+    "voice": "en-US-AndrewNeural"
+  },
+  "underscore": {
+    "rate": "-15%",
+    "text": "Underscore",
+    "voice": "en-US-AndrewNeural"
+  },
+  "understand": {
+    "rate": "-15%",
+    "text": "Understand",
+    "voice": "en-US-AndrewNeural"
+  },
+  "understand-understood-understood": {
+    "rate": "-15%",
+    "text": "Understand. Understood. Understood.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "understood": {
+    "rate": "-15%",
+    "text": "Understood",
+    "voice": "en-US-AndrewNeural"
+  },
+  "undertake": {
+    "rate": "-15%",
+    "text": "Undertake",
+    "voice": "en-US-AndrewNeural"
+  },
+  "undertake-undertook-undertaken": {
+    "rate": "-15%",
+    "text": "Undertake. Undertook. Undertaken.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "undertaken": {
+    "rate": "-15%",
+    "text": "Undertaken",
+    "voice": "en-US-AndrewNeural"
+  },
+  "undertook": {
+    "rate": "-15%",
+    "text": "Undertook",
+    "voice": "en-US-AndrewNeural"
+  },
+  "underwent": {
+    "rate": "-15%",
+    "text": "Underwent",
+    "voice": "en-US-AndrewNeural"
+  },
+  "us": {
+    "rate": "-15%",
+    "text": "us",
+    "voice": "en-US-AndrewNeural"
+  },
+  "use": {
+    "rate": "-15%",
+    "text": "Use",
+    "voice": "en-US-AndrewNeural"
+  },
+  "use-used": {
+    "rate": "-15%",
+    "text": "Use. Used.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "used": {
+    "rate": "-15%",
+    "text": "Used",
+    "voice": "en-US-AndrewNeural"
+  },
+  "usually": {
+    "rate": "-15%",
+    "text": "Usually",
+    "voice": "en-US-AndrewNeural"
+  },
+  "v": {
+    "rate": "-15%",
+    "text": "Vee.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "visit": {
+    "rate": "-15%",
+    "text": "Visit",
+    "voice": "en-US-AndrewNeural"
+  },
+  "visit-visited": {
+    "rate": "-15%",
+    "text": "Visit. Visited.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "visited": {
+    "rate": "-15%",
+    "text": "Visited",
+    "voice": "en-US-AndrewNeural"
+  },
+  "w": {
+    "rate": "-15%",
+    "text": "Double you.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wait": {
+    "rate": "-15%",
+    "text": "Wait",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wait-waited": {
+    "rate": "-15%",
+    "text": "Wait. Waited.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "waited": {
+    "rate": "-15%",
+    "text": "Waited",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wake": {
+    "rate": "-15%",
+    "text": "Wake",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wake-woke-woken": {
+    "rate": "-15%",
+    "text": "Wake. Woke. Woken.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "walk": {
+    "rate": "-15%",
+    "text": "Walk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "walk-walked": {
+    "rate": "-15%",
+    "text": "Walk. Walked.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "walked": {
+    "rate": "-15%",
+    "text": "Walked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "want": {
+    "rate": "-15%",
+    "text": "Want",
+    "voice": "en-US-AndrewNeural"
+  },
+  "want-wanted": {
+    "rate": "-15%",
+    "text": "Want. Wanted.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wanted": {
+    "rate": "-15%",
+    "text": "Wanted",
+    "voice": "en-US-AndrewNeural"
+  },
+  "was-were": {
+    "rate": "-15%",
+    "text": "Was, Were",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wash": {
+    "rate": "-15%",
+    "text": "Wash",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wash-washed": {
+    "rate": "-15%",
+    "text": "Wash. Washed.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "washed": {
+    "rate": "-15%",
+    "text": "Washed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we": {
+    "rate": "-15%",
+    "text": "We",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-are-happy-to-learn": {
+    "rate": "-15%",
+    "text": "We are happy to learn.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-are-not-aren-t-best-friends-are-we-best-friends": {
+    "rate": "-15%",
+    "text": "We are not (aren't) best friends. / Are we best friends?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-are-not-best-friends-are-we-best-friends": {
+    "rate": "-15%",
+    "text": "We are not best friends., Are we best friends?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-are-studying-english-at-the-moment": {
+    "rate": "-15%",
+    "text": "We are studying English at the moment.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-don-t-have-any-milk": {
+    "rate": "-15%",
+    "text": "We don't have any milk.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-get-presents-on-christmas-day": {
+    "rate": "-15%",
+    "text": "We get presents on Christmas Day.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-met-him-yesterday": {
+    "rate": "-15%",
+    "text": "We met him yesterday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-organized-the-trip-ourselves": {
+    "rate": "-15%",
+    "text": "We organized the trip ourselves.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-play-football-in-the-afternoon": {
+    "rate": "-15%",
+    "text": "We play football in the afternoon.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-us-our-ours-ourselves": {
+    "rate": "-15%",
+    "text": "We. us. our. ours. ourselves.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wear": {
+    "rate": "-15%",
+    "text": "Wear",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wear-wore-worn": {
+    "rate": "-15%",
+    "text": "Wear. Wore. Worn.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "weave": {
+    "rate": "-15%",
+    "text": "Weave",
+    "voice": "en-US-AndrewNeural"
+  },
+  "weave-wove-woven": {
+    "rate": "-15%",
+    "text": "Weave. Wove. Woven.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "weep": {
+    "rate": "-15%",
+    "text": "Weep",
+    "voice": "en-US-AndrewNeural"
+  },
+  "weep-wept-wept": {
+    "rate": "-15%",
+    "text": "Weep. Wept. Wept.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "well": {
+    "rate": "-15%",
+    "text": "Well",
+    "voice": "en-US-AndrewNeural"
+  },
+  "went": {
+    "rate": "-15%",
+    "text": "Went",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wept": {
+    "rate": "-15%",
+    "text": "Wept",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wet": {
+    "rate": "-15%",
+    "text": "Wet",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wet-wet-wet": {
+    "rate": "-15%",
+    "text": "Wet. Wet. Wet.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "what-s-the-time": {
+    "rate": "-15%",
+    "text": "What's the time?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "what-time-did-the-train-arrive-at-the-central-station": {
+    "rate": "-15%",
+    "text": "What time did the train arrive at the central station?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "what-time-is-it": {
+    "rate": "-15%",
+    "text": "What time is it?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "what-time-is-it-right-now": {
+    "rate": "-15%",
+    "text": "What time is it right now?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wife": {
+    "rate": "-15%",
+    "text": "Wife",
+    "voice": "en-US-AndrewNeural"
+  },
+  "win": {
+    "rate": "-15%",
+    "text": "Win",
+    "voice": "en-US-AndrewNeural"
+  },
+  "win-won-won": {
+    "rate": "-15%",
+    "text": "Win. Won. Won.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wind": {
+    "rate": "-15%",
+    "text": "Wind",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wind-wound-wound": {
+    "rate": "-15%",
+    "text": "Wind. Wound. Wound.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wish": {
+    "rate": "-15%",
+    "text": "Wish",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wish-wished": {
+    "rate": "-15%",
+    "text": "Wish. Wished.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wished": {
+    "rate": "-15%",
+    "text": "Wished",
+    "voice": "en-US-AndrewNeural"
+  },
+  "withdraw": {
+    "rate": "-15%",
+    "text": "Withdraw",
+    "voice": "en-US-AndrewNeural"
+  },
+  "withdraw-withdrew-withdrawn": {
+    "rate": "-15%",
+    "text": "Withdraw. Withdrew. Withdrawn.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "withdrawn": {
+    "rate": "-15%",
+    "text": "Withdrawn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "withdrew": {
+    "rate": "-15%",
+    "text": "Withdrew",
+    "voice": "en-US-AndrewNeural"
+  },
+  "woke": {
+    "rate": "-15%",
+    "text": "Woke",
+    "voice": "en-US-AndrewNeural"
+  },
+  "woken": {
+    "rate": "-15%",
+    "text": "Woken",
+    "voice": "en-US-AndrewNeural"
+  },
+  "won": {
+    "rate": "-15%",
+    "text": "Won",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wore": {
+    "rate": "-15%",
+    "text": "Wore",
+    "voice": "en-US-AndrewNeural"
+  },
+  "work": {
+    "rate": "-15%",
+    "text": "Work",
+    "voice": "en-US-AndrewNeural"
+  },
+  "work-worked": {
+    "rate": "-15%",
+    "text": "Work. Worked.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "worked": {
+    "rate": "-15%",
+    "text": "Worked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "worn": {
+    "rate": "-15%",
+    "text": "Worn",
+    "voice": "en-US-AndrewNeural"
+  },
+  "would-you-like-some-coffee": {
+    "rate": "-15%",
+    "text": "Would you like some coffee?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "would-you-like-some-tea": {
+    "rate": "-15%",
+    "text": "Would you like some tea?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wound": {
+    "rate": "-15%",
+    "text": "Wound",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wove": {
+    "rate": "-15%",
+    "text": "Wove",
+    "voice": "en-US-AndrewNeural"
+  },
+  "woven": {
+    "rate": "-15%",
+    "text": "Woven",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wring": {
+    "rate": "-15%",
+    "text": "Wring",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wring-wrung-wrung": {
+    "rate": "-15%",
+    "text": "Wring. Wrung. Wrung.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "write": {
+    "rate": "-15%",
+    "text": "Write",
+    "voice": "en-US-AndrewNeural"
+  },
+  "write-wrote-written": {
+    "rate": "-15%",
+    "text": "Write. Wrote. Written.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "written": {
+    "rate": "-15%",
+    "text": "Written",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wrote": {
+    "rate": "-15%",
+    "text": "Wrote",
+    "voice": "en-US-AndrewNeural"
+  },
+  "wrung": {
+    "rate": "-15%",
+    "text": "Wrung",
+    "voice": "en-US-AndrewNeural"
+  },
+  "x": {
+    "rate": "-15%",
+    "text": "Ex.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "y": {
+    "rate": "-15%",
+    "text": "Why.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "you": {
+    "rate": "-15%",
+    "text": "You",
+    "voice": "en-US-AndrewNeural"
+  },
+  "you-all-work-very-hard": {
+    "rate": "-15%",
+    "text": "You all work very hard.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "you-are-ready-for-the-test": {
+    "rate": "-15%",
+    "text": "You are ready for the test.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "you-you-your-yours-yourself": {
+    "rate": "-15%",
+    "text": "You, you, your, yours, yourself.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "you-you-your-yours-yourselves": {
+    "rate": "-15%",
+    "text": "You. you. your. yours. yourselves.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "your": {
+    "rate": "-15%",
+    "text": "your",
+    "voice": "en-US-AndrewNeural"
+  },
+  "your-notebook-is-on-the-desk": {
+    "rate": "-15%",
+    "text": "Your notebook is on the desk.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "yours": {
+    "rate": "-15%",
+    "text": "yours",
+    "voice": "en-US-AndrewNeural"
+  },
+  "yourself": {
+    "rate": "-15%",
+    "text": "yourself",
+    "voice": "en-US-AndrewNeural"
+  },
+  "yourselves": {
+    "rate": "-15%",
+    "text": "yourselves",
+    "voice": "en-US-AndrewNeural"
+  },
+  "z": {
+    "rate": "-15%",
+    "text": "Zee.",
+    "voice": "en-US-AndrewNeural"
+  }
+}

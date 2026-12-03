@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-display: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --bg-paper: #FAF8F5;
+  --bg-surface: #FFFFFF;
+  --bg-inset: #F3EFE6;
+  --bg-header: color-mix(in srgb, #FAF8F5 94%, transparent);
+  --bg-nav-mobile: color-mix(in srgb, #FFFFFF 95%, transparent);
+  --border-hairline: #E6E1D6;
+
+  --text-ink: #18181B;
+  --text-muted: #52525B;
+  --text-subtle: #66615B;
+
+  --accent-teal: #0F766E;
+  --accent-teal-solid: #0F766E;
+  --accent-teal-hover: #115E59;
+  --accent-teal-soft: #F0FDFA;
+  --accent-teal-border: #99F6E4;
+
+  --accent-ochre: #C2410C;
+  --accent-ochre-soft: #FFF7ED;
+  --accent-ochre-border: #FED7AA;
+
+  --accent-danger: #B91C1C;
+  --accent-danger-soft: #FEF2F2;
+  --accent-danger-border: #FECACA;
+
+  --btn-ink-bg: #18181B;
+  --btn-ink-hover: #27272A;
+  --btn-ink-text: #FAF8F5;
+
+  --card-back-bg: #18181B;
+  --card-back-border: #18181B;
+  --card-back-text: #FAF8F5;
+  --card-back-muted: #D6D1C7;
+  --card-back-accent: #99F6E4;
+}
+
+:root.dark {
+  --bg-paper: #141311;
+  --bg-surface: #1C1A17;
+  --bg-inset: #25221E;
+  --bg-header: color-mix(in srgb, #141311 94%, transparent);
+  --bg-nav-mobile: color-mix(in srgb, #1C1A17 95%, transparent);
+  --border-hairline: #312D27;
+
+  --text-ink: #F4F1EA;
+  --text-muted: #A8A29E;
+  --text-subtle: #9C968F;
+
+  --accent-teal: #2DD4BF;
+  --accent-teal-solid: #0F766E;
+  --accent-teal-hover: #115E59;
+  --accent-teal-soft: #0F2926;
+  --accent-teal-border: #115E59;
+
+  --accent-ochre: #FB923C;
+  --accent-ochre-soft: #2A1A10;
+  --accent-ochre-border: #7C2D12;
+
+  --accent-danger: #F87171;
+  --accent-danger-soft: #2B1517;
+  --accent-danger-border: #7F1D1D;
+
+  --btn-ink-bg: #F4F1EA;
+  --btn-ink-hover: #E7E2D8;
+  --btn-ink-text: #141311;
+
+  --card-back-bg: #0F2926;
+  --card-back-border: #115E59;
+  --card-back-text: #F4F1EA;
+  --card-back-muted: #B8D4D0;
+  --card-back-accent: #5EEAD4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-paper);
+    color: var(--text-ink);
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  /* Avoid duplicate native clear button next to custom clear control */
+  input[type="search"]::-webkit-search-cancel-button,
+  input[type="search"]::-webkit-search-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Hide scrollbars cleanly on horizontal pill rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Tactile 3D flashcard perspective */
+.card-perspective {
+  perspective: 1200px;
+}
+
+.card-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.card-backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
