@@ -145,14 +145,14 @@ export function FlashcardsView({
   if (!activeDeck) return null;
 
   return (
-    <div className="space-y-4 sm:space-y-6">
+    <div className="space-y-3 sm:space-y-6">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-3 pb-4 sm:pb-5 border-b border-[var(--border-hairline)]">
-        <div className="space-y-1">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-1.5 sm:gap-3 pb-3 sm:pb-5 border-b border-[var(--border-hairline)]">
+        <div className="space-y-0.5 sm:space-y-1">
           <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[var(--text-ink)]">
             Flashcards por Mazo
           </h1>
-          <p className="text-xs sm:text-sm text-[var(--text-muted)] max-w-prose">
+          <p className="text-sm leading-snug text-[var(--text-muted)] max-w-prose">
             Toca la tarjeta para girarla, escucha la pronunciación y clasifica entre Repasar o Dominado.
           </p>
         </div>
@@ -162,7 +162,7 @@ export function FlashcardsView({
       </div>
 
       {/* Responsive Split: Horizontal Deck Rail on Mobile + Sidebar on Desktop */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 lg:gap-6 items-start">
         {/* Decks List */}
         <div className="lg:col-span-4 relative">
           <aside
@@ -185,7 +185,7 @@ export function FlashcardsView({
                   key={deck.id}
                   type="button"
                   onClick={() => handleSelectDeck(deck.id)}
-                  className={`min-w-[228px] max-w-[244px] lg:min-w-0 lg:max-w-none shrink-0 lg:w-full text-left p-3.5 lg:p-4 rounded-2xl border transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`min-w-[228px] max-w-[244px] lg:min-w-0 lg:max-w-none shrink-0 lg:w-full text-left p-2.5 sm:p-3.5 lg:p-4 rounded-2xl border transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                     isSelected
                       ? 'bg-[var(--bg-surface)] border-[var(--text-ink)]'
                       : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] hover:border-[var(--text-subtle)]'
@@ -204,7 +204,7 @@ export function FlashcardsView({
                   <p className="hidden lg:block text-xs text-[var(--text-muted)] mt-0.5 line-clamp-2">
                     {deck.description}
                   </p>
-                  <div className="mt-2.5 lg:mt-3 h-1 w-full bg-[var(--bg-inset)] rounded-full overflow-hidden">
+                  <div className="mt-1.5 sm:mt-2.5 lg:mt-3 h-1 w-full bg-[var(--bg-inset)] rounded-full overflow-hidden">
                     <div
                       className={`h-full transition-all duration-200 ${
                         isSelected ? 'bg-[var(--accent-teal-solid)]' : 'bg-[var(--text-subtle)]'
@@ -223,67 +223,73 @@ export function FlashcardsView({
         </div>
 
         {/* Active Study Stage */}
-        <div className="lg:col-span-8 space-y-4">
+        <div className="lg:col-span-8 space-y-2.5 sm:space-y-4">
           {/* Deck Filter Toolbar */}
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex flex-wrap items-center gap-1.5" role="tablist">
-              {(
-                [
-                  { id: 'all', label: 'Todas', count: deckStats.total },
-                  { id: 'pending', label: 'Pendientes', count: deckStats.pending },
-                  { id: 'review', label: 'Repasar', count: deckStats.review },
-                  { id: 'mastered', label: 'Dominadas', count: deckStats.mastered },
-                ] as const
-              ).map((tab) => {
-                const active = statusFilter === tab.id;
-                return (
-                  <button
-                    key={tab.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={active}
-                    onClick={() => {
-                      setStatusFilter(tab.id);
-                      setCardIndex(0);
-                      setIsFlipped(false);
-                    }}
-                    className={`min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap shrink-0 flex items-center gap-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-                      active
-                        ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
-                        : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
-                    }`}
-                  >
-                    <span>{tab.label}</span>
-                    <span
-                      className={`font-mono tabular-nums ${
-                        active ? 'opacity-75' : 'text-[var(--text-subtle)]'
+          <div className="relative">
+            <div className="flex items-center sm:justify-between gap-1.5 sm:gap-2 overflow-x-auto whitespace-nowrap pr-6 sm:pr-0 sm:overflow-visible no-scrollbar">
+              <div className="flex items-center gap-1.5 shrink-0 sm:flex-wrap" role="tablist">
+                {(
+                  [
+                    { id: 'all', label: 'Todas', count: deckStats.total },
+                    { id: 'pending', label: 'Pendientes', count: deckStats.pending },
+                    { id: 'review', label: 'Repasar', count: deckStats.review },
+                    { id: 'mastered', label: 'Dominadas', count: deckStats.mastered },
+                  ] as const
+                ).map((tab) => {
+                  const active = statusFilter === tab.id;
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => {
+                        setStatusFilter(tab.id);
+                        setCardIndex(0);
+                        setIsFlipped(false);
+                      }}
+                      className={`min-h-[38px] sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap shrink-0 flex items-center gap-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                        active
+                          ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
+                          : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
                       }`}
                     >
-                      {tab.count}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
+                      <span>{tab.label}</span>
+                      <span
+                        className={`font-mono tabular-nums ${
+                          active ? 'opacity-75' : 'text-[var(--text-subtle)]'
+                        }`}
+                      >
+                        {tab.count}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
 
-            <button
-              type="button"
-              onClick={() => {
-                setIsShuffled((s) => !s);
-                setShuffleSeed((n) => n + 1);
-                setCardIndex(0);
-                setIsFlipped(false);
-              }}
-              aria-pressed={isShuffled}
-              className={`min-h-[40px] px-3 py-1.5 rounded-xl border text-xs font-medium inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-                isShuffled
-                  ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
-                  : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
-              }`}
-            >
-              <Shuffle className="w-3.5 h-3.5" strokeWidth={1.65} />
-              <span>{isShuffled ? 'Mezclado' : 'Mezclar'}</span>
-            </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setIsShuffled((s) => !s);
+                  setShuffleSeed((n) => n + 1);
+                  setCardIndex(0);
+                  setIsFlipped(false);
+                }}
+                aria-pressed={isShuffled}
+                className={`min-h-[38px] sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-xl border text-xs font-medium inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                  isShuffled
+                    ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
+                    : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
+                }`}
+              >
+                <Shuffle className="w-3.5 h-3.5" strokeWidth={1.65} />
+                <span>{isShuffled ? 'Mezclado' : 'Mezclar'}</span>
+              </button>
+            </div>
+            <div
+              aria-hidden="true"
+              className="pointer-events-none sm:hidden absolute right-0 top-0 bottom-0 w-7 bg-gradient-to-l from-[var(--bg-paper)] to-transparent"
+            />
           </div>
 
           {!activeCard ? (
@@ -350,7 +356,7 @@ export function FlashcardsView({
                   }`}
                 >
                   {/* Front Face */}
-                  <div className="col-start-1 row-start-1 min-h-[290px] sm:min-h-[330px] card-backface-hidden bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-5 sm:p-8 flex flex-col justify-between gap-4">
+                  <div className="col-start-1 row-start-1 min-h-[212px] sm:min-h-[330px] card-backface-hidden bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-4 sm:p-8 flex flex-col justify-between gap-3 sm:gap-4">
                     <div className="flex items-center justify-between gap-3">
                       <span className="text-xs text-[var(--text-muted)]">
                         {activeCard.frontSubtitle ?? 'Frente'}
@@ -373,7 +379,7 @@ export function FlashcardsView({
                     </div>
 
                     <div className="text-center space-y-2 py-1 sm:py-2">
-                      <div className="font-serif text-2xl sm:text-4xl font-semibold tracking-tight leading-tight text-[var(--text-ink)]">
+                      <div className="font-serif text-[34px] sm:text-4xl font-semibold tracking-tight leading-tight text-[var(--text-ink)]">
                         {activeCard.frontTitle}
                       </div>
                       {activeCard.frontMeta && (
@@ -387,7 +393,7 @@ export function FlashcardsView({
                   </div>
 
                   {/* Back Face */}
-                  <div className="col-start-1 row-start-1 min-h-[290px] sm:min-h-[330px] card-backface-hidden card-rotate-y-180 bg-[var(--card-back-bg)] text-[var(--card-back-text)] border border-[var(--card-back-border)] rounded-2xl p-5 sm:p-8 flex flex-col justify-between gap-4">
+                  <div className="col-start-1 row-start-1 min-h-[212px] sm:min-h-[330px] card-backface-hidden card-rotate-y-180 bg-[var(--card-back-bg)] text-[var(--card-back-text)] border border-[var(--card-back-border)] rounded-2xl p-4 sm:p-8 flex flex-col justify-between gap-3 sm:gap-4">
                     <div className="flex items-center justify-between gap-3">
                       <span className="text-xs text-[var(--card-back-muted)]">Respuesta</span>
                       <button
@@ -415,7 +421,7 @@ export function FlashcardsView({
                     </div>
 
                     <div className="text-center space-y-2.5 py-1 sm:py-2">
-                      <div className="font-serif text-xl sm:text-3xl font-semibold tracking-tight leading-snug">
+                      <div className="font-serif text-2xl sm:text-3xl font-semibold tracking-tight leading-snug">
                         {activeCard.backTitle}
                       </div>
                       {activeCard.backDetail && (
@@ -438,12 +444,12 @@ export function FlashcardsView({
               </div>
 
               {/* Thumb-Friendly Controls */}
-              <div className="grid grid-cols-12 gap-2.5 pt-1">
+              <div className="grid grid-cols-12 gap-2.5 pt-0.5 sm:pt-1">
                 <button
                   type="button"
                   onClick={() => goToIndex(safeIndex - 1)}
                   aria-label="Tarjeta anterior"
-                  className="col-span-2 min-h-[52px] rounded-xl bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-ink)] flex items-center justify-center hover:border-[var(--text-subtle)] active:scale-[0.97] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                  className="col-span-2 min-h-[48px] sm:min-h-[52px] rounded-xl bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-ink)] flex items-center justify-center hover:border-[var(--text-subtle)] active:scale-[0.97] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
                 >
                   <ChevronLeft className="w-5 h-5" strokeWidth={1.65} />
                 </button>
@@ -451,7 +457,7 @@ export function FlashcardsView({
                 <button
                   type="button"
                   onClick={() => handleMark('review')}
-                  className={`col-span-4 min-h-[52px] px-3 rounded-xl border text-sm font-medium inline-flex items-center justify-center gap-1.5 active:scale-[0.98] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`col-span-4 min-h-[48px] sm:min-h-[52px] px-3 rounded-xl border text-sm font-medium inline-flex items-center justify-center gap-1.5 active:scale-[0.98] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
                     currentCardStatus === 'review'
                       ? 'bg-[var(--accent-ochre-soft)] border-[var(--accent-ochre)] text-[var(--accent-ochre)]'
                       : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-ink)] hover:border-[var(--accent-ochre)]'
@@ -464,7 +470,7 @@ export function FlashcardsView({
                 <button
                   type="button"
                   onClick={() => handleMark('mastered')}
-                  className={`col-span-4 min-h-[52px] px-3 rounded-xl border text-sm font-medium inline-flex items-center justify-center gap-1.5 active:scale-[0.98] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`col-span-4 min-h-[48px] sm:min-h-[52px] px-3 rounded-xl border text-sm font-medium inline-flex items-center justify-center gap-1.5 active:scale-[0.98] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
                     currentCardStatus === 'mastered'
                       ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
                       : 'bg-[var(--accent-teal-solid)] border-[var(--accent-teal-solid)] text-white hover:bg-[var(--accent-teal-hover)]'
@@ -478,7 +484,7 @@ export function FlashcardsView({
                   type="button"
                   onClick={() => goToIndex(safeIndex + 1)}
                   aria-label="Siguiente tarjeta"
-                  className="col-span-2 min-h-[52px] rounded-xl bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-ink)] flex items-center justify-center hover:border-[var(--text-subtle)] active:scale-[0.97] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                  className="col-span-2 min-h-[48px] sm:min-h-[52px] rounded-xl bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-ink)] flex items-center justify-center hover:border-[var(--text-subtle)] active:scale-[0.97] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
                 >
                   <ChevronRight className="w-5 h-5" strokeWidth={1.65} />
                 </button>

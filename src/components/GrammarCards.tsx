@@ -78,7 +78,7 @@ export function GrammarCards({
             <h3 className="font-serif text-base sm:text-lg font-semibold text-[var(--text-ink)] leading-snug">
               {card.title}
             </h3>
-            <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
+            <p className="text-sm text-[var(--text-muted)] leading-relaxed">
               {card.summary}
             </p>
           </div>
@@ -101,13 +101,13 @@ export function GrammarCards({
                 </h4>
 
                 {block.body && (
-                  <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed max-w-prose">
+                  <p className="text-sm text-[var(--text-muted)] leading-relaxed max-w-prose">
                     {block.body}
                   </p>
                 )}
 
                 {block.callout && (
-                  <div className="p-3.5 rounded-r-xl border-l-[3px] border-[var(--accent-ochre)] bg-[var(--accent-ochre-soft)] text-xs sm:text-sm text-[var(--text-ink)] leading-relaxed">
+                  <div className="p-3.5 rounded-r-xl border-l-[3px] border-[var(--accent-ochre)] bg-[var(--accent-ochre-soft)] text-sm text-[var(--text-ink)] leading-relaxed">
                     {block.callout}
                   </div>
                 )}
@@ -177,7 +177,7 @@ export function GrammarCards({
                 )}
 
                 {block.bullets && (
-                  <ul className="space-y-1.5 text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed list-disc pl-4 max-w-prose">
+                  <ul className="space-y-1.5 text-sm text-[var(--text-muted)] leading-relaxed list-disc pl-4 max-w-prose">
                     {block.bullets.map((b, idx) => (
                       <li key={idx}>{b}</li>
                     ))}

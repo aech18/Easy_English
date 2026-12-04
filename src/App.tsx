@@ -149,7 +149,7 @@ export default function App() {
       </header>
 
       {/* Main Editorial Workspace */}
-      <main className="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 md:pt-8 pb-24 md:pb-14">
+      <main className="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-6 md:pt-8 pb-24 md:pb-14">
         {activeTab === 'taller' && (
           <TallerView
             unitFilter={unitFilter}

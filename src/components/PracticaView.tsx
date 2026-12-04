@@ -538,7 +538,7 @@ export function PracticaView({
                 {/* Answer Tray */}
                 <div className="min-h-[80px] p-3.5 rounded-xl bg-[var(--bg-paper)] border border-dashed border-[var(--border-hairline)] flex flex-wrap items-center gap-2.5">
                   {woSelectedIndices.length === 0 ? (
-                    <span className="text-xs sm:text-sm text-[var(--text-subtle)]">
+                    <span className="text-sm text-[var(--text-subtle)]">
                       Toca las fichas de abajo en orden para construir la oración...
                     </span>
                   ) : (
@@ -750,7 +750,7 @@ export function PracticaView({
                         </>
                       )}
                     </div>
-                    <p className="text-xs sm:text-sm leading-relaxed text-[var(--text-ink)]">
+                    <p className="text-sm leading-relaxed text-[var(--text-ink)]">
                       {currentQuestion.explanation}
                     </p>
                   </div>

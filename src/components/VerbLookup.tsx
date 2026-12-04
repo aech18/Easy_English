@@ -179,7 +179,7 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
           <p className="font-serif text-lg font-semibold text-[var(--text-ink)]">
             Sin resultados para &ldquo;{query}&rdquo;
           </p>
-          <p className="text-xs sm:text-sm text-[var(--text-muted)]">
+          <p className="text-sm text-[var(--text-muted)]">
             Prueba buscando en infinitivo, pasado simple, participio o español, o limpia el filtro activo.
           </p>
           <button
@@ -363,42 +363,42 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
                     <button
                       type="button"
                       onClick={() => speakForm(verb, 'base', 'm-base')}
-                      className={`min-h-[52px] text-left p-2 rounded-xl border transition-colors flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                      className={`min-h-[56px] text-left p-2.5 rounded-xl border transition-colors flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                         isBasePlaying
                           ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
                           : 'bg-[var(--bg-paper)] border-[var(--border-hairline)] active:bg-[var(--bg-inset)]'
                       }`}
                     >
-                      <span className="block text-[11px] text-[var(--text-subtle)]">Base</span>
-                      <span className="block text-[13px] leading-snug break-words font-semibold text-[var(--text-ink)] mt-0.5">
+                      <span className="block text-xs text-[var(--text-subtle)]">Base</span>
+                      <span className="block text-base leading-snug break-words font-semibold text-[var(--text-ink)] mt-0.5">
                         {verb.base}
                       </span>
                     </button>
                     <button
                       type="button"
                       onClick={() => speakForm(verb, 'past', 'm-past')}
-                      className={`min-h-[52px] text-left p-2 rounded-xl border transition-colors flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                      className={`min-h-[56px] text-left p-2.5 rounded-xl border transition-colors flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                         isPastPlaying
                           ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
                           : 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal-border)]'
                       }`}
                     >
-                      <span className="block text-[11px] text-[var(--accent-teal)]">Past Simple</span>
-                      <span className="block text-[13px] leading-snug break-words font-semibold text-[var(--accent-teal)] mt-0.5">
+                      <span className="block text-xs text-[var(--accent-teal)]">Past Simple</span>
+                      <span className="block text-base leading-snug break-words font-semibold text-[var(--accent-teal)] mt-0.5">
                         {verb.past}
                       </span>
                     </button>
                     <button
                       type="button"
                       onClick={() => speakForm(verb, 'participle', 'm-part')}
-                      className={`min-h-[52px] text-left p-2 rounded-xl border transition-colors flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                      className={`min-h-[56px] text-left p-2.5 rounded-xl border transition-colors flex flex-col justify-between focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                         isPartPlaying
                           ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
                           : 'bg-[var(--bg-paper)] border-[var(--border-hairline)] active:bg-[var(--bg-inset)]'
                       }`}
                     >
-                      <span className="block text-[11px] text-[var(--text-subtle)]">Participio</span>
-                      <span className="block text-[13px] leading-snug break-words font-medium text-[var(--text-muted)] mt-0.5">
+                      <span className="block text-xs text-[var(--text-subtle)]">Participio</span>
+                      <span className="block text-base leading-snug break-words font-semibold text-[var(--text-muted)] mt-0.5">
                         {verb.participle}
                       </span>
                     </button>

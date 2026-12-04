@@ -180,7 +180,7 @@ export function TallerView({
                 type="button"
                 onClick={() => setSubView(tab.id)}
                 aria-current={active ? 'page' : undefined}
-                className={`relative min-h-[44px] py-2.5 text-xs sm:text-sm font-medium whitespace-nowrap shrink-0 inline-flex items-center gap-2 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                className={`relative min-h-[44px] py-2.5 text-sm font-medium whitespace-nowrap shrink-0 inline-flex items-center gap-2 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                   active
                     ? 'text-[var(--accent-teal)]'
                     : 'text-[var(--text-muted)] hover:text-[var(--text-ink)]'

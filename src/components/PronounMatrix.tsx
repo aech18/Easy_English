@@ -36,7 +36,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
   return (
     <section aria-label="Matriz interactiva de pronombres" className="space-y-4">
       {/* Compact Rule Note */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-[var(--text-muted)]">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-sm text-[var(--text-muted)]">
         <span>Toca cualquier celda para escuchar la pronunciación y ver el ejemplo en contexto.</span>
         <span className="shrink-0">
           Regla clave: <strong className="text-[var(--text-ink)]">My phone</strong> (con objeto) vs.{' '}
@@ -65,7 +65,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
                   &ldquo;{activeCell.sentence}&rdquo;
                 </span>
               </div>
-              <p className="text-xs sm:text-sm text-[var(--text-muted)] max-w-prose">
+              <p className="text-sm text-[var(--text-muted)] max-w-prose">
                 {activeCell.translation} — {activeColMeta.positionRule}
               </p>
             </>
@@ -74,7 +74,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
               <div className="font-serif text-xl font-semibold text-[var(--text-ink)]">
                 No aplica (—)
               </div>
-              <p className="text-xs sm:text-sm text-[var(--text-muted)] max-w-prose">
+              <p className="text-sm text-[var(--text-muted)] max-w-prose">
                 En inglés, &ldquo;It&rdquo; no tiene pronombre posesivo independiente. Usa el adjetivo posesivo &ldquo;its&rdquo; acompañado del sustantivo.
               </p>
             </>
@@ -154,7 +154,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
                     {cell ? cell.form : '—'}
                   </span>
                 </div>
-                <span className="text-xs text-[var(--text-muted)] leading-snug">
+                <span className="text-sm text-[var(--text-muted)] leading-snug">
                   {cell ? cell.sentence : 'Sin forma independiente'}
                 </span>
               </button>
