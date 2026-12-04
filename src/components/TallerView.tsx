@@ -75,6 +75,7 @@ export function TallerView({
   const tabs: Array<{
     id: TallerSubView;
     label: string;
+    shortLabel?: string;
     icon: typeof ListFilter;
     visible: boolean;
   }> = [
@@ -93,12 +94,14 @@ export function TallerView({
     {
       id: 'rules',
       label: 'Reglas y Lecturas',
+      shortLabel: 'Reglas',
       icon: BookOpen,
       visible: grammarCards.length > 0 || readings.length > 0 || gappedReadings.length > 0,
     },
     {
       id: 'vocab',
       label: alphabet.length > 0 ? 'Abecedario y Vocab.' : 'Vocabulario',
+      shortLabel: 'Vocab.',
       icon: Type,
       visible: vocabulary.length > 0 || alphabet.length > 0,
     },
@@ -110,14 +113,14 @@ export function TallerView({
     : visibleTabs[0]?.id ?? 'rules';
 
   return (
-    <div className="space-y-4 sm:space-y-6">
+    <div className="space-y-3 sm:space-y-6">
       {/* Compact Header + Inline Unit Selector (Level 1) */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div className="space-y-1">
+      <div className="flex items-center justify-between gap-2 sm:items-end sm:gap-4">
+        <div className="space-y-0.5 sm:space-y-1 min-w-0">
           <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[var(--text-ink)]">
             Curso A1
           </h1>
-          <p className="text-sm text-[var(--text-muted)] max-w-prose leading-relaxed">
+          <p className="hidden sm:block text-sm text-[var(--text-muted)] max-w-prose leading-relaxed">
             {unitFilter === 'all'
               ? 'Consulta rápida: verbos, pronombres, gramática y lecturas.'
               : UNITS.find((u) => u.id === unitFilter)?.subtitle}
@@ -169,7 +172,7 @@ export function TallerView({
       <div className="relative">
         <nav
           aria-label="Secciones del curso"
-          className="flex items-center gap-4 sm:gap-7 pr-6 sm:pr-0 border-b border-[var(--border-hairline)] overflow-x-auto no-scrollbar"
+          className="flex items-center gap-3.5 sm:gap-7 pr-8 sm:pr-0 border-b border-[var(--border-hairline)] overflow-x-auto no-scrollbar"
         >
           {visibleTabs.map((tab) => {
             const Icon = tab.icon;
@@ -187,7 +190,14 @@ export function TallerView({
                 }`}
               >
                 <Icon className="w-4 h-4 shrink-0" strokeWidth={active ? 2 : 1.65} aria-hidden="true" />
-                <span>{tab.label}</span>
+                {tab.shortLabel ? (
+                  <>
+                    <span className="sm:hidden">{tab.shortLabel}</span>
+                    <span className="hidden sm:inline">{tab.label}</span>
+                  </>
+                ) : (
+                  <span>{tab.label}</span>
+                )}
                 {active && (
                   <span
                     aria-hidden="true"

@@ -147,12 +147,12 @@ export function FlashcardsView({
   return (
     <div className="space-y-3 sm:space-y-6">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-1.5 sm:gap-3 pb-3 sm:pb-5 border-b border-[var(--border-hairline)]">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-1 sm:gap-3 pb-2.5 sm:pb-5 border-b border-[var(--border-hairline)]">
         <div className="space-y-0.5 sm:space-y-1">
           <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[var(--text-ink)]">
             Flashcards por Mazo
           </h1>
-          <p className="text-sm leading-snug text-[var(--text-muted)] max-w-prose">
+          <p className="hidden sm:block text-sm leading-snug text-[var(--text-muted)] max-w-prose">
             Toca la tarjeta para girarla, escucha la pronunciación y clasifica entre Repasar o Dominado.
           </p>
         </div>
@@ -166,7 +166,7 @@ export function FlashcardsView({
         {/* Decks List */}
         <div className="lg:col-span-4 relative">
           <aside
-            className="flex lg:flex-col gap-2.5 overflow-x-auto pb-1 pr-6 lg:pr-0 lg:pb-0 no-scrollbar"
+            className="flex lg:flex-col gap-2.5 overflow-x-auto pb-1 pr-4 lg:pr-0 lg:pb-0 no-scrollbar"
             aria-label="Mazos disponibles"
           >
             {availableDecks.map((deck) => {
@@ -276,7 +276,7 @@ export function FlashcardsView({
                   setIsFlipped(false);
                 }}
                 aria-pressed={isShuffled}
-                className={`min-h-[38px] sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-xl border text-xs font-medium inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                className={`hidden sm:inline-flex min-h-[40px] px-3 py-1.5 rounded-xl border text-xs font-medium items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                   isShuffled
                     ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
                     : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
@@ -313,12 +313,32 @@ export function FlashcardsView({
             </div>
           ) : (
             <>
-              {/* Counter + Current Status */}
-              <div className="flex items-center justify-between text-xs text-[var(--text-muted)]">
-                <span className="font-mono tabular-nums">
-                  Tarjeta <strong className="text-[var(--text-ink)]">{safeIndex + 1}</strong> de {filteredCards.length}
-                </span>
-                <span>
+              {/* Counter + Mobile Shuffle + Current Status */}
+              <div className="flex items-center justify-between gap-2 text-xs text-[var(--text-muted)]">
+                <div className="flex items-center gap-2 min-w-0">
+                  <span className="font-mono tabular-nums whitespace-nowrap">
+                    Tarjeta <strong className="text-[var(--text-ink)]">{safeIndex + 1}</strong> de {filteredCards.length}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsShuffled((s) => !s);
+                      setShuffleSeed((n) => n + 1);
+                      setCardIndex(0);
+                      setIsFlipped(false);
+                    }}
+                    aria-pressed={isShuffled}
+                    className={`sm:hidden inline-flex items-center gap-1 min-h-[28px] px-2 py-0.5 rounded-lg border text-[11px] font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                      isShuffled
+                        ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
+                        : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
+                    }`}
+                  >
+                    <Shuffle className="w-3 h-3 shrink-0" strokeWidth={1.75} />
+                    <span>{isShuffled ? 'Mezclado' : 'Mezclar'}</span>
+                  </button>
+                </div>
+                <span className="whitespace-nowrap shrink-0">
                   Estado:{' '}
                   <strong
                     className={

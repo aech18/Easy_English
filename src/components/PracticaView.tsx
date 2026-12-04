@@ -243,14 +243,14 @@ export function PracticaView({
   };
 
   return (
-    <div className="space-y-5 sm:space-y-6">
+    <div className="space-y-3.5 sm:space-y-6">
       {/* Header + Scope Switcher */}
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-4 sm:pb-5 border-b border-[var(--border-hairline)]">
-        <div className="space-y-1">
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-2.5 sm:gap-4 pb-3 sm:pb-5 border-b border-[var(--border-hairline)]">
+        <div className="space-y-0.5 sm:space-y-1">
           <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[var(--text-ink)]">
             Práctica Diaria A1
           </h1>
-          <p className="text-sm text-[var(--text-muted)] max-w-prose">
+          <p className="hidden sm:block text-sm text-[var(--text-muted)] max-w-prose">
             Reto de 10 ejercicios: caza-errores, reordenar oraciones, completar y sonido -ed.
           </p>
         </div>
@@ -588,7 +588,13 @@ export function PracticaView({
                       type="button"
                       disabled={woSelectedIndices.length !== currentQuestion.scrambledTokens.length}
                       onClick={() => handleWordOrderSubmit(currentQuestion)}
-                      className="min-h-[48px] flex-1 px-5 py-3 rounded-xl bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] text-sm font-medium hover:bg-[var(--btn-ink-hover)] disabled:opacity-35 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                      className={`min-h-[48px] flex-1 px-5 py-3 rounded-xl border text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
+                        woSelectedIndices.length === currentQuestion.scrambledTokens.length
+                          ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] border-transparent hover:bg-[var(--btn-ink-hover)]'
+                          : woSelectedIndices.length > 0
+                            ? 'bg-[var(--bg-inset)] text-[var(--text-ink)] border-[var(--border-hairline)] cursor-not-allowed'
+                            : 'bg-[var(--btn-disabled-bg)] text-[var(--btn-disabled-text)] border-[var(--btn-disabled-border)] cursor-not-allowed'
+                      }`}
                     >
                       Comprobar orden
                     </button>
@@ -596,7 +602,7 @@ export function PracticaView({
                       type="button"
                       disabled={woSelectedIndices.length === 0}
                       onClick={() => setWoSelectedIndices([])}
-                      className="min-h-[48px] px-4 py-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-sm font-medium text-[var(--text-muted)] hover:text-[var(--text-ink)] disabled:opacity-40 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                      className="min-h-[48px] px-4 py-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-sm font-medium text-[var(--text-muted)] hover:text-[var(--text-ink)] disabled:bg-[var(--btn-disabled-bg)] disabled:text-[var(--btn-disabled-text)] disabled:border-[var(--btn-disabled-border)] disabled:cursor-not-allowed transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
                     >
                       Limpiar
                     </button>

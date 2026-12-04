@@ -36,6 +36,9 @@
   --btn-ink-bg: #18181B;
   --btn-ink-hover: #27272A;
   --btn-ink-text: #FAF8F5;
+  --btn-disabled-bg: rgba(24, 24, 27, 0.04);
+  --btn-disabled-text: #71717A;
+  --btn-disabled-border: rgba(24, 24, 27, 0.10);
 
   --card-back-bg: #18181B;
   --card-back-border: #18181B;
@@ -73,6 +76,9 @@
   --btn-ink-bg: #F4F1EA;
   --btn-ink-hover: #E7E2D8;
   --btn-ink-text: #141311;
+  --btn-disabled-bg: rgba(255, 255, 255, 0.05);
+  --btn-disabled-text: #71717A;
+  --btn-disabled-border: rgba(255, 255, 255, 0.10);
 
   --card-back-bg: #0F2926;
   --card-back-border: #115E59;

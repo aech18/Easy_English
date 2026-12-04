@@ -89,10 +89,10 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
   };
 
   return (
-    <section aria-label="Buscador de verbos" className="space-y-4">
+    <section aria-label="Buscador de verbos" className="space-y-3 sm:space-y-4">
       {/* Unified Search + Filter Card */}
-      <div className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-3.5 sm:p-4 space-y-3">
-        <div className="flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-3">
+      <div className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-2.5 sm:p-4 space-y-2 sm:space-y-3">
+        <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
           <div className="relative flex-1">
             <Search
               className="w-4 h-4 text-[var(--text-subtle)] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
@@ -103,9 +103,9 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Buscar verbo (ej. go, went, read, comprar)..."
+              placeholder="Buscar verbo (inglés o español)..."
               aria-label="Buscar verbos regulares e irregulares"
-              className="w-full min-h-[44px] pl-10 pr-10 py-2 bg-[var(--bg-paper)] border border-[var(--border-hairline)] focus:border-[var(--accent-teal)] focus:bg-[var(--bg-surface)] rounded-xl text-sm text-[var(--text-ink)] placeholder:text-[var(--text-subtle)] outline-none transition-colors"
+              className="w-full min-h-[42px] sm:min-h-[44px] pl-10 pr-10 py-2 bg-[var(--bg-paper)] border border-[var(--border-hairline)] focus:border-[var(--accent-teal)] focus:bg-[var(--bg-surface)] rounded-xl text-sm text-[var(--text-ink)] placeholder:text-[var(--text-subtle)] outline-none transition-colors"
             />
             {query && (
               <button
@@ -119,44 +119,54 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
             )}
           </div>
 
-          <div className="text-xs font-mono tabular-nums text-[var(--text-muted)] whitespace-nowrap shrink-0 px-1">
+          <div
+            className={`${
+              query || filter !== 'all' ? 'block' : 'hidden sm:block'
+            } text-xs font-mono tabular-nums text-[var(--text-muted)] whitespace-nowrap shrink-0 px-1`}
+          >
             <strong className="text-[var(--text-ink)]">{filteredVerbs.length}</strong> de {verbs.length} verbos
           </div>
         </div>
 
         {/* Filter Chips */}
-        <div
-          className="flex flex-wrap items-center gap-1.5"
-          role="tablist"
-          aria-label="Filtrar verbos por categoría o sonido"
-        >
-          {filterOptions.map((opt) => {
-            const active = filter === opt.id;
-            const isPhonetic = opt.id.startsWith('/');
-            return (
-              <button
-                key={opt.id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => setFilter(opt.id)}
-                className={`min-h-[40px] sm:min-h-[38px] px-3 py-1.5 rounded-xl text-xs font-medium transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-                  active
-                    ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
-                    : 'bg-[var(--bg-inset)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
-                }`}
-              >
-                <span className={isPhonetic ? 'font-mono' : ''}>{opt.label}</span>
-                <span
-                  className={`font-mono tabular-nums text-[11px] ${
-                    active ? 'opacity-75' : 'text-[var(--text-subtle)]'
+        <div className="relative">
+          <div
+            className="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pr-6 sm:pr-0 sm:flex-wrap sm:overflow-visible no-scrollbar"
+            role="tablist"
+            aria-label="Filtrar verbos por categoría o sonido"
+          >
+            {filterOptions.map((opt) => {
+              const active = filter === opt.id;
+              const isPhonetic = opt.id.startsWith('/');
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setFilter(opt.id)}
+                  className={`min-h-[36px] sm:min-h-[38px] px-2.5 sm:px-3 py-1 rounded-xl text-xs font-medium transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                    active
+                      ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
+                      : 'bg-[var(--bg-inset)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
                   }`}
                 >
-                  {opt.count}
-                </span>
-              </button>
-            );
-          })}
+                  <span className={isPhonetic ? 'font-mono' : ''}>{opt.label}</span>
+                  <span
+                    className={`font-mono tabular-nums text-[11px] ${
+                      active ? 'opacity-75' : 'text-[var(--text-subtle)]'
+                    }`}
+                  >
+                    {opt.count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none sm:hidden absolute right-0 top-0 bottom-0 w-7 bg-gradient-to-l from-[var(--bg-surface)] to-transparent"
+          />
         </div>
 
         {activeEdRule && (
@@ -320,7 +330,7 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
               return (
                 <article
                   key={verb.id}
-                  className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-4 space-y-3"
+                  className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-3.5 space-y-2.5"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
