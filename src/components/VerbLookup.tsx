@@ -105,7 +105,7 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Buscar verbo (inglés o español)..."
               aria-label="Buscar verbos regulares e irregulares"
-              className="w-full min-h-[42px] sm:min-h-[44px] pl-10 pr-10 py-2 bg-[var(--bg-paper)] border border-[var(--border-hairline)] focus:border-[var(--accent-teal)] focus:bg-[var(--bg-surface)] rounded-xl text-sm text-[var(--text-ink)] placeholder:text-[var(--text-subtle)] outline-none transition-colors"
+              className="w-full min-h-[42px] sm:min-h-[44px] pl-10 pr-10 py-2 bg-[var(--bg-paper)] border border-[var(--border-hairline)] focus:border-[var(--accent-teal)] focus:bg-[var(--bg-surface)] rounded-xl text-base text-[var(--text-ink)] placeholder:text-[var(--text-subtle)] outline-none transition-colors"
             />
             {query && (
               <button
@@ -122,7 +122,7 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
           <div
             className={`${
               query || filter !== 'all' ? 'block' : 'hidden sm:block'
-            } text-xs font-mono tabular-nums text-[var(--text-muted)] whitespace-nowrap shrink-0 px-1`}
+            } text-sm font-mono tabular-nums text-[var(--text-muted)] whitespace-nowrap shrink-0 px-1`}
           >
             <strong className="text-[var(--text-ink)]">{filteredVerbs.length}</strong> de {verbs.length} verbos
           </div>
@@ -145,7 +145,7 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
                   role="tab"
                   aria-selected={active}
                   onClick={() => setFilter(opt.id)}
-                  className={`min-h-[36px] sm:min-h-[38px] px-2.5 sm:px-3 py-1 rounded-xl text-xs font-medium transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`min-h-[36px] sm:min-h-[38px] px-2.5 sm:px-3 py-1 rounded-xl text-sm font-medium transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                     active
                       ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
                       : 'bg-[var(--bg-inset)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
@@ -153,7 +153,7 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
                 >
                   <span className={isPhonetic ? 'font-mono' : ''}>{opt.label}</span>
                   <span
-                    className={`font-mono tabular-nums text-[11px] ${
+                    className={`font-mono tabular-nums text-xs ${
                       active ? 'opacity-75' : 'text-[var(--text-subtle)]'
                     }`}
                   >
@@ -334,13 +334,13 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
-                      <div className="flex items-center gap-2 text-xs">
+                      <div className="flex items-center gap-2 text-[13px]">
                         <span className="text-[var(--text-muted)]">
                           {verb.type === 'irregular' ? 'Irregular' : 'Regular'}
                         </span>
                         {verb.edSound && (
                           <span
-                            className={`inline-flex items-center px-1.5 py-0.5 rounded-md border font-mono text-[11px] font-medium ${getEdBadgeStyle(
+                            className={`inline-flex items-center px-1.5 py-0.5 rounded-md border font-mono text-xs font-medium ${getEdBadgeStyle(
                               verb.edSound
                             )}`}
                           >
@@ -348,11 +348,11 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
                           </span>
                         )}
                       </div>
-                      <h3 className="font-serif text-base font-semibold text-[var(--text-ink)] mt-1 leading-snug">
+                      <h3 className="font-serif text-lg font-semibold text-[var(--text-ink)] mt-1 leading-snug">
                         {verb.spanish}
                       </h3>
                       {verb.note && (
-                        <p className="text-xs text-[var(--text-subtle)] mt-0.5 leading-snug">{verb.note}</p>
+                        <p className="text-[13px] text-[var(--text-subtle)] mt-0.5 leading-snug">{verb.note}</p>
                       )}
                     </div>
                     <button
@@ -379,8 +379,8 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
                           : 'bg-[var(--bg-paper)] border-[var(--border-hairline)] active:bg-[var(--bg-inset)]'
                       }`}
                     >
-                      <span className="block text-xs text-[var(--text-subtle)]">Base</span>
-                      <span className="block text-base leading-snug break-words font-semibold text-[var(--text-ink)] mt-0.5">
+                      <span className="block text-[13px] text-[var(--text-subtle)]">Base</span>
+                      <span className="block text-[17px] leading-tight break-words font-semibold text-[var(--text-ink)] mt-0.5">
                         {verb.base}
                       </span>
                     </button>
@@ -393,8 +393,8 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
                           : 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal-border)]'
                       }`}
                     >
-                      <span className="block text-xs text-[var(--accent-teal)]">Past Simple</span>
-                      <span className="block text-base leading-snug break-words font-semibold text-[var(--accent-teal)] mt-0.5">
+                      <span className="block text-[13px] text-[var(--accent-teal)]">Past Simple</span>
+                      <span className="block text-[17px] leading-tight break-words font-semibold text-[var(--accent-teal)] mt-0.5">
                         {verb.past}
                       </span>
                     </button>
@@ -407,8 +407,8 @@ export function VerbLookup({ verbs }: VerbLookupProps) {
                           : 'bg-[var(--bg-paper)] border-[var(--border-hairline)] active:bg-[var(--bg-inset)]'
                       }`}
                     >
-                      <span className="block text-xs text-[var(--text-subtle)]">Participio</span>
-                      <span className="block text-base leading-snug break-words font-semibold text-[var(--text-muted)] mt-0.5">
+                      <span className="block text-[13px] text-[var(--text-subtle)]">Participio</span>
+                      <span className="block text-[17px] leading-tight break-words font-semibold text-[var(--text-muted)] mt-0.5">
                         {verb.participle}
                       </span>
                     </button>

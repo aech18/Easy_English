@@ -149,14 +149,14 @@ export function FlashcardsView({
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-1 sm:gap-3 pb-2.5 sm:pb-5 border-b border-[var(--border-hairline)]">
         <div className="space-y-0.5 sm:space-y-1">
-          <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[var(--text-ink)]">
+          <h1 className="font-serif text-[28px] sm:text-3xl font-semibold text-[var(--text-ink)]">
             Flashcards por Mazo
           </h1>
           <p className="hidden sm:block text-sm leading-snug text-[var(--text-muted)] max-w-prose">
             Toca la tarjeta para girarla, escucha la pronunciación y clasifica entre Repasar o Dominado.
           </p>
         </div>
-        <div className="text-xs font-mono tabular-nums text-[var(--text-muted)] shrink-0">
+        <div className="text-sm font-mono tabular-nums text-[var(--text-muted)] shrink-0">
           Dominadas en este mazo: <strong className="text-[var(--accent-teal)]">{deckStats.mastered}</strong> / {deckStats.total}
         </div>
       </div>
@@ -191,14 +191,14 @@ export function FlashcardsView({
                       : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] hover:border-[var(--text-subtle)]'
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-2 text-xs text-[var(--text-muted)]">
+                  <div className="flex items-center justify-between gap-2 text-[13px] text-[var(--text-muted)]">
                     <span>{unitLabel}</span>
                     <span className="font-mono tabular-nums">
                       {masteredCount}/{deck.cards.length}
                       {reviewCount > 0 ? ` (${reviewCount} rep.)` : ''}
                     </span>
                   </div>
-                  <h2 className="font-serif text-sm lg:text-base font-semibold text-[var(--text-ink)] mt-1 line-clamp-2 leading-snug">
+                  <h2 className="font-serif text-base font-semibold text-[var(--text-ink)] mt-1 line-clamp-2 leading-snug">
                     {deck.title}
                   </h2>
                   <p className="hidden lg:block text-xs text-[var(--text-muted)] mt-0.5 line-clamp-2">
@@ -248,7 +248,7 @@ export function FlashcardsView({
                         setCardIndex(0);
                         setIsFlipped(false);
                       }}
-                      className={`min-h-[38px] sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap shrink-0 flex items-center gap-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                      className={`min-h-[38px] sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-xl text-sm font-medium whitespace-nowrap shrink-0 flex items-center gap-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                         active
                           ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
                           : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
@@ -256,7 +256,7 @@ export function FlashcardsView({
                     >
                       <span>{tab.label}</span>
                       <span
-                        className={`font-mono tabular-nums ${
+                        className={`font-mono tabular-nums text-xs ${
                           active ? 'opacity-75' : 'text-[var(--text-subtle)]'
                         }`}
                       >
@@ -276,7 +276,7 @@ export function FlashcardsView({
                   setIsFlipped(false);
                 }}
                 aria-pressed={isShuffled}
-                className={`hidden sm:inline-flex min-h-[40px] px-3 py-1.5 rounded-xl border text-xs font-medium items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                className={`hidden sm:inline-flex min-h-[40px] px-3 py-1.5 rounded-xl border text-sm font-medium items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                   isShuffled
                     ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
                     : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
@@ -314,7 +314,7 @@ export function FlashcardsView({
           ) : (
             <>
               {/* Counter + Mobile Shuffle + Current Status */}
-              <div className="flex items-center justify-between gap-2 text-xs text-[var(--text-muted)]">
+              <div className="flex items-center justify-between gap-2 text-[13px] sm:text-sm text-[var(--text-muted)]">
                 <div className="flex items-center gap-2 min-w-0">
                   <span className="font-mono tabular-nums whitespace-nowrap">
                     Tarjeta <strong className="text-[var(--text-ink)]">{safeIndex + 1}</strong> de {filteredCards.length}
@@ -328,7 +328,7 @@ export function FlashcardsView({
                       setIsFlipped(false);
                     }}
                     aria-pressed={isShuffled}
-                    className={`sm:hidden inline-flex items-center gap-1 min-h-[28px] px-2 py-0.5 rounded-lg border text-[11px] font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                    className={`sm:hidden inline-flex items-center gap-1 min-h-[28px] px-2 py-0.5 rounded-lg border text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                       isShuffled
                         ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
                         : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
@@ -378,7 +378,7 @@ export function FlashcardsView({
                   {/* Front Face */}
                   <div className="col-start-1 row-start-1 min-h-[212px] sm:min-h-[330px] card-backface-hidden bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-4 sm:p-8 flex flex-col justify-between gap-3 sm:gap-4">
                     <div className="flex items-center justify-between gap-3">
-                      <span className="text-xs text-[var(--text-muted)]">
+                      <span className="text-sm text-[var(--text-muted)]">
                         {activeCard.frontSubtitle ?? 'Frente'}
                       </span>
                       <button
@@ -399,15 +399,15 @@ export function FlashcardsView({
                     </div>
 
                     <div className="text-center space-y-2 py-1 sm:py-2">
-                      <div className="font-serif text-[34px] sm:text-4xl font-semibold tracking-tight leading-tight text-[var(--text-ink)]">
+                      <div className="font-serif text-4xl sm:text-[42px] font-semibold tracking-tight leading-tight text-[var(--text-ink)]">
                         {activeCard.frontTitle}
                       </div>
                       {activeCard.frontMeta && (
-                        <p className="text-sm sm:text-base text-[var(--text-muted)]">{activeCard.frontMeta}</p>
+                        <p className="text-base text-[var(--text-muted)]">{activeCard.frontMeta}</p>
                       )}
                     </div>
 
-                    <div className="text-center text-xs text-[var(--text-subtle)]">
+                    <div className="text-center text-[13px] text-[var(--text-subtle)]">
                       Toca la tarjeta para ver la respuesta
                     </div>
                   </div>
@@ -415,7 +415,7 @@ export function FlashcardsView({
                   {/* Back Face */}
                   <div className="col-start-1 row-start-1 min-h-[212px] sm:min-h-[330px] card-backface-hidden card-rotate-y-180 bg-[var(--card-back-bg)] text-[var(--card-back-text)] border border-[var(--card-back-border)] rounded-2xl p-4 sm:p-8 flex flex-col justify-between gap-3 sm:gap-4">
                     <div className="flex items-center justify-between gap-3">
-                      <span className="text-xs text-[var(--card-back-muted)]">Respuesta</span>
+                      <span className="text-sm text-[var(--card-back-muted)]">Respuesta</span>
                       <button
                         type="button"
                         onClick={(e) => {
@@ -441,22 +441,22 @@ export function FlashcardsView({
                     </div>
 
                     <div className="text-center space-y-2.5 py-1 sm:py-2">
-                      <div className="font-serif text-2xl sm:text-3xl font-semibold tracking-tight leading-snug">
+                      <div className="font-serif text-[26px] sm:text-3xl font-semibold tracking-tight leading-snug">
                         {activeCard.backTitle}
                       </div>
                       {activeCard.backDetail && (
-                        <p className="text-sm text-[var(--card-back-muted)] max-w-lg mx-auto leading-relaxed">
+                        <p className="text-[15px] text-[var(--card-back-muted)] max-w-lg mx-auto leading-relaxed">
                           {activeCard.backDetail}
                         </p>
                       )}
                       {activeCard.exampleEn && (
-                        <p className="text-xs sm:text-sm font-mono text-[var(--card-back-accent)] pt-1">
+                        <p className="text-sm font-mono text-[var(--card-back-accent)] pt-1">
                           {activeCard.exampleEn}
                         </p>
                       )}
                     </div>
 
-                    <div className="text-center text-xs text-[var(--card-back-muted)]">
+                    <div className="text-center text-[13px] text-[var(--card-back-muted)]">
                       Toca para volver al frente
                     </div>
                   </div>
@@ -477,7 +477,7 @@ export function FlashcardsView({
                 <button
                   type="button"
                   onClick={() => handleMark('review')}
-                  className={`col-span-4 min-h-[48px] sm:min-h-[52px] px-3 rounded-xl border text-sm font-medium inline-flex items-center justify-center gap-1.5 active:scale-[0.98] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`col-span-4 min-h-[48px] sm:min-h-[52px] px-3 rounded-xl border text-base font-medium inline-flex items-center justify-center gap-1.5 active:scale-[0.98] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
                     currentCardStatus === 'review'
                       ? 'bg-[var(--accent-ochre-soft)] border-[var(--accent-ochre)] text-[var(--accent-ochre)]'
                       : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-ink)] hover:border-[var(--accent-ochre)]'
@@ -490,7 +490,7 @@ export function FlashcardsView({
                 <button
                   type="button"
                   onClick={() => handleMark('mastered')}
-                  className={`col-span-4 min-h-[48px] sm:min-h-[52px] px-3 rounded-xl border text-sm font-medium inline-flex items-center justify-center gap-1.5 active:scale-[0.98] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`col-span-4 min-h-[48px] sm:min-h-[52px] px-3 rounded-xl border text-base font-medium inline-flex items-center justify-center gap-1.5 active:scale-[0.98] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
                     currentCardStatus === 'mastered'
                       ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
                       : 'bg-[var(--accent-teal-solid)] border-[var(--accent-teal-solid)] text-white hover:bg-[var(--accent-teal-hover)]'

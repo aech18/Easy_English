@@ -247,7 +247,7 @@ export function PracticaView({
       {/* Header + Scope Switcher */}
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-2.5 sm:gap-4 pb-3 sm:pb-5 border-b border-[var(--border-hairline)]">
         <div className="space-y-0.5 sm:space-y-1">
-          <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[var(--text-ink)]">
+          <h1 className="font-serif text-[28px] sm:text-3xl font-semibold text-[var(--text-ink)]">
             Práctica Diaria A1
           </h1>
           <p className="hidden sm:block text-sm text-[var(--text-muted)] max-w-prose">
@@ -265,7 +265,7 @@ export function PracticaView({
             role="tab"
             aria-selected={unitFilter === 'all'}
             onClick={() => startFreshChallenge('all', false)}
-            className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-1 rounded-full text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+            className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-1 rounded-full text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
               unitFilter === 'all'
                 ? 'bg-[var(--bg-surface)] text-[var(--text-ink)] border border-[var(--border-hairline)]'
                 : 'text-[var(--text-muted)] hover:text-[var(--text-ink)] border border-transparent'
@@ -282,7 +282,7 @@ export function PracticaView({
                 role="tab"
                 aria-selected={active}
                 onClick={() => startFreshChallenge(unit.id, false)}
-                className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-1 rounded-full text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-1 rounded-full text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                   active
                     ? 'bg-[var(--bg-surface)] text-[var(--text-ink)] border border-[var(--border-hairline)]'
                     : 'text-[var(--text-muted)] hover:text-[var(--text-ink)] border border-transparent'
@@ -433,7 +433,7 @@ export function PracticaView({
         <div className="max-w-3xl mx-auto space-y-4">
           {/* Progress Header */}
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-xs text-[var(--text-muted)]">
+            <div className="flex items-center justify-between text-sm text-[var(--text-muted)]">
               <div className="flex items-center gap-2">
                 <span className="font-mono font-semibold tabular-nums text-[var(--text-ink)]">
                   {String(currentIndex + 1).padStart(2, '0')} / {String(questions.length).padStart(2, '0')}
@@ -459,7 +459,7 @@ export function PracticaView({
 
           {/* Question Card */}
           <div className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-5 sm:p-7 space-y-5 sm:space-y-6">
-            <p className="font-serif text-lg sm:text-xl font-medium text-[var(--text-ink)] leading-snug">
+            <p className="font-serif text-xl sm:text-2xl font-medium text-[var(--text-ink)] leading-snug">
               {currentQuestion.prompt}
             </p>
 
@@ -508,7 +508,7 @@ export function PracticaView({
                           key={opt}
                           type="button"
                           onClick={() => handleErrorHunterCorrection(currentQuestion, opt)}
-                          className="min-h-[54px] px-4 py-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] hover:border-[var(--accent-teal)] hover:text-[var(--accent-teal)] text-sm sm:text-base font-semibold text-[var(--text-ink)] transition-colors flex items-center justify-start gap-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                          className="min-h-[54px] px-4 py-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] hover:border-[var(--accent-teal)] hover:text-[var(--accent-teal)] text-base font-semibold text-[var(--text-ink)] transition-colors flex items-center justify-start gap-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
                         >
                           <span className="font-mono text-xs text-[var(--text-subtle)] shrink-0">
                             {OPTION_LETTERS[idx]}.
@@ -531,7 +531,7 @@ export function PracticaView({
             {/* TYPE 2: WORD ORDER */}
             {currentQuestion.kind === 'word-order' && (
               <div className="space-y-5">
-                <div className="font-mono text-xs font-medium text-[var(--accent-teal)]">
+                <div className="font-mono text-sm font-medium text-[var(--accent-teal)]">
                   {currentQuestion.tagLabel}
                 </div>
 
@@ -549,7 +549,7 @@ export function PracticaView({
                         disabled={isSubmitted}
                         onClick={() => handleWordOrderRemove(pos)}
                         aria-label={`Quitar "${currentQuestion.scrambledTokens[poolIdx]}"`}
-                        className="min-w-[48px] min-h-[48px] px-3.5 py-2.5 rounded-xl bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] text-sm sm:text-base font-medium inline-flex items-center justify-center gap-2 active:scale-[0.97] transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                        className="min-w-[48px] min-h-[48px] px-3.5 py-2.5 rounded-xl bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] text-base font-medium inline-flex items-center justify-center gap-2 active:scale-[0.97] transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
                       >
                         <span>{currentQuestion.scrambledTokens[poolIdx]}</span>
                         {!isSubmitted && (
@@ -570,7 +570,7 @@ export function PracticaView({
                         type="button"
                         disabled={used || isSubmitted}
                         onClick={() => handleWordOrderTapPool(poolIdx)}
-                        className={`min-w-[48px] min-h-[48px] px-3.5 py-2.5 rounded-xl border text-sm sm:text-base font-medium transition-colors active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
+                        className={`min-w-[48px] min-h-[48px] px-3.5 py-2.5 rounded-xl border text-base font-medium transition-colors active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
                           used
                             ? 'bg-[var(--bg-inset)] border-[var(--border-hairline)] text-transparent select-none'
                             : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-ink)] hover:border-[var(--accent-teal)]'
@@ -588,7 +588,7 @@ export function PracticaView({
                       type="button"
                       disabled={woSelectedIndices.length !== currentQuestion.scrambledTokens.length}
                       onClick={() => handleWordOrderSubmit(currentQuestion)}
-                      className={`min-h-[48px] flex-1 px-5 py-3 rounded-xl border text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
+                      className={`min-h-[48px] flex-1 px-5 py-3 rounded-xl border text-base font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${
                         woSelectedIndices.length === currentQuestion.scrambledTokens.length
                           ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] border-transparent hover:bg-[var(--btn-ink-hover)]'
                           : woSelectedIndices.length > 0
@@ -602,7 +602,7 @@ export function PracticaView({
                       type="button"
                       disabled={woSelectedIndices.length === 0}
                       onClick={() => setWoSelectedIndices([])}
-                      className="min-h-[48px] px-4 py-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-sm font-medium text-[var(--text-muted)] hover:text-[var(--text-ink)] disabled:bg-[var(--btn-disabled-bg)] disabled:text-[var(--btn-disabled-text)] disabled:border-[var(--btn-disabled-border)] disabled:cursor-not-allowed transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                      className="min-h-[48px] px-4 py-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-base font-medium text-[var(--text-muted)] hover:text-[var(--text-ink)] disabled:bg-[var(--btn-disabled-bg)] disabled:text-[var(--btn-disabled-text)] disabled:border-[var(--btn-disabled-border)] disabled:cursor-not-allowed transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
                     >
                       Limpiar
                     </button>
@@ -614,7 +614,7 @@ export function PracticaView({
             {/* TYPE 3: FILL BLANK */}
             {currentQuestion.kind === 'fill-blank' && (
               <div className="space-y-5">
-                <div className="font-mono text-xs font-medium text-[var(--accent-teal)]">
+                <div className="font-mono text-sm font-medium text-[var(--accent-teal)]">
                   {currentQuestion.categoryLabel}
                 </div>
 
@@ -656,7 +656,7 @@ export function PracticaView({
                         type="button"
                         disabled={isSubmitted}
                         onClick={() => handleFillBlankSelect(currentQuestion, opt)}
-                        className={`min-h-[54px] px-3 sm:px-4 py-3 rounded-xl border text-sm sm:text-base font-semibold transition-colors flex items-center justify-start gap-2 sm:gap-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${style}`}
+                        className={`min-h-[54px] px-3 sm:px-4 py-3 rounded-xl border text-base font-semibold transition-colors flex items-center justify-start gap-2 sm:gap-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${style}`}
                       >
                         <span className="font-mono text-xs opacity-65 shrink-0">
                           {OPTION_LETTERS[idx]}.
@@ -674,10 +674,10 @@ export function PracticaView({
               <div className="space-y-5">
                 <div className="p-5 sm:p-6 rounded-xl bg-[var(--bg-paper)] border border-[var(--border-hairline)] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div>
-                    <span className="text-xs text-[var(--text-muted)]">
+                    <span className="text-sm text-[var(--text-muted)]">
                       {currentQuestion.base} ({currentQuestion.spanish})
                     </span>
-                    <div className="font-serif text-3xl sm:text-4xl font-semibold text-[var(--text-ink)] mt-1">
+                    <div className="font-serif text-4xl font-semibold text-[var(--text-ink)] mt-1">
                       {currentQuestion.past}
                     </div>
                   </div>
@@ -690,7 +690,7 @@ export function PracticaView({
                         rate: 0.85,
                       })
                     }
-                    className="min-h-[48px] px-5 py-3 rounded-xl bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] text-sm font-medium inline-flex items-center justify-center gap-2 hover:bg-[var(--btn-ink-hover)] active:scale-[0.98] transition-colors self-start sm:self-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                    className="min-h-[48px] px-5 py-3 rounded-xl bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] text-base font-medium inline-flex items-center justify-center gap-2 hover:bg-[var(--btn-ink-hover)] active:scale-[0.98] transition-colors self-start sm:self-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
                   >
                     <Volume2 className="w-4 h-4" strokeWidth={1.65} />
                     <span>Escuchar &ldquo;{currentQuestion.past}&rdquo;</span>
@@ -721,8 +721,8 @@ export function PracticaView({
                         onClick={() => handleEdSoundSelect(currentQuestion, sound)}
                         className={`min-h-[82px] px-2 pt-3.5 pb-3 sm:px-3 rounded-xl border flex flex-col items-center justify-start gap-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${style}`}
                       >
-                        <span className="font-mono text-lg sm:text-xl font-semibold">{sound}</span>
-                        <span className="text-[11px] leading-tight text-center text-[var(--text-muted)]">
+                        <span className="font-mono text-xl sm:text-2xl font-semibold">{sound}</span>
+                        <span className="text-xs leading-tight text-center text-[var(--text-muted)]">
                           {ED_COMPACT_HINTS[sound]}
                         </span>
                       </button>
@@ -756,7 +756,7 @@ export function PracticaView({
                         </>
                       )}
                     </div>
-                    <p className="text-sm leading-relaxed text-[var(--text-ink)]">
+                    <p className="text-[15px] leading-relaxed text-[var(--text-ink)]">
                       {currentQuestion.explanation}
                     </p>
                   </div>
@@ -773,7 +773,7 @@ export function PracticaView({
                 <button
                   type="button"
                   onClick={handleNext}
-                  className="w-full min-h-[48px] px-5 py-3 rounded-xl bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] text-sm font-medium inline-flex items-center justify-center gap-2 hover:bg-[var(--btn-ink-hover)] active:scale-[0.99] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+                  className="w-full min-h-[48px] px-5 py-3 rounded-xl bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] text-base font-medium inline-flex items-center justify-center gap-2 hover:bg-[var(--btn-ink-hover)] active:scale-[0.99] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
                 >
                   <span>
                     {currentIndex + 1 >= questions.length ? 'Ver resultado final' : 'Siguiente pregunta'}

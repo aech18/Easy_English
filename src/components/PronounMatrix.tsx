@@ -111,7 +111,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
                   role="tab"
                   aria-selected={active}
                   onClick={() => handleSelectCell(row.id, selectedCol)}
-                  className={`min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-2 rounded-xl text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-2 rounded-xl text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                     active
                       ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
                       : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)]'
@@ -145,16 +145,16 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
                 }`}
               >
                 <div className="w-full flex items-baseline justify-between gap-2">
-                  <span className="text-xs font-medium text-[var(--text-muted)]">{col.label}</span>
+                  <span className="text-sm font-medium text-[var(--text-muted)]">{col.label}</span>
                   <span
-                    className={`font-serif text-lg font-semibold ${
+                    className={`font-serif text-xl font-semibold ${
                       isPlaying || isSelected ? 'text-[var(--accent-teal)]' : 'text-[var(--text-ink)]'
                     }`}
                   >
                     {cell ? cell.form : '—'}
                   </span>
                 </div>
-                <span className="text-sm text-[var(--text-muted)] leading-snug">
+                <span className="text-[15px] text-[var(--text-muted)] leading-snug">
                   {cell ? cell.sentence : 'Sin forma independiente'}
                 </span>
               </button>
@@ -254,13 +254,13 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
               }`}
             >
               <span
-                className={`block text-xs font-semibold ${
+                className={`block text-sm font-semibold ${
                   active ? 'text-[var(--accent-teal)]' : 'text-[var(--text-ink)]'
                 }`}
               >
                 {col.label}
               </span>
-              <span className="block text-xs text-[var(--text-muted)] mt-1 leading-relaxed">
+              <span className="block text-[13px] text-[var(--text-muted)] mt-1 leading-relaxed">
                 {col.positionRule}
               </span>
             </button>

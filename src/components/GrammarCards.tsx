@@ -75,10 +75,10 @@ export function GrammarCards({
               </span>
               <span>{unitLabel}</span>
             </div>
-            <h3 className="font-serif text-base sm:text-lg font-semibold text-[var(--text-ink)] leading-snug">
+            <h3 className="font-serif text-lg sm:text-xl font-semibold text-[var(--text-ink)] leading-snug">
               {card.title}
             </h3>
-            <p className="text-sm text-[var(--text-muted)] leading-relaxed">
+            <p className="text-[15px] text-[var(--text-muted)] leading-relaxed">
               {card.summary}
             </p>
           </div>
@@ -101,13 +101,13 @@ export function GrammarCards({
                 </h4>
 
                 {block.body && (
-                  <p className="text-sm text-[var(--text-muted)] leading-relaxed max-w-prose">
+                  <p className="text-[15px] text-[var(--text-muted)] leading-relaxed max-w-prose">
                     {block.body}
                   </p>
                 )}
 
                 {block.callout && (
-                  <div className="p-3.5 rounded-r-xl border-l-[3px] border-[var(--accent-ochre)] bg-[var(--accent-ochre-soft)] text-sm text-[var(--text-ink)] leading-relaxed">
+                  <div className="p-3.5 rounded-r-xl border-l-[3px] border-[var(--accent-ochre)] bg-[var(--accent-ochre-soft)] text-[15px] text-[var(--text-ink)] leading-relaxed">
                     {block.callout}
                   </div>
                 )}
@@ -118,13 +118,13 @@ export function GrammarCards({
                       <div className="sm:hidden divide-y divide-[var(--border-hairline)] border border-[var(--border-hairline)] rounded-xl overflow-hidden bg-[var(--bg-paper)]">
                         {block.table.rows.map((row, rIdx) => (
                           <div key={rIdx} className="p-3 space-y-1.5">
-                            <div className="text-sm font-semibold text-[var(--text-ink)]">
+                            <div className="text-[15px] font-semibold text-[var(--text-ink)]">
                               {row[0]}
                             </div>
                             <div className="space-y-1">
                               {row.slice(1).map((cell, cIdx) => (
-                                <div key={cIdx} className="text-xs leading-relaxed">
-                                  <span className="text-[11px] font-medium text-[var(--text-subtle)]">
+                                <div key={cIdx} className="text-sm leading-relaxed">
+                                  <span className="text-xs font-medium text-[var(--text-subtle)]">
                                     {block.table!.headers[cIdx + 1]}:{' '}
                                   </span>
                                   <span className="text-[var(--text-ink)]">{cell}</span>
@@ -177,7 +177,7 @@ export function GrammarCards({
                 )}
 
                 {block.bullets && (
-                  <ul className="space-y-1.5 text-sm text-[var(--text-muted)] leading-relaxed list-disc pl-4 max-w-prose">
+                  <ul className="space-y-1.5 text-[15px] text-[var(--text-muted)] leading-relaxed list-disc pl-4 max-w-prose">
                     {block.bullets.map((b, idx) => (
                       <li key={idx}>{b}</li>
                     ))}
@@ -192,8 +192,8 @@ export function GrammarCards({
                         className="p-3 flex items-center justify-between gap-3 bg-[var(--bg-surface)]"
                       >
                         <div className="min-w-0">
-                          <p className="text-sm font-medium text-[var(--text-ink)]">{ex.en}</p>
-                          {ex.es && <p className="text-xs text-[var(--text-muted)] mt-0.5">{ex.es}</p>}
+                          <p className="text-[15px] font-medium text-[var(--text-ink)]">{ex.en}</p>
+                          {ex.es && <p className="text-sm text-[var(--text-muted)] mt-0.5">{ex.es}</p>}
                         </div>
                         <AudioButton
                           text={ex.en}
@@ -615,7 +615,7 @@ export function AlphabetAndVocabSection({
                   role="tab"
                   aria-selected={active}
                   onClick={() => setVocabCat(cat)}
-                  className={`min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`min-h-[40px] px-3 py-1.5 rounded-xl text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                     active
                       ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
                       : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
@@ -643,10 +643,10 @@ export function AlphabetAndVocabSection({
                 >
                   <div className="min-w-0">
                     <div className="flex items-baseline gap-2 flex-wrap">
-                      <span className="text-sm font-semibold text-[var(--text-ink)]">{item.en}</span>
-                      <span className="text-xs text-[var(--accent-teal)] font-medium">{item.es}</span>
+                      <span className="text-base font-semibold text-[var(--text-ink)]">{item.en}</span>
+                      <span className="text-sm text-[var(--accent-teal)] font-medium">{item.es}</span>
                     </div>
-                    <p className="text-xs text-[var(--text-muted)] mt-0.5 leading-snug">
+                    <p className="text-[13px] text-[var(--text-muted)] mt-0.5 leading-snug">
                       {item.note ? renderFormattedNote(`${item.category} — ${item.note}`) : item.category}
                     </p>
                   </div>

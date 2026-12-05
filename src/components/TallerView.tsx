@@ -117,7 +117,7 @@ export function TallerView({
       {/* Compact Header + Inline Unit Selector (Level 1) */}
       <div className="flex items-center justify-between gap-2 sm:items-end sm:gap-4">
         <div className="space-y-0.5 sm:space-y-1 min-w-0">
-          <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[var(--text-ink)]">
+          <h1 className="font-serif text-[28px] sm:text-3xl font-semibold text-[var(--text-ink)]">
             Curso A1
           </h1>
           <p className="hidden sm:block text-sm text-[var(--text-muted)] max-w-prose leading-relaxed">
@@ -137,7 +137,7 @@ export function TallerView({
             role="tab"
             aria-selected={unitFilter === 'all'}
             onClick={() => onChangeUnitFilter('all')}
-            className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-1 rounded-full text-xs font-medium whitespace-nowrap shrink-0 transition-colors ${
+            className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3 sm:px-3.5 py-1 rounded-full text-sm font-medium whitespace-nowrap shrink-0 transition-colors ${
               unitFilter === 'all'
                 ? 'bg-[var(--bg-surface)] text-[var(--text-ink)] border border-[var(--border-hairline)]'
                 : 'text-[var(--text-muted)] hover:text-[var(--text-ink)] border border-transparent'
@@ -154,7 +154,7 @@ export function TallerView({
                 role="tab"
                 aria-selected={active}
                 onClick={() => onChangeUnitFilter(unit.id)}
-                className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-1 rounded-full text-xs font-medium whitespace-nowrap shrink-0 transition-colors ${
+                className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3 sm:px-3.5 py-1 rounded-full text-sm font-medium whitespace-nowrap shrink-0 transition-colors ${
                   active
                     ? 'bg-[var(--bg-surface)] text-[var(--text-ink)] border border-[var(--border-hairline)]'
                     : 'text-[var(--text-muted)] hover:text-[var(--text-ink)] border border-transparent'
@@ -183,7 +183,7 @@ export function TallerView({
                 type="button"
                 onClick={() => setSubView(tab.id)}
                 aria-current={active ? 'page' : undefined}
-                className={`relative min-h-[44px] py-2.5 text-sm font-medium whitespace-nowrap shrink-0 inline-flex items-center gap-2 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                className={`relative min-h-[44px] py-2.5 text-[15px] font-medium whitespace-nowrap shrink-0 inline-flex items-center gap-2 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                   active
                     ? 'text-[var(--accent-teal)]'
                     : 'text-[var(--text-muted)] hover:text-[var(--text-ink)]'

@@ -77,7 +77,7 @@ export default function App() {
           <button
             type="button"
             onClick={() => handleTabChange('taller')}
-            className="inline-flex items-baseline gap-1.5 font-serif text-lg md:text-xl font-semibold tracking-tight text-[var(--text-ink)] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] rounded"
+            className="inline-flex items-baseline gap-1.5 font-serif text-xl font-semibold tracking-tight text-[var(--text-ink)] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] rounded"
           >
             <span>EasyEnglish</span>
             <span className="inline-block w-1.5 h-1.5 rounded-full bg-[var(--accent-ochre)]" aria-hidden="true" />
@@ -114,7 +114,7 @@ export default function App() {
               type="button"
               onClick={() => handleTabChange('practica')}
               title={`Racha diaria: ${studyState.currentStreak} días (Mejor: ${studyState.bestStreak})`}
-              className="inline-flex items-center gap-1.5 min-h-[40px] sm:min-h-[36px] px-3 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-hairline)] hover:border-[var(--accent-ochre)] text-xs sm:text-sm font-medium text-[var(--text-ink)] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
+              className="inline-flex items-center gap-1.5 min-h-[40px] sm:min-h-[36px] px-3 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-hairline)] hover:border-[var(--accent-ochre)] text-sm font-medium text-[var(--text-ink)] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
             >
               <Flame
                 className={`w-4 h-4 shrink-0 ${
@@ -204,8 +204,8 @@ export default function App() {
                     className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-[2px] bg-[var(--accent-teal)] rounded-full"
                   />
                 )}
-                <Icon className="w-[19px] h-[19px]" strokeWidth={active ? 2 : 1.65} />
-                <span className="text-[11px] font-medium tracking-tight leading-none">
+                <Icon className="w-5 h-5" strokeWidth={active ? 2 : 1.65} />
+                <span className="text-xs font-medium tracking-tight leading-none">
                   {item.label}
                 </span>
               </button>
