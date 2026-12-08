@@ -45,7 +45,7 @@ export function AudioButton({
 
   const sizeStyles =
     size === 'md'
-      ? 'min-h-[44px] min-w-[44px] px-4 py-2 text-sm gap-2'
+      ? 'min-h-[44px] min-w-[44px] px-4 py-2 text-base gap-2'
       : label
         ? 'min-h-[36px] px-2.5 py-1.5 text-xs gap-1.5'
         : 'min-h-[36px] min-w-[36px] p-1.5';

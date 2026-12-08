@@ -36,7 +36,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
   return (
     <section aria-label="Matriz interactiva de pronombres" className="space-y-4">
       {/* Compact Rule Note */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-sm text-[var(--text-muted)]">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[15px] text-[var(--text-muted)]">
         <span>Toca cualquier celda para escuchar la pronunciación y ver el ejemplo en contexto.</span>
         <span className="shrink-0">
           Regla clave: <strong className="text-[var(--text-ink)]">My phone</strong> (con objeto) vs.{' '}
@@ -47,7 +47,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
       {/* Live Contextual Inspector */}
       <div className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-4 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="space-y-1.5 min-w-0">
-          <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--text-muted)]">
+          <div className="flex flex-wrap items-center gap-2 text-sm text-[var(--text-muted)]">
             <span className="font-semibold text-[var(--text-ink)]">{activeRow.label}</span>
             <span aria-hidden="true">/</span>
             <span>{activeRow.spanishLabel}</span>
@@ -58,23 +58,23 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
           {activeCell ? (
             <>
               <div className="flex items-baseline gap-3 flex-wrap">
-                <span className="font-serif text-2xl sm:text-3xl font-semibold text-[var(--text-ink)]">
+                <span className="font-serif text-3xl sm:text-4xl font-semibold text-[var(--text-ink)]">
                   {activeCell.form}
                 </span>
-                <span className="text-sm sm:text-base text-[var(--text-ink)] font-medium">
+                <span className="text-base sm:text-lg text-[var(--text-ink)] font-medium">
                   &ldquo;{activeCell.sentence}&rdquo;
                 </span>
               </div>
-              <p className="text-sm text-[var(--text-muted)] max-w-prose">
+              <p className="text-[15px] text-[var(--text-muted)] max-w-prose">
                 {activeCell.translation} — {activeColMeta.positionRule}
               </p>
             </>
           ) : (
             <>
-              <div className="font-serif text-xl font-semibold text-[var(--text-ink)]">
+              <div className="font-serif text-2xl font-semibold text-[var(--text-ink)]">
                 No aplica (—)
               </div>
-              <p className="text-sm text-[var(--text-muted)] max-w-prose">
+              <p className="text-[15px] text-[var(--text-muted)] max-w-prose">
                 En inglés, &ldquo;It&rdquo; no tiene pronombre posesivo independiente. Usa el adjetivo posesivo &ldquo;its&rdquo; acompañado del sustantivo.
               </p>
             </>
@@ -111,7 +111,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
                   role="tab"
                   aria-selected={active}
                   onClick={() => handleSelectCell(row.id, selectedCol)}
-                  className={`min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-2 rounded-xl text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-2 rounded-xl text-base font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                     active
                       ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
                       : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)]'
@@ -145,16 +145,16 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
                 }`}
               >
                 <div className="w-full flex items-baseline justify-between gap-2">
-                  <span className="text-sm font-medium text-[var(--text-muted)]">{col.label}</span>
+                  <span className="text-[15px] font-medium text-[var(--text-muted)]">{col.label}</span>
                   <span
-                    className={`font-serif text-xl font-semibold ${
+                    className={`font-serif text-2xl font-semibold ${
                       isPlaying || isSelected ? 'text-[var(--accent-teal)]' : 'text-[var(--text-ink)]'
                     }`}
                   >
                     {cell ? cell.form : '—'}
                   </span>
                 </div>
-                <span className="text-[15px] text-[var(--text-muted)] leading-snug">
+                <span className="text-base text-[var(--text-muted)] leading-snug">
                   {cell ? cell.sentence : 'Sin forma independiente'}
                 </span>
               </button>
@@ -174,7 +174,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
               ))}
             </colgroup>
             <thead>
-              <tr className="bg-[var(--bg-paper)] border-b border-[var(--border-hairline)] text-xs font-medium text-[var(--text-muted)]">
+              <tr className="bg-[var(--bg-paper)] border-b border-[var(--border-hairline)] text-sm font-medium text-[var(--text-muted)]">
                 <th className="py-3.5 pl-5 pr-3">Persona</th>
                 {columns.map((col) => (
                   <th
@@ -188,7 +188,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
                 ))}
               </tr>
             </thead>
-            <tbody className="divide-y divide-[var(--border-hairline)] text-sm">
+            <tbody className="divide-y divide-[var(--border-hairline)] text-base">
               {rows.map((row) => {
                 const isRowActive = row.id === selectedRowId;
                 return (
@@ -198,7 +198,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
                   >
                     <td className="py-2.5 pl-5 pr-3 align-middle">
                       <span className="font-semibold text-[var(--text-ink)]">{row.label}</span>
-                      <span className="block text-xs text-[var(--text-subtle)]">{row.spanishLabel}</span>
+                      <span className="block text-sm text-[var(--text-subtle)]">{row.spanishLabel}</span>
                     </td>
                     {columns.map((col) => {
                       const cell = row[col.key];
@@ -254,13 +254,13 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
               }`}
             >
               <span
-                className={`block text-sm font-semibold ${
+                className={`block text-base font-semibold ${
                   active ? 'text-[var(--accent-teal)]' : 'text-[var(--text-ink)]'
                 }`}
               >
                 {col.label}
               </span>
-              <span className="block text-[13px] text-[var(--text-muted)] mt-1 leading-relaxed">
+              <span className="block text-sm text-[var(--text-muted)] mt-1 leading-relaxed">
                 {col.positionRule}
               </span>
             </button>
