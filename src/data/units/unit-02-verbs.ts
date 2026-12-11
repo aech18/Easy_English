@@ -262,6 +262,9 @@ export const UNIT_2_REGULAR_VERBS: VerbEntry[] = RAW_REGULAR_VERBS.map(
     edSound,
     spanish,
     note,
+    // "Use" figura como /t/ en la tabla de clase pero su pronunciación estándar es /d/:
+    // se mantiene en la lista y se excluye del quiz para no enseñar una respuesta ambigua.
+    excludeFromEdQuiz: base === 'Use' ? true : undefined,
   })
 );
 
@@ -292,7 +295,7 @@ export const ED_SOUND_RULES: Record<
 };
 
 export function cleanSpeechForm(raw: string): string {
-  // Turns "Be (am, are, is)" -> "Be", "Was / Were" -> "Was, Were"
+  // Turns "Be (am, are, is)" → "Be", "Was / Were" → "Was, Were"
   return raw
     .replace(/\s*\([^)]*\)/g, '')
     .replace(/\s*\/\s*/g, ', ')

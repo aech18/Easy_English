@@ -2,18 +2,15 @@ import {
   EdSoundQuestion,
   FlashcardDeck,
   FlashcardItem,
-  GrammarCardData,
   PracticeQuestion,
-  PronounColumnMeta,
-  PronounRow,
   UnitDefinition,
   UnitFilter,
   UnitId,
   VerbEntry,
-  VocabItem,
 } from '../types';
 import { UNIT_01 } from './unit-01-basics';
 import { UNIT_02 } from './unit-02-pronouns-past';
+import { UNIT_03 } from './unit-03-comida-restaurante';
 import { cleanSpeechForm, ED_SOUND_RULES } from './unit-02-verbs';
 
 /**
@@ -21,7 +18,7 @@ import { cleanSpeechForm, ED_SOUND_RULES } from './unit-02-verbs';
  * Para añadir una nueva unidad (ej. unit-03), créala en `src/data/units/`
  * y agrégala a este arreglo sin tocar la UI.
  */
-export const UNITS: UnitDefinition[] = [UNIT_01, UNIT_02];
+export const UNITS: UnitDefinition[] = [UNIT_01, UNIT_02, UNIT_03];
 
 export { ED_SOUND_RULES, cleanSpeechForm };
 
@@ -38,28 +35,6 @@ export function getVerbsForFilter(filter: UnitFilter = 'all'): VerbEntry[] {
   return getUnitsForFilter(filter).flatMap((u) => u.verbs ?? []);
 }
 
-export function getVocabularyForFilter(filter: UnitFilter = 'all'): VocabItem[] {
-  return getUnitsForFilter(filter).flatMap((u) => u.vocabulary ?? []);
-}
-
-export function getPronounMatricesForFilter(filter: UnitFilter = 'all'): Array<{
-  unitId: UnitId;
-  columns: PronounColumnMeta[];
-  rows: PronounRow[];
-}> {
-  return getUnitsForFilter(filter)
-    .filter((u) => Boolean(u.pronounMatrix))
-    .map((u) => ({
-      unitId: u.id,
-      columns: u.pronounMatrix!.columns,
-      rows: u.pronounMatrix!.rows,
-    }));
-}
-
-export function getGrammarCardsForFilter(filter: UnitFilter = 'all'): GrammarCardData[] {
-  return getUnitsForFilter(filter).flatMap((u) => u.cheatSheet);
-}
-
 function buildIrregularVerbCards(unit: UnitDefinition, verbs: VerbEntry[]): FlashcardItem[] {
   return verbs.map((v) => {
     const isRead = v.base.trim().toLowerCase() === 'read';
@@ -72,7 +47,7 @@ function buildIrregularVerbCards(unit: UnitDefinition, verbs: VerbEntry[]): Flas
       frontMeta: v.spanish,
       backTitle: `${v.past}  ·  ${v.participle}`,
       backDetail: `Past Simple: ${v.past} · Past Participle: ${v.participle}`,
-      exampleEn: `${cleanSpeechForm(v.base)} -> ${cleanSpeechForm(v.past)} -> ${cleanSpeechForm(v.participle)}`,
+      exampleEn: `${cleanSpeechForm(v.base)} → ${cleanSpeechForm(v.past)} → ${cleanSpeechForm(v.participle)}`,
       audioFront: cleanSpeechForm(v.base),
       audioFrontSlug: isRead ? 'read' : undefined,
       audioFrontFallback: isRead ? 'read' : undefined,
@@ -90,7 +65,7 @@ function buildRegularVerbCards(unit: UnitDefinition, verbs: VerbEntry[]): Flashc
     id: `fc-${unit.id}-${v.id}`,
     deckId: `deck-${unit.id}-regular`,
     unitId: unit.id,
-    frontTitle: `${v.base} -> ${v.past}`,
+    frontTitle: `${v.base} → ${v.past}`,
     frontSubtitle: 'Verbo Regular · ¿Qué sonido -ed tiene?',
     frontMeta: v.spanish,
     backTitle: `Sonido ${v.edSound ?? ''}`.trim(),
@@ -114,7 +89,7 @@ export function getAllFlashcardDecks(filter: UnitFilter = 'all'): FlashcardDeck[
           id: `deck-${unit.id}-irregular`,
           unitId: unit.id,
           title: `Verbos Irregulares (${irregular.length})`,
-          description: `${unit.code}: Infinitivo -> Past Simple y Participio.`,
+          description: `${unit.code}: Infinitivo → Past Simple y Participio.`,
           cards: buildIrregularVerbCards(unit, irregular),
         });
       }
@@ -151,7 +126,7 @@ export function getAllFlashcardDecks(filter: UnitFilter = 'all'): FlashcardDeck[
       });
     }
 
-    if (unit.vocabulary && unit.vocabulary.length > 0) {
+    if (unit.vocabulary && unit.vocabulary.length > 0 && unit.generateVocabularyDeck !== false) {
       const vocabCategories = Array.from(new Set(unit.vocabulary.map((v) => v.category)));
       decks.push({
         id: `deck-${unit.id}-vocab`,
@@ -181,9 +156,9 @@ export function getAllFlashcardDecks(filter: UnitFilter = 'all'): FlashcardDeck[
 
 export function buildEdSoundPool(filter: UnitFilter = 'all'): EdSoundQuestion[] {
   const verbs = getVerbsForFilter(filter);
-  // Excluimos 'Use' del quiz para evitar ambigüedad con la nota de pronunciación estándar /d/
+  // Los verbos marcados en datos (p. ej. "Use") se excluyen para evitar respuestas ambiguas.
   return verbs
-    .filter((v) => v.type === 'regular' && v.base !== 'Use' && v.edSound)
+    .filter((v) => v.type === 'regular' && !v.excludeFromEdQuiz && v.edSound)
     .map((verb) => ({
       id: `ed-${verb.id}`,
       unitId: verb.unitId,
@@ -247,6 +222,10 @@ export function buildDailyChallenge(scope: UnitFilter, roundOffset = 0): Practic
     seed + 3
   );
   const edPool = seededShuffle(buildEdSoundPool(scope), seed + 4);
+  const clsPool = seededShuffle(
+    allExercises.filter((q) => q.kind === 'classify'),
+    seed + 5
+  );
 
   const selected: PracticeQuestion[] = [];
   const usedIds = new Set<string>();
@@ -262,7 +241,18 @@ export function buildDailyChallenge(scope: UnitFilter, roundOffset = 0): Practic
     }
   };
 
-  if (edPool.length > 0) {
+  if (clsPool.length > 0 && edPool.length > 0) {
+    take(ehPool, 2);
+    take(woPool, 2);
+    take(fbPool, 2);
+    take(edPool, 2);
+    take(clsPool, 2);
+  } else if (clsPool.length > 0) {
+    take(ehPool, 2);
+    take(woPool, 2);
+    take(fbPool, 3);
+    take(clsPool, 3);
+  } else if (edPool.length > 0) {
     take(ehPool, 3);
     take(woPool, 2);
     take(fbPool, 3);
@@ -274,7 +264,7 @@ export function buildDailyChallenge(scope: UnitFilter, roundOffset = 0): Practic
   }
 
   // Rellena hasta 10 si alguna categoría tuvo menos elementos
-  const remaining = seededShuffle([...ehPool, ...woPool, ...fbPool, ...edPool], seed + 7);
+  const remaining = seededShuffle([...ehPool, ...woPool, ...fbPool, ...edPool, ...clsPool], seed + 7);
   take(remaining, 10 - selected.length);
 
   return seededShuffle(selected, seed + 9).slice(0, 10);

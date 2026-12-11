@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
   Check,
@@ -6,11 +6,11 @@ import {
   Copy,
   Flame,
   RotateCcw,
-  Volume2,
   X,
   XCircle,
 } from 'lucide-react';
 import {
+  ClassifyQuestion,
   EdSound,
   EdSoundQuestion,
   ErrorHunterQuestion,
@@ -20,14 +20,12 @@ import {
   UnitFilter,
   WordOrderQuestion,
 } from '../data/types';
-import {
-  UNITS,
-  buildDailyChallenge,
-  getUnitById,
-} from '../data/units';
-import { playAudio } from '../utils/audio';
+import { buildDailyChallenge, getUnitById } from '../data/units';
+import { answersMatch } from '../utils/answers';
+import { stopAudio } from '../utils/audio';
 import { formatWhatsAppSummary } from '../utils/storage';
 import { AudioButton } from './AudioButton';
+import { UnitScopeSwitch } from './UnitScopeSwitch';
 
 interface PracticaViewProps {
   unitFilter: UnitFilter;
@@ -49,6 +47,7 @@ const KIND_LABELS: Record<QuestionKind, string> = {
   'word-order': 'Reordenar',
   'fill-blank': 'Completar',
   'ed-sound': 'Sonido -ed',
+  classify: 'Clasificar',
 };
 
 const ED_COMPACT_HINTS: Record<EdSound, string> = {
@@ -87,10 +86,23 @@ export function PracticaView({
   const [woSelectedIndices, setWoSelectedIndices] = useState<number[]>([]);
   const [fbSelectedOption, setFbSelectedOption] = useState<string | null>(null);
   const [edSelectedSound, setEdSelectedSound] = useState<EdSound | null>(null);
+  const [clsSelectedId, setClsSelectedId] = useState<string | null>(null);
 
   const currentQuestion = questions[currentIndex];
+  const feedbackRef = useRef<HTMLDivElement>(null);
+
+  // Tras responder, lleva el feedback y el botón "Siguiente" a la vista
+  // (dejando margen para la barra inferior fija en móvil).
+  useEffect(() => {
+    if (!isSubmitted) return;
+    const raf = window.requestAnimationFrame(() => {
+      feedbackRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+    return () => window.cancelAnimationFrame(raf);
+  }, [isSubmitted, currentIndex]);
 
   const resetQuestionInputs = () => {
+    stopAudio();
     setIsSubmitted(false);
     setLastWasCorrect(false);
     setEhSelectedTokenIdx(null);
@@ -99,6 +111,7 @@ export function PracticaView({
     setWoSelectedIndices([]);
     setFbSelectedOption(null);
     setEdSelectedSound(null);
+    setClsSelectedId(null);
   };
 
   const startFreshChallenge = (nextScope: UnitFilter = unitFilter, incrementRound = true) => {
@@ -132,8 +145,9 @@ export function PracticaView({
   // Handlers per question type
   const handleErrorHunterTokenTap = (q: ErrorHunterQuestion, idx: number) => {
     if (isSubmitted) return;
-    if (idx === q.errorIndex) {
-      setEhSelectedTokenIdx(idx);
+    // Si la palabra incorrecta aparece repetida, cualquier aparición cuenta.
+    if (idx === q.errorIndex || answersMatch(q.tokens[idx], q.errorWord)) {
+      setEhSelectedTokenIdx(q.errorIndex);
       setEhWrongTapMsg(null);
     } else {
       setEhWrongTapMsg(
@@ -145,8 +159,8 @@ export function PracticaView({
   const handleErrorHunterCorrection = (q: ErrorHunterQuestion, option: string) => {
     if (isSubmitted) return;
     setEhSelectedCorrection(option);
-    const isCorrect = option === q.correctCorrection;
-    recordOutcome(q, isCorrect, `${q.errorWord} -> ${option}`, `${q.errorWord} -> ${q.correctCorrection}`);
+    const isCorrect = answersMatch(option, q.correctCorrection);
+    recordOutcome(q, isCorrect, `${q.errorWord} → ${option}`, `${q.errorWord} → ${q.correctCorrection}`);
   };
 
   const handleWordOrderTapPool = (poolIdx: number) => {
@@ -162,17 +176,20 @@ export function PracticaView({
 
   const handleWordOrderSubmit = (q: WordOrderQuestion) => {
     if (isSubmitted) return;
-    const built = woSelectedIndices.map((i) => q.scrambledTokens[i]);
-    const normalizedBuilt = built.join(' ').replace(/\s+([?.!])/g, '$1').toLowerCase();
-    const normalizedTarget = q.targetTokens.join(' ').replace(/\s+([?.!])/g, '$1').toLowerCase();
-    const isCorrect = normalizedBuilt === normalizedTarget;
-    recordOutcome(q, isCorrect, built.join(' '), q.correctSentence);
+    const built = woSelectedIndices.map((i) => q.scrambledTokens[i]).join(' ');
+    // Equivalentes aceptados: mayúsculas, espacios, puntuación final y contracciones.
+    const isCorrect = answersMatch(built, [
+      q.targetTokens.join(' '),
+      q.correctSentence,
+      ...(q.acceptedSentences ?? []),
+    ]);
+    recordOutcome(q, isCorrect, built.replace(/\s+([?.!,])/g, '$1'), q.correctSentence);
   };
 
   const handleFillBlankSelect = (q: FillBlankQuestion, option: string) => {
     if (isSubmitted) return;
     setFbSelectedOption(option);
-    const isCorrect = option === q.correctOption;
+    const isCorrect = answersMatch(option, q.correctOption);
     recordOutcome(q, isCorrect, option, q.correctOption);
   };
 
@@ -181,6 +198,14 @@ export function PracticaView({
     setEdSelectedSound(sound);
     const isCorrect = sound === q.correctSound;
     recordOutcome(q, isCorrect, `${q.past}: ${sound}`, `${q.past}: ${q.correctSound}`);
+  };
+
+  const handleClassifySelect = (q: ClassifyQuestion, optionId: string) => {
+    if (isSubmitted) return;
+    setClsSelectedId(optionId);
+    const isCorrect = optionId === q.correctOptionId;
+    const label = (id: string) => q.options.find((o) => o.id === id)?.label ?? id;
+    recordOutcome(q, isCorrect, `${q.item}: ${label(optionId)}`, `${q.item}: ${label(q.correctOptionId)}`);
   };
 
   const handleNext = () => {
@@ -199,7 +224,7 @@ export function PracticaView({
   const accuracy = Math.round((score / Math.max(1, questions.length)) * 100);
 
   const breakdown = useMemo(() => {
-    const kinds: QuestionKind[] = ['error-hunter', 'word-order', 'fill-blank', 'ed-sound'];
+    const kinds: QuestionKind[] = ['error-hunter', 'word-order', 'fill-blank', 'ed-sound', 'classify'];
     return kinds.map((k) => {
       const items = answersLog.filter((a) => a.question.kind === k);
       return {
@@ -251,53 +276,27 @@ export function PracticaView({
             Práctica Diaria A1
           </h1>
           <p className="hidden sm:block text-sm text-[var(--text-muted)] max-w-prose">
-            Reto de 10 ejercicios: caza-errores, reordenar oraciones, completar y sonido -ed.
+            Reto de 10 ejercicios: caza-errores, reordenar oraciones, completar, sonido -ed y clasificar.
           </p>
         </div>
 
-        <div
-          className="inline-flex items-center p-1 bg-[var(--bg-inset)] border border-[var(--border-hairline)] rounded-full self-start lg:self-auto overflow-x-auto max-w-full no-scrollbar"
-          role="tablist"
-          aria-label="Alcance del reto de práctica"
-        >
-          <button
-            type="button"
-            role="tab"
-            aria-selected={unitFilter === 'all'}
-            onClick={() => startFreshChallenge('all', false)}
-            className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-1 rounded-full text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-              unitFilter === 'all'
-                ? 'bg-[var(--bg-surface)] text-[var(--text-ink)] border border-[var(--border-hairline)]'
-                : 'text-[var(--text-muted)] hover:text-[var(--text-ink)] border border-transparent'
-            }`}
-          >
-            Mixto A1
-          </button>
-          {UNITS.map((unit, idx) => {
-            const active = unitFilter === unit.id;
-            return (
-              <button
-                key={unit.id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => startFreshChallenge(unit.id, false)}
-                className={`min-h-[40px] sm:min-h-[34px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-1 rounded-full text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-                  active
-                    ? 'bg-[var(--bg-surface)] text-[var(--text-ink)] border border-[var(--border-hairline)]'
-                    : 'text-[var(--text-muted)] hover:text-[var(--text-ink)] border border-transparent'
-                }`}
-              >
-                <span className="sm:hidden">U{idx + 1}</span>
-                <span className="hidden sm:inline">{unit.code}</span>
-              </button>
-            );
-          })}
-        </div>
+        <UnitScopeSwitch
+          className="self-start lg:self-auto"
+          value={unitFilter}
+          onChange={(unit) => startFreshChallenge(unit, false)}
+          allLabel="Mixto A1"
+          ariaLabel="Alcance del reto de práctica"
+        />
       </div>
 
       {/* Main Stage */}
-      {finished ? (
+      {!currentQuestion && !finished ? (
+        <div className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-10 text-center">
+          <p className="font-serif text-lg font-semibold text-[var(--text-ink)]">
+            Esta unidad todavía no tiene ejercicios de práctica.
+          </p>
+        </div>
+      ) : finished ? (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
           {/* Summary Card */}
           <div className="lg:col-span-7 bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-6 space-y-6">
@@ -416,7 +415,7 @@ export function PracticaView({
                       )}
                     </span>
                   </div>
-                  <p className="text-xs sm:text-sm font-medium text-[var(--text-ink)]">
+                  <p className="text-sm font-medium text-[var(--text-ink)]">
                     {item.correctAnswerSummary}
                   </p>
                   {!item.isCorrect && (
@@ -433,19 +432,21 @@ export function PracticaView({
         <div className="max-w-3xl mx-auto space-y-4">
           {/* Progress Header */}
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-sm text-[var(--text-muted)]">
-              <div className="flex items-center gap-2">
+            <div className="flex items-center justify-between gap-3 text-sm text-[var(--text-muted)]">
+              <div className="flex items-center gap-x-2 gap-y-0.5 flex-wrap min-w-0">
                 <span className="font-mono font-semibold tabular-nums text-[var(--text-ink)]">
                   {String(currentIndex + 1).padStart(2, '0')} / {String(questions.length).padStart(2, '0')}
                 </span>
-                <span aria-hidden="true">/</span>
+                <span aria-hidden="true">·</span>
                 <span className="font-medium text-[var(--text-ink)]">
                   {KIND_LABELS[currentQuestion.kind]}
                 </span>
-                <span aria-hidden="true">/</span>
-                <span>{getUnitById(currentQuestion.unitId)?.code ?? currentQuestion.unitId}</span>
+                <span aria-hidden="true">·</span>
+                <span className="whitespace-nowrap">
+                  {getUnitById(currentQuestion.unitId)?.code ?? currentQuestion.unitId}
+                </span>
               </div>
-              <span className="font-mono tabular-nums">
+              <span className="font-mono tabular-nums whitespace-nowrap shrink-0" aria-live="polite">
                 Aciertos: <strong className="text-[var(--accent-teal)]">{score}</strong>
               </span>
             </div>
@@ -492,14 +493,14 @@ export function PracticaView({
                 </div>
 
                 {ehWrongTapMsg && !isSubmitted && (
-                  <p className="text-xs sm:text-sm text-[var(--accent-ochre)] font-medium">
+                  <p className="text-sm text-[var(--accent-ochre)] font-medium">
                     {ehWrongTapMsg}
                   </p>
                 )}
 
                 {ehSelectedTokenIdx === currentQuestion.errorIndex && !isSubmitted && (
                   <div className="space-y-3 pt-3 border-t border-[var(--border-hairline)]">
-                    <p className="text-xs sm:text-sm font-medium text-[var(--text-ink)]">
+                    <p className="text-sm font-medium text-[var(--text-ink)]">
                       Detectaste &ldquo;{currentQuestion.errorWord}&rdquo;. Elige la forma correcta:
                     </p>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3">
@@ -521,7 +522,7 @@ export function PracticaView({
                 )}
 
                 {isSubmitted && ehSelectedCorrection && (
-                  <p className="text-xs text-[var(--text-muted)]">
+                  <p className="text-sm text-[var(--text-muted)]">
                     Oración correcta: <strong className="text-[var(--text-ink)]">{currentQuestion.correctedSentence}</strong>
                   </p>
                 )}
@@ -637,7 +638,7 @@ export function PracticaView({
                 <div className="grid grid-cols-2 gap-3">
                   {currentQuestion.options.map((opt, idx) => {
                     const isPicked = fbSelectedOption === opt;
-                    const isRightOpt = opt === currentQuestion.correctOption;
+                    const isRightOpt = answersMatch(opt, currentQuestion.correctOption);
 
                     let style = 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-ink)] hover:border-[var(--accent-teal)]';
                     if (isSubmitted) {
@@ -681,20 +682,16 @@ export function PracticaView({
                       {currentQuestion.past}
                     </div>
                   </div>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      playAudio(currentQuestion.past, {
-                        id: `quiz-ed-${currentQuestion.id}`,
-                        slug: currentQuestion.audioSlug,
-                        rate: 0.85,
-                      })
-                    }
-                    className="min-h-[48px] px-5 py-3 rounded-xl bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] text-base font-medium inline-flex items-center justify-center gap-2 hover:bg-[var(--btn-ink-hover)] active:scale-[0.98] transition-colors self-start sm:self-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
-                  >
-                    <Volume2 className="w-4 h-4" strokeWidth={1.65} />
-                    <span>Escuchar &ldquo;{currentQuestion.past}&rdquo;</span>
-                  </button>
+                  <AudioButton
+                    text={currentQuestion.past}
+                    slug={currentQuestion.audioSlug}
+                    trackId={`quiz-ed-${currentQuestion.id}`}
+                    label={`Escuchar “${currentQuestion.past}”`}
+                    rate={0.85}
+                    size="md"
+                    variant="solid"
+                    className="self-start sm:self-auto"
+                  />
                 </div>
 
                 <div className="grid grid-cols-3 gap-2.5 sm:gap-3">
@@ -732,10 +729,88 @@ export function PracticaView({
               </div>
             )}
 
+            {/* TYPE 5: CLASIFICACIÓN GENÉRICA (mismo estilo que el clasificador -ed) */}
+            {currentQuestion.kind === 'classify' && (
+              <div className="space-y-5">
+                <div className="font-mono text-sm font-medium text-[var(--accent-teal)]">
+                  {currentQuestion.categoryLabel}
+                </div>
+                <div className="p-5 sm:p-6 rounded-xl bg-[var(--bg-paper)] border border-[var(--border-hairline)] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div>
+                    {currentQuestion.itemTranslation && (
+                      <span className="text-sm text-[var(--text-muted)]">{currentQuestion.itemTranslation}</span>
+                    )}
+                    <div className="font-serif text-4xl font-semibold text-[var(--text-ink)] mt-1 break-words">
+                      {currentQuestion.item}
+                    </div>
+                  </div>
+                  {currentQuestion.audioText && (
+                    <AudioButton
+                      text={currentQuestion.audioText}
+                      slug={currentQuestion.audioSlug}
+                      trackId={`quiz-cls-${currentQuestion.id}`}
+                      label={`Escuchar “${currentQuestion.item}”`}
+                      rate={0.85}
+                      size="md"
+                      variant="solid"
+                      className="self-start sm:self-auto"
+                    />
+                  )}
+                </div>
+
+                <div
+                  className={`grid gap-2.5 sm:gap-3 ${
+                    currentQuestion.options.length === 2
+                      ? 'grid-cols-2'
+                      : currentQuestion.options.length === 3
+                        ? 'grid-cols-3'
+                        : 'grid-cols-2 sm:grid-cols-4'
+                  }`}
+                >
+                  {currentQuestion.options.map((opt) => {
+                    const isPicked = clsSelectedId === opt.id;
+                    const isRight = opt.id === currentQuestion.correctOptionId;
+
+                    let style = 'bg-[var(--bg-surface)] border-[var(--border-hairline)] text-[var(--text-ink)] hover:border-[var(--accent-teal)]';
+                    if (isSubmitted) {
+                      if (isRight) {
+                        style = 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]';
+                      } else if (isPicked && !isRight) {
+                        style = 'bg-[var(--accent-danger-soft)] border-[var(--accent-danger)] text-[var(--accent-danger)]';
+                      } else {
+                        style = 'bg-[var(--bg-paper)] border-[var(--border-hairline)] text-[var(--text-subtle)]';
+                      }
+                    }
+
+                    return (
+                      <button
+                        key={opt.id}
+                        type="button"
+                        disabled={isSubmitted}
+                        onClick={() => handleClassifySelect(currentQuestion, opt.id)}
+                        className={`min-h-[82px] px-2 pt-3.5 pb-3 sm:px-3 rounded-xl border flex flex-col items-center justify-start gap-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] ${style}`}
+                      >
+                        <span className="font-mono text-lg sm:text-2xl font-semibold text-center leading-tight">
+                          {opt.label}
+                        </span>
+                        {opt.hint && (
+                          <span className="text-xs leading-tight text-center text-[var(--text-muted)]">
+                            {opt.hint}
+                          </span>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+
             {/* Feedback Banner + Next CTA */}
             {isSubmitted && (
               <div
-                className={`p-4 rounded-xl border space-y-3 ${
+                ref={feedbackRef}
+                role="status"
+                className={`scroll-mb-mobile-nav p-4 rounded-xl border space-y-3 ${
                   lastWasCorrect
                     ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal-border)] text-[var(--accent-teal)]'
                     : 'bg-[var(--accent-danger-soft)] border-[var(--accent-danger-border)] text-[var(--accent-danger)]'

@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react';
-import { Volume2 } from 'lucide-react';
-import { isAudioSupported, playAudio, subscribeAudio } from '../utils/audio';
+import { memo } from 'react';
+import { Square, Volume2 } from 'lucide-react';
+import { useAudioPlaying } from '../hooks/useAudioPlaying';
+import { isAudioSupported, toggleAudio } from '../utils/audio';
 
 interface AudioButtonProps {
   text: string;
@@ -8,31 +9,31 @@ interface AudioButtonProps {
   fallbackText?: string;
   label?: string;
   trackId?: string;
+  rate?: number;
   size?: 'sm' | 'md';
   variant?: 'subtle' | 'solid';
   className?: string;
 }
 
-export function AudioButton({
+/**
+ * Botón de audio con estado "sonando" visible (icono de detener + indicador)
+ * y comportamiento de alternancia: tocar de nuevo detiene la pista.
+ */
+export const AudioButton = memo(function AudioButton({
   text,
   slug,
   fallbackText,
   label,
   trackId,
+  rate,
   size = 'sm',
   variant = 'subtle',
   className = '',
 }: AudioButtonProps) {
-  const [activeKey, setActiveKey] = useState<string | null>(null);
   const key = trackId ?? text;
-  const isSpeaking = activeKey === key;
-  const supported = isAudioSupported();
+  const isSpeaking = useAudioPlaying(key);
 
-  useEffect(() => {
-    return subscribeAudio(setActiveKey);
-  }, []);
-
-  if (!supported) return null;
+  if (!isAudioSupported()) return null;
 
   const baseStyles =
     variant === 'solid'
@@ -47,25 +48,37 @@ export function AudioButton({
     size === 'md'
       ? 'min-h-[44px] min-w-[44px] px-4 py-2 text-base gap-2'
       : label
-        ? 'min-h-[36px] px-2.5 py-1.5 text-xs gap-1.5'
-        : 'min-h-[36px] min-w-[36px] p-1.5';
+        ? 'min-h-[44px] px-3 py-1.5 text-sm gap-1.5'
+        : 'min-h-[44px] min-w-[44px] p-1.5';
+
+  const Icon = isSpeaking ? Square : Volume2;
+  const iconSize = isSpeaking ? 'w-3 h-3' : 'w-4 h-4';
 
   return (
     <button
       type="button"
       onClick={(e) => {
         e.stopPropagation();
-        playAudio(text, { id: key, slug, fallbackText });
+        toggleAudio(text, { id: key, slug, fallbackText, rate });
       }}
-      aria-label={label ? `Escuchar: ${label}` : `Escuchar pronunciación de ${text}`}
-      title={`Escuchar pronunciación en inglés: ${text}`}
-      className={`inline-flex items-center justify-center rounded-lg border font-medium transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] active:scale-[0.98] whitespace-nowrap shrink-0 ${baseStyles} ${sizeStyles} ${className}`}
+      aria-pressed={isSpeaking}
+      aria-label={
+        isSpeaking
+          ? 'Detener audio'
+          : label
+            ? `Escuchar: ${label}`
+            : `Escuchar pronunciación de ${text}`
+      }
+      title={isSpeaking ? 'Detener audio' : `Escuchar pronunciación en inglés: ${text}`}
+      className={`relative inline-flex items-center justify-center rounded-lg border font-medium transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-teal)] active:scale-[0.98] whitespace-nowrap shrink-0 ${baseStyles} ${sizeStyles} ${className}`}
     >
-      <Volume2
-        className={size === 'md' ? 'w-4 h-4 shrink-0' : 'w-3.5 h-3.5 shrink-0'}
-        strokeWidth={1.65}
+      <Icon
+        className={`${iconSize} shrink-0 ${isSpeaking ? 'fill-current' : ''}`}
+        strokeWidth={isSpeaking ? 2 : 1.65}
+        aria-hidden="true"
       />
-      {label && <span>{label}</span>}
+      {label && <span>{isSpeaking ? 'Detener' : label}</span>}
+      {isSpeaking && <span className="audio-live-dot" aria-hidden="true" />}
     </button>
   );
-}
+});

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { memo, useMemo, useState } from 'react';
 import { Check, ChevronDown, RotateCcw, Volume2, X } from 'lucide-react';
 import {
   AlphabetEntry,
@@ -10,40 +10,66 @@ import {
   VocabItem,
 } from '../data/types';
 import { cleanSpeechForm, getUnitById } from '../data/units';
-import { playAudio, subscribeAudio } from '../utils/audio';
+import { useAudioPlaying } from '../hooks/useAudioPlaying';
+import { DESKTOP_QUERY, useMediaQuery } from '../hooks/useMediaQuery';
+import { toggleAudio } from '../utils/audio';
 import { AudioButton } from './AudioButton';
+
+export interface PenfriendEntry {
+  unitId: string;
+  model: PenfriendModel;
+}
 
 interface GrammarCardsProps {
   cards: GrammarCardData[];
   readings: ReadingPassage[];
   gappedReadings: GappedReadingData[];
-  penfriendModels: PenfriendModel[];
+  penfriends: PenfriendEntry[];
   gappedAnswers: Record<number, string>;
   onUpdateGappedAnswer: (gap: number, letter: string) => void;
   onResetGappedAnswers: () => void;
+  openIds: Record<string, boolean>;
+  onToggleCard: (id: string) => void;
+}
+
+function formatGrammarText(text: string) {
+  const normalized = text.replace(/\s*->\s*/g, ' → ');
+  const parts = normalized.split(/((?:\b(?:agregar|añadir|por|en|con)|\+)\s+-[a-z]+\b)/gi);
+  return parts.map((part, idx) =>
+    /^(?:\b(?:agregar|añadir|por|en|con)|\+)\s+-[a-z]+\b$/i.test(part) ? (
+      <span key={idx} className="whitespace-nowrap">
+        {part}
+      </span>
+    ) : (
+      <span key={idx}>{part}</span>
+    )
+  );
 }
 
 export function GrammarCards({
   cards,
   readings,
   gappedReadings,
-  penfriendModels,
+  penfriends,
   gappedAnswers,
   onUpdateGappedAnswer,
   onResetGappedAnswers,
+  openIds,
+  onToggleCard,
 }: GrammarCardsProps) {
-  const [openIds, setOpenIds] = useState<Record<string, boolean>>({
-    'u1-to-be': true,
-    'u2-past-simple-structures': true,
-  });
-
   const [checkedGaps, setCheckedGaps] = useState(false);
-
-  const toggleCard = (id: string) => {
-    setOpenIds((prev) => ({ ...prev, [id]: !prev[id] }));
-  };
+  const isDesktop = useMediaQuery(DESKTOP_QUERY);
 
   const filledCount = Object.keys(gappedAnswers).filter((k) => Boolean(gappedAnswers[Number(k)])).length;
+
+  const penfriendByUnit = useMemo(
+    () => new Map(penfriends.map((entry) => [entry.unitId, entry])),
+    [penfriends]
+  );
+  const standalonePenfriends = useMemo(
+    () => penfriends.filter((entry) => !gappedReadings.some((g) => g.unitId === entry.unitId)),
+    [penfriends, gappedReadings]
+  );
 
   const isWideTableCard = (card: GrammarCardData): boolean =>
     card.blocks.filter((b) => (b.table?.headers.length ?? 0) >= 4).length >= 2 ||
@@ -60,13 +86,14 @@ export function GrammarCards({
     return (
       <article
         key={card.id}
-        className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl overflow-hidden"
+        data-study-anchor={`grammar-card-${card.id}`}
+        className="scroll-mt-20 md:scroll-mt-24 bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl overflow-hidden"
       >
         <button
           type="button"
-          onClick={() => toggleCard(card.id)}
+          onClick={() => onToggleCard(card.id)}
           aria-expanded={isOpen}
-          className="w-full min-h-[68px] p-4 sm:p-5 text-left flex items-start justify-between gap-4 hover:bg-[var(--bg-paper)] transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[var(--accent-teal)]"
+          className="w-full min-h-[68px] p-4 sm:p-5 text-left flex items-start justify-between gap-4 hover:bg-[var(--bg-paper)] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--accent-teal)]"
         >
           <div className="space-y-1 min-w-0">
             <div className="flex items-center gap-2 text-sm text-[var(--text-muted)]">
@@ -102,24 +129,24 @@ export function GrammarCards({
 
                 {block.body && (
                   <p className="text-base text-[var(--text-muted)] leading-relaxed max-w-prose">
-                    {block.body}
+                    {formatGrammarText(block.body)}
                   </p>
                 )}
 
                 {block.callout && (
                   <div className="p-3.5 rounded-r-xl border-l-[3px] border-[var(--accent-ochre)] bg-[var(--accent-ochre-soft)] text-base text-[var(--text-ink)] leading-relaxed">
-                    {block.callout}
+                    {formatGrammarText(block.callout)}
                   </div>
                 )}
 
                 {block.table && (
                   <>
-                    {block.table.headers.length >= 4 && (
+                    {block.table.headers.length >= 3 && (
                       <div className="sm:hidden divide-y divide-[var(--border-hairline)] border border-[var(--border-hairline)] rounded-xl overflow-hidden bg-[var(--bg-paper)]">
                         {block.table.rows.map((row, rIdx) => (
                           <div key={rIdx} className="p-3 space-y-1.5">
                             <div className="text-base font-semibold text-[var(--text-ink)]">
-                              {row[0]}
+                              {formatGrammarText(row[0])}
                             </div>
                             <div className="space-y-1">
                               {row.slice(1).map((cell, cIdx) => (
@@ -127,7 +154,7 @@ export function GrammarCards({
                                   <span className="text-sm font-medium text-[var(--text-subtle)]">
                                     {block.table!.headers[cIdx + 1]}:{' '}
                                   </span>
-                                  <span className="text-[var(--text-ink)]">{cell}</span>
+                                  <span className="text-[var(--text-ink)]">{formatGrammarText(cell)}</span>
                                 </div>
                               ))}
                             </div>
@@ -138,7 +165,7 @@ export function GrammarCards({
 
                     <div
                       className={`${
-                        block.table.headers.length >= 4 ? 'hidden sm:block ' : ''
+                        block.table.headers.length >= 3 ? 'hidden sm:block ' : ''
                       }overflow-x-auto border border-[var(--border-hairline)] rounded-xl`}
                     >
                       <table className="w-full text-left border-collapse text-sm sm:text-[15px]">
@@ -165,7 +192,7 @@ export function GrammarCards({
                                       : 'text-[var(--text-muted)]'
                                   }`}
                                 >
-                                  {cell}
+                                  {formatGrammarText(cell)}
                                 </td>
                               ))}
                             </tr>
@@ -179,7 +206,7 @@ export function GrammarCards({
                 {block.bullets && (
                   <ul className="space-y-1.5 text-base text-[var(--text-muted)] leading-relaxed list-disc pl-4 max-w-prose">
                     {block.bullets.map((b, idx) => (
-                      <li key={idx}>{b}</li>
+                      <li key={idx}>{formatGrammarText(b)}</li>
                     ))}
                   </ul>
                 )}
@@ -193,7 +220,11 @@ export function GrammarCards({
                       >
                         <div className="min-w-0">
                           <p className="text-base font-medium text-[var(--text-ink)]">{ex.en}</p>
-                          {ex.es && <p className="text-[15px] text-[var(--text-muted)] mt-0.5">{ex.es}</p>}
+                          {ex.es && (
+                            <p className="text-[15px] text-[var(--text-muted)] mt-0.5">
+                              {formatGrammarText(ex.es)}
+                            </p>
+                          )}
                         </div>
                         <AudioButton
                           text={ex.en}
@@ -226,31 +257,39 @@ export function GrammarCards({
             </span>
           </div>
 
-          {/* Mobile Single Stack (Preserves sequential order) */}
-          <div className="lg:hidden space-y-4">
-            {cards.map(renderCard)}
-          </div>
-
-          {/* Desktop Dual Independent Vertical Stacks + Full-Width Dense Reference Cards */}
-          <div className="hidden lg:block space-y-4">
-            {compactCards.length > 0 && (
-              <div className="grid lg:grid-cols-2 gap-4 items-start">
-                <div className="space-y-4">{leftCards.map(renderCard)}</div>
-                <div className="space-y-4">{rightCards.map(renderCard)}</div>
-              </div>
-            )}
-            {wideCards.length > 0 && <div className="space-y-4">{wideCards.map(renderCard)}</div>}
-          </div>
+          {isDesktop ? (
+            /* Escritorio: dos columnas independientes + fichas densas a ancho completo */
+            <div className="space-y-4">
+              {compactCards.length > 0 && (
+                <div className="grid grid-cols-2 gap-4 items-start">
+                  <div className="space-y-4">{leftCards.map(renderCard)}</div>
+                  <div className="space-y-4">{rightCards.map(renderCard)}</div>
+                </div>
+              )}
+              {wideCards.length > 0 && <div className="space-y-4">{wideCards.map(renderCard)}</div>}
+            </div>
+          ) : (
+            /* Móvil/tablet: una sola columna en orden secuencial */
+            <div className="space-y-4">{cards.map(renderCard)}</div>
+          )}
         </section>
       )}
 
       {/* Interactive Gapped Reading + Writing Model */}
-      {gappedReadings.map((gapped, gIdx) => {
-        const penfriend = penfriendModels[gIdx];
+      {gappedReadings.map((gapped) => {
+        const penfriend = penfriendByUnit.get(gapped.unitId);
         const totalGaps = Object.keys(gapped.answers).length;
+        const letters = gapped.options.map((o) => o.letter);
+        const letterRange =
+          letters.length > 1 ? `${letters[0]}–${letters[letters.length - 1]}` : letters[0] ?? '';
         return (
-          <section key={gapped.id} aria-labelledby={`gapped-heading-${gapped.id}`} className="space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <section
+            key={gapped.id}
+            data-study-anchor={`gapped-section-${gapped.id}`}
+            aria-labelledby={`gapped-heading-${gapped.id}`}
+            className="scroll-mt-20 md:scroll-mt-24 space-y-4"
+          >
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
               <div>
                 <h2
                   id={`gapped-heading-${gapped.id}`}
@@ -259,7 +298,7 @@ export function GrammarCards({
                   Lectura con Huecos — {gapped.title}
                 </h2>
                 <p className="text-base text-[var(--text-muted)] mt-0.5">
-                  Elige la oración (A–G) que encaja en cada hueco por cohesión léxica.
+                  Elige la oración ({letterRange}) que encaja en cada hueco por cohesión léxica.
                 </p>
               </div>
               <div className="flex items-center gap-2">
@@ -267,7 +306,7 @@ export function GrammarCards({
                   type="button"
                   onClick={() => setCheckedGaps(true)}
                   disabled={filledCount === 0}
-                  className="min-h-[40px] px-4 py-2 rounded-xl text-sm font-medium bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] hover:bg-[var(--btn-ink-hover)] disabled:opacity-40 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)]"
+                  className="min-h-[44px] px-4 py-2 rounded-xl border text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)] border-transparent hover:bg-[var(--btn-ink-hover)] disabled:bg-[var(--btn-disabled-bg)] disabled:text-[var(--btn-disabled-text)] disabled:border-[var(--btn-disabled-border)] disabled:cursor-not-allowed"
                 >
                   Comprobar ({filledCount}/{totalGaps})
                 </button>
@@ -278,38 +317,40 @@ export function GrammarCards({
                     setCheckedGaps(false);
                   }}
                   aria-label="Reiniciar lectura con huecos"
-                  className="min-h-[40px] min-w-[40px] flex items-center justify-center rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-[var(--text-muted)] hover:text-[var(--text-ink)] focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)]"
+                  title="Reiniciar"
+                  className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-[var(--text-muted)] hover:text-[var(--text-ink)] focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)]"
                 >
-                  <RotateCcw className="w-4 h-4" strokeWidth={1.65} />
+                  <RotateCcw className="w-4 h-4" strokeWidth={1.65} aria-hidden="true" />
                 </button>
               </div>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-              <div className="lg:col-span-7 bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-5 sm:p-6 space-y-4">
+              <div className="lg:col-span-7 bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-4 sm:p-6 space-y-4">
                 {gapped.paragraphs.map((p, pIdx) => (
-                  <p key={pIdx} className="text-base leading-relaxed text-[var(--text-ink)] max-w-prose">
+                  <p key={pIdx} className="text-base leading-[1.9] text-[var(--text-ink)] max-w-prose">
                     {p.segments.map((seg, sIdx) => {
                       if (typeof seg === 'string') return <span key={sIdx}>{seg}</span>;
                       const gapNum = seg.gapNumber;
                       const chosen = gappedAnswers[gapNum] || '';
                       const expected = gapped.answers[gapNum];
-                      const isCorrect = checkedGaps && chosen === expected.letter;
-                      const isWrong = checkedGaps && chosen !== '' && chosen !== expected.letter;
+                      const isCorrect = checkedGaps && expected !== undefined && chosen === expected.letter;
+                      const isWrong =
+                        checkedGaps && expected !== undefined && chosen !== '' && chosen !== expected.letter;
 
                       return (
-                        <span key={sIdx} className="inline-flex items-center gap-1 mx-1 align-middle">
-                          <label htmlFor={`gap-select-${gapNum}`} className="sr-only">
+                        <span key={sIdx} className="inline-flex items-center gap-1 mx-1 align-middle whitespace-nowrap">
+                          <label htmlFor={`gap-select-${gapped.id}-${gapNum}`} className="sr-only">
                             Hueco {gapNum}
                           </label>
                           <select
-                            id={`gap-select-${gapNum}`}
+                            id={`gap-select-${gapped.id}-${gapNum}`}
                             value={chosen}
                             onChange={(e) => {
                               onUpdateGappedAnswer(gapNum, e.target.value);
                               setCheckedGaps(false);
                             }}
-                            className={`min-h-[38px] px-2 py-1 rounded-lg border font-mono text-sm font-semibold outline-none transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                            className={`min-h-[44px] px-2 py-1 rounded-lg border font-mono text-sm font-semibold outline-none transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                               isCorrect
                                 ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)] text-[var(--accent-teal)]'
                                 : isWrong
@@ -325,10 +366,10 @@ export function GrammarCards({
                             ))}
                           </select>
                           {isCorrect && (
-                            <Check className="w-3.5 h-3.5 text-[var(--accent-teal)]" strokeWidth={2} aria-label="Correcto" />
+                            <Check className="w-4 h-4 text-[var(--accent-teal)]" strokeWidth={2} aria-label="Correcto" />
                           )}
                           {isWrong && (
-                            <X className="w-3.5 h-3.5 text-[var(--accent-danger)]" strokeWidth={2} aria-label="Incorrecto" />
+                            <X className="w-4 h-4 text-[var(--accent-danger)]" strokeWidth={2} aria-label="Incorrecto" />
                           )}
                         </span>
                       );
@@ -337,14 +378,14 @@ export function GrammarCards({
                 ))}
 
                 {checkedGaps && (
-                  <div className="pt-4 border-t border-[var(--border-hairline)] space-y-2">
+                  <div className="pt-4 border-t border-[var(--border-hairline)] space-y-2" aria-live="polite">
                     <h4 className="text-sm font-semibold text-[var(--text-ink)]">
                       Clave de cohesión léxica (Distractores: {gapped.distractors.join(' y ')})
                     </h4>
                     <ul className="space-y-1 text-sm text-[var(--text-muted)]">
                       {Object.keys(gapped.answers)
                         .map(Number)
-                        .sort((a, b) => a - b)
+                        .sort((x, y) => x - y)
                         .map((num) => {
                           const ans = gapped.answers[num];
                           return (
@@ -362,8 +403,10 @@ export function GrammarCards({
               </div>
 
               <div className="lg:col-span-5 space-y-4">
-                <div className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-5 space-y-3">
-                  <h3 className="font-serif text-lg font-semibold text-[var(--text-ink)]">Opciones (A–G)</h3>
+                <div className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-4 sm:p-5 space-y-3">
+                  <h3 className="font-serif text-lg font-semibold text-[var(--text-ink)]">
+                    Opciones ({letterRange})
+                  </h3>
                   <div className="divide-y divide-[var(--border-hairline)]">
                     {gapped.options.map((opt) => (
                       <div key={opt.letter} className="py-2.5 first:pt-0 last:pb-0 flex items-start gap-3">
@@ -376,38 +419,29 @@ export function GrammarCards({
                   </div>
                 </div>
 
-                {penfriend && (
-                  <div className="bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-5 space-y-3">
-                    <div className="flex items-center justify-between gap-2">
-                      <div>
-                        <span className="text-sm text-[var(--text-subtle)]">Writing — Modelo de Clase</span>
-                        <h3 className="font-serif text-lg font-semibold text-[var(--text-ink)]">
-                          {penfriend.subject}
-                        </h3>
-                      </div>
-                      <AudioButton
-                        text={`${penfriend.salutation} ${penfriend.paragraphs.join(' ')}`}
-                        trackId="penfriend-audio"
-                        size="sm"
-                      />
-                    </div>
-                    <p className="text-base font-medium text-[var(--text-ink)]">{penfriend.salutation}</p>
-                    {penfriend.paragraphs.map((p, idx) => (
-                      <p key={idx} className="text-[15px] text-[var(--text-muted)] leading-relaxed">
-                        {p}
-                      </p>
-                    ))}
-                  </div>
-                )}
+                {penfriend && <PenfriendCard entry={penfriend} />}
               </div>
             </div>
           </section>
         );
       })}
 
+      {/* Modelos de Writing sin lectura con huecos asociada (futuras unidades) */}
+      {standalonePenfriends.length > 0 && (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+          {standalonePenfriends.map((entry) => (
+            <PenfriendCard key={entry.unitId} entry={entry} />
+          ))}
+        </div>
+      )}
+
       {/* Comprehension Readings */}
       {readings.length > 0 && (
-        <section aria-labelledby="readings-heading" className="space-y-4">
+        <section
+          data-study-anchor="readings-section"
+          aria-labelledby="readings-heading"
+          className="scroll-mt-20 md:scroll-mt-24 space-y-4"
+        >
           <div>
             <h2 id="readings-heading" className="font-serif text-2xl sm:text-[28px] font-semibold text-[var(--text-ink)]">
               Lecturas de Comprensión
@@ -458,6 +492,34 @@ export function GrammarCards({
   );
 }
 
+function PenfriendCard({ entry }: { entry: PenfriendEntry }) {
+  const { model, unitId } = entry;
+  return (
+    <div
+      data-study-anchor={`penfriend-model-${unitId}`}
+      className="scroll-mt-20 md:scroll-mt-24 bg-[var(--bg-surface)] border border-[var(--border-hairline)] rounded-2xl p-4 sm:p-5 space-y-3"
+    >
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <span className="text-sm text-[var(--text-subtle)]">Writing — Modelo de Clase</span>
+          <h3 className="font-serif text-lg font-semibold text-[var(--text-ink)]">{model.subject}</h3>
+        </div>
+        <AudioButton
+          text={`${model.salutation} ${model.paragraphs.join(' ')}`}
+          trackId={`penfriend-audio-${unitId}`}
+          size="sm"
+        />
+      </div>
+      <p className="text-base font-medium text-[var(--text-ink)]">{model.salutation}</p>
+      {model.paragraphs.map((p, idx) => (
+        <p key={idx} className="text-[15px] text-[var(--text-muted)] leading-relaxed">
+          {p}
+        </p>
+      ))}
+    </div>
+  );
+}
+
 function renderFormattedNote(text: string) {
   const parts = text.split(/(\/[^/\s]+\/)/g);
   return parts.map((part, idx) =>
@@ -477,35 +539,125 @@ interface AlphabetAndVocabProps {
   vocabulary: VocabItem[];
 }
 
+const ALL_CATEGORIES = 'Todas';
+
+const AlphabetTile = memo(function AlphabetTile({ entry }: { entry: AlphabetEntry }) {
+  const trackId = `alpha-${entry.letter}`;
+  const isPlaying = useAudioPlaying(trackId);
+  return (
+    <button
+      type="button"
+      onClick={() => toggleAudio(entry.letter, { id: trackId, rate: 0.85 })}
+      aria-pressed={isPlaying}
+      aria-label={`Letra ${entry.letter}, se pronuncia ${entry.pronunciation}`}
+      className={`min-h-[68px] rounded-xl p-2 flex flex-col items-center justify-center text-center border transition-colors active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+        isPlaying
+          ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
+          : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] hover:border-[var(--accent-teal)]'
+      }`}
+    >
+      <span
+        className={`font-serif text-2xl font-semibold leading-none ${
+          isPlaying ? 'text-[var(--accent-teal)]' : 'text-[var(--text-ink)]'
+        }`}
+      >
+        {entry.letter}
+      </span>
+      <span className="text-xs font-mono text-[var(--text-muted)] mt-1.5 leading-tight">
+        {entry.pronunciation.split(' ')[0]}
+      </span>
+    </button>
+  );
+});
+
+const SymbolTile = memo(function SymbolTile({ sym }: { sym: SymbolEntry }) {
+  const trackId = `sym-${sym.symbol}`;
+  const isPlaying = useAudioPlaying(trackId);
+  return (
+    <button
+      type="button"
+      onClick={() => toggleAudio(sym.en.split(' / ')[0], { id: trackId })}
+      aria-pressed={isPlaying}
+      className={`min-h-[56px] p-3 rounded-xl border text-left transition-colors flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+        isPlaying
+          ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
+          : 'bg-[var(--bg-paper)] border-[var(--border-hairline)] hover:border-[var(--accent-teal)]'
+      }`}
+    >
+      <span className="font-mono text-2xl font-semibold text-[var(--accent-teal)] w-7 text-center shrink-0">
+        {sym.symbol}
+      </span>
+      <span className="min-w-0">
+        <span className="block text-base font-semibold text-[var(--text-ink)] leading-snug">{sym.en}</span>
+        <span className="block text-sm text-[var(--text-muted)] leading-snug">{sym.es}</span>
+      </span>
+    </button>
+  );
+});
+
+const VocabTile = memo(function VocabTile({ item }: { item: VocabItem }) {
+  const trackId = `vocab-${item.category}-${item.en}`;
+  const isPlaying = useAudioPlaying(trackId);
+  return (
+    <button
+      type="button"
+      onClick={() => toggleAudio(cleanSpeechForm(item.en), { id: trackId })}
+      aria-pressed={isPlaying}
+      className={`min-h-[64px] rounded-2xl p-3.5 text-left border flex items-center justify-between gap-3 transition-colors active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+        isPlaying
+          ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
+          : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] hover:border-[var(--accent-teal)]'
+      }`}
+    >
+      <span className="min-w-0">
+        <span className="flex items-baseline gap-x-2 gap-y-0.5 flex-wrap">
+          <span className="text-lg font-semibold text-[var(--text-ink)]">{item.en}</span>
+          <span className="text-base text-[var(--accent-teal)] font-medium">{item.es}</span>
+        </span>
+        <span className="block text-sm text-[var(--text-muted)] mt-0.5 leading-snug">
+          {item.note ? renderFormattedNote(`${item.category} — ${item.note}`) : item.category}
+        </span>
+      </span>
+      <Volume2
+        className={`w-5 h-5 shrink-0 ${isPlaying ? 'text-[var(--accent-teal)] audio-icon-live' : 'text-[var(--text-subtle)]'}`}
+        strokeWidth={1.65}
+        aria-hidden="true"
+      />
+    </button>
+  );
+});
+
 export function AlphabetAndVocabSection({
   alphabet,
   symbols,
   vocabulary,
 }: AlphabetAndVocabProps) {
-  const categories = useMemo(() => {
-    const unique = Array.from(new Set(vocabulary.map((v) => v.category)));
-    return ['Todas', ...unique] as Array<'Todas' | VocabItem['category']>;
-  }, [vocabulary]);
+  const categories = useMemo(
+    () => [ALL_CATEGORIES, ...Array.from(new Set(vocabulary.map((v) => v.category)))],
+    [vocabulary]
+  );
 
-  const [vocabCat, setVocabCat] = useState<'Todas' | VocabItem['category']>('Familia');
-  const [activeAudioKey, setActiveAudioKey] = useState<string | null>(null);
+  // Por defecto: la primera categoría de los datos (no un nombre fijo en la UI).
+  const [vocabCat, setVocabCat] = useState<string | null>(null);
+  const effectiveCat =
+    vocabCat !== null && categories.includes(vocabCat) ? vocabCat : (categories[1] ?? ALL_CATEGORIES);
 
-  useEffect(() => {
-    return subscribeAudio(setActiveAudioKey);
-  }, []);
-
-  const effectiveCat = categories.includes(vocabCat) ? vocabCat : 'Todas';
-
-  const filteredVocab =
-    effectiveCat === 'Todas'
-      ? vocabulary
-      : vocabulary.filter((item) => item.category === effectiveCat);
+  const filteredVocab = useMemo(
+    () =>
+      effectiveCat === ALL_CATEGORIES
+        ? vocabulary
+        : vocabulary.filter((item) => item.category === effectiveCat),
+    [vocabulary, effectiveCat]
+  );
 
   return (
     <div className="space-y-10">
-      {/* Alphabet & Symbols */}
       {(alphabet.length > 0 || symbols.length > 0) && (
-        <section aria-labelledby="alphabet-heading" className="space-y-4">
+        <section
+          data-study-anchor="alphabet-section"
+          aria-labelledby="alphabet-heading"
+          className="scroll-mt-20 md:scroll-mt-24 space-y-4"
+        >
           <div>
             <h2 id="alphabet-heading" className="font-serif text-2xl sm:text-[28px] font-semibold text-[var(--text-ink)]">
               Abecedario, Deletreo y Símbolos
@@ -517,32 +669,9 @@ export function AlphabetAndVocabSection({
 
           {alphabet.length > 0 && (
             <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-9 lg:grid-cols-13 gap-2">
-              {alphabet.map((entry) => {
-                const isPlaying = activeAudioKey === `alpha-${entry.letter}`;
-                return (
-                  <button
-                    key={entry.letter}
-                    type="button"
-                    onClick={() => playAudio(entry.letter, { id: `alpha-${entry.letter}`, rate: 0.85 })}
-                    className={`min-h-[68px] rounded-xl p-2 flex flex-col items-center justify-center text-center border transition-colors active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-                      isPlaying
-                        ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
-                        : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] hover:border-[var(--accent-teal)]'
-                    }`}
-                  >
-                    <span
-                      className={`font-serif text-2xl font-semibold leading-none ${
-                        isPlaying ? 'text-[var(--accent-teal)]' : 'text-[var(--text-ink)]'
-                      }`}
-                    >
-                      {entry.letter}
-                    </span>
-                    <span className="text-xs font-mono text-[var(--text-muted)] mt-1.5 leading-tight">
-                      {entry.pronunciation.split(' ')[0]}
-                    </span>
-                  </button>
-                );
-              })}
+              {alphabet.map((entry) => (
+                <AlphabetTile key={entry.letter} entry={entry} />
+              ))}
             </div>
           )}
 
@@ -552,49 +681,28 @@ export function AlphabetAndVocabSection({
                 Símbolos útiles (correos y escritura)
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-                {symbols.map((sym) => {
-                  const isPlaying = activeAudioKey === `sym-${sym.symbol}`;
-                  return (
-                    <button
-                      key={sym.symbol}
-                      type="button"
-                      onClick={() => playAudio(sym.en.split(' / ')[0], { id: `sym-${sym.symbol}` })}
-                      className={`min-h-[56px] p-3 rounded-xl border text-left transition-colors flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-                        isPlaying
-                          ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
-                          : 'bg-[var(--bg-paper)] border-[var(--border-hairline)] hover:border-[var(--accent-teal)]'
-                      }`}
-                    >
-                      <span className="font-mono text-2xl font-semibold text-[var(--accent-teal)] w-7 text-center shrink-0">
-                        {sym.symbol}
-                      </span>
-                      <div className="min-w-0">
-                        <span className="block text-base font-semibold text-[var(--text-ink)] leading-snug">
-                          {sym.en}
-                        </span>
-                        <span className="block text-sm text-[var(--text-muted)] leading-snug">
-                          {sym.es}
-                        </span>
-                      </div>
-                    </button>
-                  );
-                })}
+                {symbols.map((sym) => (
+                  <SymbolTile key={sym.symbol} sym={sym} />
+                ))}
               </div>
             </div>
           )}
         </section>
       )}
 
-      {/* Vocabulary Explorer */}
       {vocabulary.length > 0 && (
-        <section aria-labelledby="vocab-heading" className="space-y-4">
+        <section
+          data-study-anchor="vocab-section"
+          aria-labelledby="vocab-heading"
+          className="scroll-mt-20 md:scroll-mt-24 space-y-4"
+        >
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
             <div>
               <h2 id="vocab-heading" className="font-serif text-2xl sm:text-[28px] font-semibold text-[var(--text-ink)]">
                 Vocabulario Clave A1
               </h2>
               <p className="text-base text-[var(--text-muted)] mt-0.5">
-                {categories.filter((c) => c !== 'Todas').join(', ')}.
+                {categories.filter((c) => c !== ALL_CATEGORIES).join(', ')}.
               </p>
             </div>
             <span className="text-sm font-mono tabular-nums text-[var(--text-muted)]">
@@ -602,20 +710,16 @@ export function AlphabetAndVocabSection({
             </span>
           </div>
 
-          <div
-            className="flex flex-wrap items-center gap-1.5"
-            role="tablist"
-          >
+          <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filtrar vocabulario por categoría">
             {categories.map((cat) => {
               const active = effectiveCat === cat;
               return (
                 <button
                   key={cat}
                   type="button"
-                  role="tab"
-                  aria-selected={active}
+                  aria-pressed={active}
                   onClick={() => setVocabCat(cat)}
-                  className={`min-h-[42px] px-3.5 py-2 rounded-xl text-base font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                  className={`min-h-[44px] px-3.5 py-2 rounded-xl text-base font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                     active
                       ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
                       : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)] hover:text-[var(--text-ink)]'
@@ -628,38 +732,9 @@ export function AlphabetAndVocabSection({
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-            {filteredVocab.map((item, idx) => {
-              const isPlaying = activeAudioKey === `vocab-${idx}`;
-              return (
-                <button
-                  key={`${item.en}-${idx}`}
-                  type="button"
-                  onClick={() => playAudio(cleanSpeechForm(item.en), { id: `vocab-${idx}` })}
-                  className={`min-h-[64px] rounded-2xl p-3.5 text-left border flex items-center justify-between gap-3 transition-colors active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-                    isPlaying
-                      ? 'bg-[var(--accent-teal-soft)] border-[var(--accent-teal)]'
-                      : 'bg-[var(--bg-surface)] border-[var(--border-hairline)] hover:border-[var(--accent-teal)]'
-                  }`}
-                >
-                  <div className="min-w-0">
-                    <div className="flex items-baseline gap-2 flex-wrap">
-                      <span className="text-lg font-semibold text-[var(--text-ink)]">{item.en}</span>
-                      <span className="text-base text-[var(--accent-teal)] font-medium">{item.es}</span>
-                    </div>
-                    <p className="text-sm text-[var(--text-muted)] mt-0.5 leading-snug">
-                      {item.note ? renderFormattedNote(`${item.category} — ${item.note}`) : item.category}
-                    </p>
-                  </div>
-                  <Volume2
-                    className={`w-5 h-5 shrink-0 ${
-                      isPlaying ? 'text-[var(--accent-teal)]' : 'text-[var(--text-subtle)]'
-                    }`}
-                    strokeWidth={1.65}
-                    aria-hidden="true"
-                  />
-                </button>
-              );
-            })}
+            {filteredVocab.map((item) => (
+              <VocabTile key={`${item.category}-${item.en}`} item={item} />
+            ))}
           </div>
         </section>
       )}

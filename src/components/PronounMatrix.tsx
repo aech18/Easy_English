@@ -1,21 +1,29 @@
-import { useEffect, useState } from 'react';
-import { PronounColumnKey, PronounColumnMeta, PronounRow } from '../data/types';
-import { playAudio, subscribeAudio } from '../utils/audio';
+import { useState, useSyncExternalStore } from 'react';
+import { PronounColumnKey, PronounMatrixData } from '../data/types';
+import { getPlayingTrackKey, playAudio, subscribeAudioStore } from '../utils/audio';
 import { AudioButton } from './AudioButton';
 
 interface PronounMatrixProps {
-  columns: PronounColumnMeta[];
-  rows: PronounRow[];
+  data: PronounMatrixData;
 }
 
-export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
-  const [selectedRowId, setSelectedRowId] = useState<string>(rows[0]?.id ?? '');
-  const [selectedCol, setSelectedCol] = useState<PronounColumnKey>('possessivePron');
-  const [activeAudioKey, setActiveAudioKey] = useState<string | null>(null);
+const PRON_TRACK_PREFIX = 'pron-';
 
-  useEffect(() => {
-    return subscribeAudio(setActiveAudioKey);
-  }, []);
+export function PronounMatrix({ data }: PronounMatrixProps) {
+  const { columns, rows, ruleNote, emptyCellNote } = data;
+  const [selectedRowId, setSelectedRowId] = useState<string>(rows[0]?.id ?? '');
+  const [selectedCol, setSelectedCol] = useState<PronounColumnKey>(
+    columns.find((c) => c.key === 'possessivePron')?.key ?? columns[0]?.key ?? 'subject'
+  );
+  // Solo re-renderiza cuando cambia una pista de esta matriz (no con cualquier audio).
+  const activeAudioKey = useSyncExternalStore(
+    subscribeAudioStore,
+    () => {
+      const key = getPlayingTrackKey();
+      return key?.startsWith(PRON_TRACK_PREFIX) ? key : null;
+    },
+    () => null
+  );
 
   if (rows.length === 0 || columns.length === 0) return null;
 
@@ -38,10 +46,12 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
       {/* Compact Rule Note */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[15px] text-[var(--text-muted)]">
         <span>Toca cualquier celda para escuchar la pronunciación y ver el ejemplo en contexto.</span>
-        <span className="shrink-0">
-          Regla clave: <strong className="text-[var(--text-ink)]">My phone</strong> (con objeto) vs.{' '}
-          <strong className="text-[var(--accent-teal)]">Mine</strong> (sin objeto)
-        </span>
+        {ruleNote && (
+          <span className="sm:shrink-0">
+            {ruleNote.label}: <strong className="text-[var(--text-ink)]">{ruleNote.withNoun}</strong> (con objeto) vs.{' '}
+            <strong className="text-[var(--accent-teal)]">{ruleNote.withoutNoun}</strong> (sin objeto)
+          </span>
+        )}
       </div>
 
       {/* Live Contextual Inspector */}
@@ -74,9 +84,9 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
               <div className="font-serif text-2xl font-semibold text-[var(--text-ink)]">
                 No aplica (—)
               </div>
-              <p className="text-[15px] text-[var(--text-muted)] max-w-prose">
-                En inglés, &ldquo;It&rdquo; no tiene pronombre posesivo independiente. Usa el adjetivo posesivo &ldquo;its&rdquo; acompañado del sustantivo.
-              </p>
+              {emptyCellNote && (
+                <p className="text-[15px] text-[var(--text-muted)] max-w-prose">{emptyCellNote}</p>
+              )}
             </>
           )}
         </div>
@@ -96,36 +106,29 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
 
       {/* Mobile Person Selector + 5-Form Tactile Grid (Zero Truncation) */}
       <div className="md:hidden space-y-3">
-        <div className="relative">
-          <div
-            className="flex items-center gap-1.5 overflow-x-auto pb-1 pr-6 no-scrollbar"
-            role="tablist"
-            aria-label="Seleccionar persona gramatical"
-          >
-            {rows.map((row) => {
-              const active = row.id === selectedRowId;
-              return (
-                <button
-                  key={row.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  onClick={() => handleSelectCell(row.id, selectedCol)}
-                  className={`min-h-[44px] min-w-[44px] inline-flex items-center justify-center px-3.5 py-2 rounded-xl text-base font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
-                    active
-                      ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
-                      : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)]'
-                  }`}
-                >
-                  {row.label}
-                </button>
-              );
-            })}
-          </div>
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute right-0 top-0 bottom-1 w-7 bg-gradient-to-l from-[var(--bg-paper)] to-transparent"
-          />
+        <div
+          className="grid grid-cols-4 gap-1.5"
+          role="group"
+          aria-label="Seleccionar persona gramatical"
+        >
+          {rows.map((row) => {
+            const active = row.id === selectedRowId;
+            return (
+              <button
+                key={row.id}
+                type="button"
+                aria-pressed={active}
+                onClick={() => handleSelectCell(row.id, selectedCol)}
+                className={`min-h-[44px] inline-flex items-center justify-center px-1 py-2 rounded-xl text-sm font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                  active
+                    ? 'bg-[var(--btn-ink-bg)] text-[var(--btn-ink-text)]'
+                    : 'bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-muted)]'
+                }`}
+              >
+                {row.label}
+              </button>
+            );
+          })}
         </div>
 
         <div className="grid grid-cols-1 gap-2">
@@ -247,6 +250,7 @@ export function PronounMatrix({ columns, rows }: PronounMatrixProps) {
               key={col.key}
               type="button"
               onClick={() => setSelectedCol(col.key)}
+              aria-pressed={active}
               className={`text-left p-3.5 rounded-xl border transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                 active
                   ? 'bg-[var(--bg-surface)] border-[var(--accent-teal)]'

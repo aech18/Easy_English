@@ -18,8 +18,11 @@ function getYesterdayKey(todayKey: string): string {
   return getLocalDateKey(dt);
 }
 
+export const STUDY_STATE_SCHEMA_VERSION = 1;
+
 export function getDefaultStudyState(): PersistedStudyState {
   return {
+    schemaVersion: STUDY_STATE_SCHEMA_VERSION,
     currentStreak: 0,
     bestStreak: 0,
     lastCompletedDate: null,
@@ -30,46 +33,128 @@ export function getDefaultStudyState(): PersistedStudyState {
   };
 }
 
+const DATE_KEY_RE = /^\d{4}-\d{2}-\d{2}$/;
+const FLASHCARD_STATUSES: ReadonlySet<string> = new Set<FlashcardStatus>(['new', 'review', 'mastered']);
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function toCount(value: unknown): number {
+  const n = typeof value === 'string' ? Number(value) : value;
+  return typeof n === 'number' && Number.isFinite(n) && n > 0 ? Math.floor(n) : 0;
+}
+
+function toDateKey(value: unknown): string | null {
+  return typeof value === 'string' && DATE_KEY_RE.test(value) ? value : null;
+}
+
+function sanitizeHistory(value: unknown): ChallengeRecord[] {
+  if (!Array.isArray(value)) return [];
+  const out: ChallengeRecord[] = [];
+  for (const item of value) {
+    if (!isRecord(item)) continue;
+    const date = toDateKey(item.date);
+    if (!date) continue;
+    out.push({
+      date,
+      score: toCount(item.score),
+      total: toCount(item.total),
+      scope: typeof item.scope === 'string' && item.scope ? item.scope : 'all',
+      completedAt: typeof item.completedAt === 'string' ? item.completedAt : `${date}T00:00:00.000Z`,
+    });
+  }
+  return out.slice(0, 30);
+}
+
+function sanitizeFlashcardStatus(value: unknown): Record<string, FlashcardStatus> {
+  if (!isRecord(value)) return {};
+  const out: Record<string, FlashcardStatus> = {};
+  for (const [id, status] of Object.entries(value)) {
+    if (typeof status === 'string' && FLASHCARD_STATUSES.has(status)) {
+      out[id] = status as FlashcardStatus;
+    }
+  }
+  return out;
+}
+
+function sanitizeGappedAnswers(value: unknown): Record<number, string> {
+  if (!isRecord(value)) return {};
+  const out: Record<number, string> = {};
+  for (const [gap, letter] of Object.entries(value)) {
+    const n = Number(gap);
+    if (Number.isInteger(n) && typeof letter === 'string') {
+      out[n] = letter;
+    }
+  }
+  return out;
+}
+
+/**
+ * Normaliza cualquier estado guardado (versiones previas, campos faltantes o
+ * tipos inesperados) sin descartar los datos válidos del usuario.
+ */
+export function migrateStudyState(raw: unknown): PersistedStudyState {
+  const base = getDefaultStudyState();
+  if (!isRecord(raw)) return base;
+
+  const completedDates = Array.isArray(raw.completedDates)
+    ? Array.from(new Set(raw.completedDates.map(toDateKey).filter((d): d is string => d !== null)))
+    : [];
+  const currentStreak = toCount(raw.currentStreak);
+
+  return {
+    schemaVersion: STUDY_STATE_SCHEMA_VERSION,
+    currentStreak,
+    bestStreak: Math.max(toCount(raw.bestStreak), currentStreak),
+    lastCompletedDate: toDateKey(raw.lastCompletedDate),
+    completedDates,
+    history: sanitizeHistory(raw.history),
+    flashcardStatus: sanitizeFlashcardStatus(raw.flashcardStatus),
+    gappedReadingAnswers: sanitizeGappedAnswers(raw.gappedReadingAnswers),
+  };
+}
+
+function backupCorruptState(raw: string): void {
+  try {
+    window.localStorage.setItem(`${STORAGE_KEY}__backup_corrupt`, raw);
+  } catch {
+    // Sin espacio o almacenamiento bloqueado: no hay nada más que hacer.
+  }
+}
+
 export function loadStudyState(): PersistedStudyState {
   if (typeof window === 'undefined') return getDefaultStudyState();
+
+  let raw: string | null = null;
   try {
-    const raw =
+    raw =
       window.localStorage.getItem(STORAGE_KEY) ??
       window.localStorage.getItem(LEGACY_STORAGE_KEY);
-    if (!raw) return getDefaultStudyState();
-    const parsed = JSON.parse(raw) as Partial<PersistedStudyState>;
-
-    const base = getDefaultStudyState();
-    const merged: PersistedStudyState = {
-      ...base,
-      ...parsed,
-      completedDates: Array.isArray(parsed.completedDates) ? parsed.completedDates : [],
-      history: Array.isArray(parsed.history) ? parsed.history : [],
-      flashcardStatus:
-        parsed.flashcardStatus && typeof parsed.flashcardStatus === 'object'
-          ? parsed.flashcardStatus
-          : {},
-      gappedReadingAnswers:
-        parsed.gappedReadingAnswers && typeof parsed.gappedReadingAnswers === 'object'
-          ? parsed.gappedReadingAnswers
-          : {},
-    };
-
-    // Validate streak freshness against today/yesterday
-    const today = getLocalDateKey();
-    const yesterday = getYesterdayKey(today);
-    if (
-      merged.lastCompletedDate &&
-      merged.lastCompletedDate !== today &&
-      merged.lastCompletedDate !== yesterday
-    ) {
-      merged.currentStreak = 0;
-    }
-
-    return merged;
   } catch {
     return getDefaultStudyState();
   }
+  if (!raw) return getDefaultStudyState();
+
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    // JSON corrupto: se respalda antes de que el siguiente guardado lo sobrescriba.
+    backupCorruptState(raw);
+    return getDefaultStudyState();
+  }
+
+  const merged = migrateStudyState(parsed);
+
+  // La racha solo sigue viva si el último reto fue hoy o ayer.
+  const today = getLocalDateKey();
+  const yesterday = getYesterdayKey(today);
+  if (merged.lastCompletedDate !== today && merged.lastCompletedDate !== yesterday) {
+    merged.currentStreak = 0;
+  }
+
+  return merged;
 }
 
 export function saveStudyState(state: PersistedStudyState): void {

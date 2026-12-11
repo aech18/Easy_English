@@ -168,11 +168,11 @@ export const UNIT_2_GRAMMAR_CARDS: GrammarCardData[] = [
         table: {
           headers: ['Tipo / Regla', 'Cambio', 'Ejemplos'],
           rows: [
-            ['Regular general', 'Añadir -ed', 'work -> worked, play -> played'],
-            ['Terminados en -e', 'Solo agregar -d', 'live -> lived'],
-            ['Consonante + y', 'Cambiar y por -ied', 'study -> studied, try -> tried, hurry -> hurried'],
-            ['Variación CVC', 'Verbo corto CVC: duplicar última letra + -ed', 'stop -> stopped, plan -> planned, shop -> shopped'],
-            ['Verbos Irregulares', 'NO usan -ed; forma única en pasado', 'go -> went, eat -> ate, swing -> swung'],
+            ['Regular general', 'Añadir -ed', 'work → worked, play → played'],
+            ['Terminados en -e', 'Solo agregar -d', 'live → lived'],
+            ['Consonante + y', 'Cambiar y por -ied', 'study → studied, try → tried, hurry → hurried'],
+            ['Variación CVC', 'Verbo corto CVC: duplicar última letra + -ed', 'stop → stopped, plan → planned, shop → shopped'],
+            ['Verbos Irregulares', 'NO usan -ed; forma única en pasado', 'go → went, eat → ate, swing → swung'],
           ],
         },
       },
@@ -188,6 +188,7 @@ export const UNIT_2_GRAMMAR_CARDS: GrammarCardData[] = [
   },
   {
     id: 'u2-past-simple-structures',
+    defaultOpen: true,
     unitId: 'unit-02',
     number: '03',
     title: 'Estructuras del Past Simple y Regla Crítica de DID',
@@ -210,11 +211,11 @@ export const UNIT_2_GRAMMAR_CARDS: GrammarCardData[] = [
         heading: 'Transformaciones Modelo de Clase',
         examples: [
           { en: 'My brother bought a new laptop last week.', es: 'Afirmativa (+)' },
-          { en: "My brother didn't buy a new laptop last week.", es: 'Negativa (-) -> bought vuelve a buy' },
-          { en: 'Did my brother buy a new laptop last week?', es: 'Interrogativa (?) -> bought vuelve a buy' },
+          { en: "My brother didn't buy a new laptop last week.", es: 'Negativa (-) → bought vuelve a buy' },
+          { en: 'Did my brother buy a new laptop last week?', es: 'Interrogativa (?) → bought vuelve a buy' },
           { en: 'They finished their project late yesterday.', es: 'Afirmativa (+)' },
-          { en: "They didn't finish their project late yesterday.", es: 'Negativa (-) -> finished vuelve a finish' },
-          { en: 'Did they finish their project late yesterday?', es: 'Interrogativa (?) -> finished vuelve a finish' },
+          { en: "They didn't finish their project late yesterday.", es: 'Negativa (-) → finished vuelve a finish' },
+          { en: 'Did they finish their project late yesterday?', es: 'Interrogativa (?) → finished vuelve a finish' },
         ],
       },
     ],
@@ -350,10 +351,10 @@ export const UNIT_2_GRAMMAR_CARDS: GrammarCardData[] = [
       {
         heading: 'Ejemplos Clave con Audio',
         examples: [
-          { en: 'Would you like some coffee?', es: '¿Te gustaría algo de café? (ofrecimiento cortés -> some)' },
-          { en: "I don't have any money.", es: 'No tengo nada de dinero. (negativa -> any)' },
-          { en: 'How many brothers do you have?', es: '¿Cuántos hermanos tienes? (contable plural -> many)' },
-          { en: "I don't have much time.", es: 'No tengo mucho tiempo. (incontable -> much)' },
+          { en: 'Would you like some coffee?', es: '¿Te gustaría algo de café? (ofrecimiento cortés → some)' },
+          { en: "I don't have any money.", es: 'No tengo nada de dinero. (negativa → any)' },
+          { en: 'How many brothers do you have?', es: '¿Cuántos hermanos tienes? (contable plural → many)' },
+          { en: "I don't have much time.", es: 'No tengo mucho tiempo. (incontable → much)' },
           { en: 'I have a few close friends.', es: 'Tengo algunos buenos amigos. (matiz positivo)' },
           { en: 'There is little water in the bottle.', es: 'Hay muy poca agua en la botella. (matiz negativo)' },
         ],
@@ -379,7 +380,7 @@ export const UNIT_2_GRAMMAR_CARDS: GrammarCardData[] = [
       {
         heading: 'Formato Digital vs. Formato Tradicional',
         bullets: [
-          "Digital (más directo): primero la hora y luego los minutos (7:20 -> It's seven twenty). Si el minuto es menor a 10, el cero se pronuncia \"oh\" (7:05 -> seven oh-five).",
+          "Digital (más directo): primero la hora y luego los minutos (7:20 → It's seven twenty). Si el minuto es menor a 10, el cero se pronuncia \"oh\" (7:05 → seven oh-five).",
           'Tradicional (minutos primero): minutos + past (01–30, "pasadas las...") o to (31–59, "faltan para las...") + hora (con "to" se menciona la hora siguiente).',
         ],
         table: {
@@ -578,19 +579,19 @@ export const UNIT_2_VOCABULARY: VocabItem[] = [
     en: 'Quarter past',
     es: 'Y cuarto',
     category: 'La Hora',
-    note: '15 minutos pasados (7:15 -> a quarter past seven)',
+    note: '15 minutos pasados (7:15 → a quarter past seven)',
   },
   {
     en: 'Half past',
     es: 'Y media',
     category: 'La Hora',
-    note: '30 minutos pasados (7:30 -> half past seven)',
+    note: '30 minutos pasados (7:30 → half past seven)',
   },
   {
     en: 'Quarter to',
     es: 'Menos cuarto',
     category: 'La Hora',
-    note: 'Faltan 15 para la hora siguiente (7:45 -> a quarter to eight)',
+    note: 'Faltan 15 para la hora siguiente (7:45 → a quarter to eight)',
   },
   {
     en: 'Noon / Midday',
@@ -988,7 +989,7 @@ export const UNIT_2_EXERCISES: PracticeQuestion[] = [
     options: ['retired', 'retire', 'emigrated', 'got'],
     correctOption: 'retired',
     fullSentence: 'After working at the company for thirty years, he finally retired last year.',
-    explanation: '"Retire" termina en -e, así que en Past Simple solo agregamos "-d" -> "retired".',
+    explanation: '"Retire" termina en -e, así que en Past Simple solo agregamos "-d" → "retired".',
     audioText: 'After working at the company for thirty years, he finally retired last year.',
   },
   {
@@ -1002,7 +1003,7 @@ export const UNIT_2_EXERCISES: PracticeQuestion[] = [
     options: ['emigrated', 'emigrate', 'got', 'left'],
     correctOption: 'emigrated',
     fullSentence: 'They emigrated to Canada in 2015 to seek new work opportunities.',
-    explanation: 'Acción completada en un año específico (in 2015): "emigrate -> emigrated".',
+    explanation: 'Acción completada en un año específico (in 2015): "emigrate → emigrated".',
     audioText: 'They emigrated to Canada in 2015 to seek new work opportunities.',
   },
   {
@@ -1016,7 +1017,7 @@ export const UNIT_2_EXERCISES: PracticeQuestion[] = [
     options: ['got', 'getted', 'gets', 'grew'],
     correctOption: 'got',
     fullSentence: 'He got his first job right after he finished school.',
-    explanation: '"Get" es irregular: get -> got -> got / gotten.',
+    explanation: '"Get" es irregular: get → got → got / gotten.',
     audioText: 'He got his first job right after he finished school.',
   },
   {
@@ -1194,7 +1195,7 @@ export const UNIT_2_EXERCISES: PracticeQuestion[] = [
     options: ['This', 'These', 'That', 'Those'],
     correctOption: 'Those',
     fullSentence: 'Those shoes over there are very expensive.',
-    explanation: '"Shoes" es plural y "over there" indica distancia lejos -> "Those".',
+    explanation: '"Shoes" es plural y "over there" indica distancia lejos → "Those".',
     audioText: 'Those shoes over there are very expensive.',
   },
   {
@@ -1208,7 +1209,7 @@ export const UNIT_2_EXERCISES: PracticeQuestion[] = [
     options: ['This', 'These', 'That', 'Those'],
     correctOption: 'This',
     fullSentence: 'This is my favorite notebook right here.',
-    explanation: '"Notebook" + verbo "is" (singular) y "right here" (cerca) -> "This".',
+    explanation: '"Notebook" + verbo "is" (singular) y "right here" (cerca) → "This".',
     audioText: 'This is my favorite notebook right here.',
   },
   {
@@ -1278,7 +1279,7 @@ export const UNIT_2_EXERCISES: PracticeQuestion[] = [
     options: ['little', 'a little', 'few', 'a few'],
     correctOption: 'a little',
     fullSentence: "Don't worry, we still have a little time before the bus leaves.",
-    explanation: '"Time" es incontable y la frase tiene matiz positivo/suficiente ("Don\'t worry") -> "a little".',
+    explanation: '"Time" es incontable y la frase tiene matiz positivo/suficiente ("Don\'t worry") → "a little".',
     audioText: "Don't worry, we still have a little time before the bus leaves.",
   },
   {
@@ -1292,7 +1293,7 @@ export const UNIT_2_EXERCISES: PracticeQuestion[] = [
     options: ['a few', 'few', 'a little', 'little'],
     correctOption: 'few',
     fullSentence: 'He has few friends here, so he often feels lonely.',
-    explanation: '"Friends" es contable y el matiz es negativo/insuficiente ("se siente solo") -> "few" sin "a".',
+    explanation: '"Friends" es contable y el matiz es negativo/insuficiente ("se siente solo") → "few" sin "a".',
     audioText: 'He has few friends here, so he often feels lonely.',
   },
   {
@@ -1337,6 +1338,9 @@ export const UNIT_02: UnitDefinition = {
   pronounMatrix: {
     columns: PRONOUN_COLUMNS,
     rows: PRONOUN_MATRIX,
+    ruleNote: { label: 'Regla clave', withNoun: 'My phone', withoutNoun: 'Mine' },
+    emptyCellNote:
+      'En inglés, "It" no tiene pronombre posesivo independiente. Usa el adjetivo posesivo "its" acompañado del sustantivo.',
   },
   verbs: UNIT_2_VERBS,
   gappedReading: GAPPED_READING_UNIT_2,

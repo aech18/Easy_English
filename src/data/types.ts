@@ -14,6 +14,8 @@ export interface VerbEntry {
   spanish: string;
   edSound?: EdSound;
   note?: string;
+  /** Excluir del quiz de sonido -ed (p. ej. cuando la tabla de clase difiere del estándar). */
+  excludeFromEdQuiz?: boolean;
 }
 
 export type PronounColumnKey =
@@ -35,6 +37,15 @@ export interface PronounCellExample {
   sentence: string;
   translation: string;
   audioText?: string;
+}
+
+export interface PronounMatrixData {
+  columns: PronounColumnMeta[];
+  rows: PronounRow[];
+  /** Regla breve mostrada sobre la matriz (texto plano). */
+  ruleNote?: { label: string; withNoun: string; withoutNoun: string };
+  /** Explicación cuando una celda no aplica (p. ej. "It" sin pronombre posesivo). */
+  emptyCellNote?: string;
 }
 
 export interface PronounRow {
@@ -75,6 +86,8 @@ export interface GrammarCardData {
   title: string;
   summary: string;
   blocks: GrammarSectionBlock[];
+  /** Ficha desplegada al abrir la app por primera vez. */
+  defaultOpen?: boolean;
 }
 
 export interface AlphabetEntry {
@@ -92,17 +105,23 @@ export interface VocabItem {
   en: string;
   es: string;
   note?: string;
-  category:
-    | 'Familia'
-    | 'Escuela'
-    | 'Transporte'
-    | 'Rutinas y Comida'
-    | 'Adjetivos'
-    | 'Adverbios'
-    | 'Demostrativos'
-    | 'Cuantificadores'
-    | 'La Hora';
+  category: VocabCategory;
+  /** Contable [C] o incontable [U] (sustantivos de comida, etc.). */
+  countability?: 'C' | 'U';
 }
+
+/** Categorías conocidas (autocompletado) + cualquier categoría nueva de futuras unidades. */
+export type VocabCategory =
+  | 'Familia'
+  | 'Escuela'
+  | 'Transporte'
+  | 'Rutinas y Comida'
+  | 'Adjetivos'
+  | 'Adverbios'
+  | 'Demostrativos'
+  | 'Cuantificadores'
+  | 'La Hora'
+  | (string & {});
 
 export interface ReadingPassage {
   id: string;
@@ -134,7 +153,7 @@ export interface PenfriendModel {
 }
 
 // Practice Question Types
-export type QuestionKind = 'error-hunter' | 'word-order' | 'fill-blank' | 'ed-sound';
+export type QuestionKind = 'error-hunter' | 'word-order' | 'fill-blank' | 'ed-sound' | 'classify';
 
 export interface BaseQuestion {
   id: string;
@@ -162,6 +181,8 @@ export interface WordOrderQuestion extends BaseQuestion {
   scrambledTokens: string[];
   correctSentence: string;
   targetTokens: string[];
+  /** Otras oraciones igualmente correctas (p. ej. otro orden válido del adverbio). */
+  acceptedSentences?: string[];
 }
 
 export interface FillBlankQuestion extends BaseQuestion {
@@ -183,11 +204,23 @@ export interface EdSoundQuestion extends BaseQuestion {
   note?: string;
 }
 
+/** Clasificación genérica (p. ej. HOW MANY? vs. HOW MUCH?), definida 100% en datos. */
+export interface ClassifyQuestion extends BaseQuestion {
+  kind: 'classify';
+  categoryLabel: string;
+  /** Palabra o expresión a clasificar (se muestra grande y se puede escuchar). */
+  item: string;
+  itemTranslation?: string;
+  options: Array<{ id: string; label: string; hint?: string }>;
+  correctOptionId: string;
+}
+
 export type PracticeQuestion =
   | ErrorHunterQuestion
   | WordOrderQuestion
   | FillBlankQuestion
-  | EdSoundQuestion;
+  | EdSoundQuestion
+  | ClassifyQuestion;
 
 // Flashcards
 export type FlashcardStatus = 'new' | 'review' | 'mastered';
@@ -228,16 +261,18 @@ export interface UnitDefinition {
   vocabulary?: VocabItem[];
   alphabet?: AlphabetEntry[];
   symbols?: SymbolEntry[];
-  pronounMatrix?: {
-    columns: PronounColumnMeta[];
-    rows: PronounRow[];
-  };
+  pronounMatrix?: PronounMatrixData;
   verbs?: VerbEntry[];
   readings?: ReadingPassage[];
   gappedReading?: GappedReadingData;
   penfriendModel?: PenfriendModel;
   exercises: PracticeQuestion[];
   customFlashcards?: FlashcardDeck[];
+  /**
+   * `false` evita el mazo genérico de vocabulario cuando la unidad define
+   * su propio mazo temático en `customFlashcards` (p. ej. Comida y Bebidas).
+   */
+  generateVocabularyDeck?: boolean;
 }
 
 // Local Persistence
@@ -250,6 +285,7 @@ export interface ChallengeRecord {
 }
 
 export interface PersistedStudyState {
+  schemaVersion?: number;
   currentStreak: number;
   bestStreak: number;
   lastCompletedDate: string | null;

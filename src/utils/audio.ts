@@ -1,7 +1,6 @@
 import { VerbEntry } from '../data/types';
 import { cleanSpeechForm } from '../data/units';
-
-const AUDIO_CACHE_VERSION = 'v2';
+import { AUDIO_CACHE_VERSION } from '../offline/config';
 
 const activeListeners = new Set<(trackKey: string | null) => void>();
 let currentlyPlayingKey: string | null = null;
@@ -13,12 +12,17 @@ function notify(trackKey: string | null): void {
   activeListeners.forEach((cb) => cb(trackKey));
 }
 
-export function subscribeAudio(cb: (trackKey: string | null) => void): () => void {
-  activeListeners.add(cb);
-  cb(currentlyPlayingKey);
+/** Suscripción sin llamada inicial, compatible con `useSyncExternalStore`. */
+export function subscribeAudioStore(onChange: () => void): () => void {
+  const listener = () => onChange();
+  activeListeners.add(listener);
   return () => {
-    activeListeners.delete(cb);
+    activeListeners.delete(listener);
   };
+}
+
+export function getPlayingTrackKey(): string | null {
+  return currentlyPlayingKey;
 }
 
 export function isSpeechSupported(): boolean {
@@ -193,6 +197,19 @@ export function playAudio(text: string, options?: PlayAudioOptions): void {
       triggerFallback();
     });
   }
+}
+
+/**
+ * Reproduce la pista o, si esa misma pista ya está sonando, la detiene.
+ * Evita voces superpuestas: siempre hay una sola instancia de `Audio` activa.
+ */
+export function toggleAudio(text: string, options?: PlayAudioOptions): void {
+  const trackKey = options?.id ?? text.trim();
+  if (currentlyPlayingKey !== null && currentlyPlayingKey === trackKey) {
+    stopAudio();
+    return;
+  }
+  playAudio(text, options);
 }
 
 export function getVerbFormAudio(
