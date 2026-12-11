@@ -406,6 +406,12 @@ async def synthesize_pending(
 
     save_manifest(manifest)
     print(f"Finalizado: {generated} generados, {skipped} omitidos, {len(failed)} errores.")
+    if generated:
+        print(
+            "AVISO: sube AUDIO_CACHE_VERSION en src/offline/config.ts antes de desplegar.\n"
+            "  Los navegadores guardan un año los 404 de /audio/ (Cache-Control immutable),\n"
+            "  así que sin cambiar la versión seguirán usando la voz del sistema."
+        )
     if failed:
         for slug, err in failed[:15]:
             print(f"  [ERROR] {slug}.mp3: {err}", file=sys.stderr)
