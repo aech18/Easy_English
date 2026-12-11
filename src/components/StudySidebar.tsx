@@ -80,10 +80,10 @@ export function StudyNavTree({
                       : 'hover:bg-[var(--bg-inset)]'
                   }`}
                 >
-                  <span className="block font-mono text-[11px] font-semibold uppercase tracking-wide text-[var(--accent-teal)]">
+                  <span className="block font-mono text-xs lg:text-[11px] font-semibold uppercase tracking-wide text-[var(--accent-teal)]">
                     {unit.code}
                   </span>
-                  <span className="block text-sm font-semibold leading-snug text-[var(--text-ink)]">
+                  <span className="block text-lg lg:text-sm font-semibold leading-snug text-[var(--text-ink)]">
                     {unit.shortTitle}
                   </span>
                 </button>
@@ -114,7 +114,7 @@ export function StudyNavTree({
                           type="button"
                           onClick={() => onSelectTarget(topic)}
                           aria-current={active ? 'location' : undefined}
-                          className={`w-full min-h-[40px] pl-3 pr-2.5 py-2 rounded-r-lg text-left text-[13px] leading-snug transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
+                          className={`w-full min-h-[44px] lg:min-h-[40px] pl-3 pr-2.5 py-2 rounded-r-lg text-left text-base lg:text-[13px] leading-snug transition-colors focus-visible:outline-2 focus-visible:outline-[var(--accent-teal)] ${
                             active
                               ? 'bg-[var(--accent-teal-soft)] text-[var(--accent-teal)] font-medium border-l-2 border-[var(--accent-teal)] -ml-px'
                               : 'text-[var(--text-muted)] hover:text-[var(--text-ink)] hover:bg-[var(--bg-inset)]'

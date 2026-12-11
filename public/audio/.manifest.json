@@ -4,9 +4,24 @@
     "text": "A.",
     "voice": "en-US-AndrewNeural"
   },
+  "a-bottle-of-juice": {
+    "rate": "-15%",
+    "text": "A bottle of juice",
+    "voice": "en-US-AndrewNeural"
+  },
+  "a-cup-of-coffee": {
+    "rate": "-15%",
+    "text": "A cup of coffee",
+    "voice": "en-US-AndrewNeural"
+  },
   "a-few-few": {
     "rate": "-15%",
     "text": "A few, Few",
+    "voice": "en-US-AndrewNeural"
+  },
+  "a-glass-of-water": {
+    "rate": "-15%",
+    "text": "A glass of water",
     "voice": "en-US-AndrewNeural"
   },
   "a-little-little": {
@@ -67,6 +82,16 @@
   "any": {
     "rate": "-15%",
     "text": "Any",
+    "voice": "en-US-AndrewNeural"
+  },
+  "apple": {
+    "rate": "-15%",
+    "text": "Apple",
+    "voice": "en-US-AndrewNeural"
+  },
+  "apples": {
+    "rate": "-15%",
+    "text": "apples",
     "voice": "en-US-AndrewNeural"
   },
   "are-you-listening-to-music-at-the-moment": {
@@ -199,6 +224,16 @@
     "text": "Bakery",
     "voice": "en-US-AndrewNeural"
   },
+  "banana": {
+    "rate": "-15%",
+    "text": "Banana",
+    "voice": "en-US-AndrewNeural"
+  },
+  "bananas": {
+    "rate": "-15%",
+    "text": "bananas",
+    "voice": "en-US-AndrewNeural"
+  },
   "be": {
     "rate": "-15%",
     "text": "Be",
@@ -252,6 +287,11 @@
   "become-became-become": {
     "rate": "-15%",
     "text": "Become. Became. Become.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "beef": {
+    "rate": "-15%",
+    "text": "Beef",
     "voice": "en-US-AndrewNeural"
   },
   "been": {
@@ -424,6 +464,11 @@
     "text": "Bound",
     "voice": "en-US-AndrewNeural"
   },
+  "bread": {
+    "rate": "-15%",
+    "text": "Bread",
+    "voice": "en-US-AndrewNeural"
+  },
   "break": {
     "rate": "-15%",
     "text": "Break",
@@ -472,6 +517,11 @@
   "broadcast-broadcast-broadcast": {
     "rate": "-15%",
     "text": "Broadcast. Broadcast. Broadcast.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "broccoli": {
+    "rate": "-15%",
+    "text": "Broccoli",
     "voice": "en-US-AndrewNeural"
   },
   "broke": {
@@ -539,6 +589,11 @@
     "text": "Bus",
     "voice": "en-US-AndrewNeural"
   },
+  "butter": {
+    "rate": "-15%",
+    "text": "Butter",
+    "voice": "en-US-AndrewNeural"
+  },
   "buy": {
     "rate": "-15%",
     "text": "Buy",
@@ -559,6 +614,11 @@
     "text": "See.",
     "voice": "en-US-AndrewNeural"
   },
+  "cake": {
+    "rate": "-15%",
+    "text": "Cake",
+    "voice": "en-US-AndrewNeural"
+  },
   "call-me-later": {
     "rate": "-15%",
     "text": "Call me later.",
@@ -569,9 +629,24 @@
     "text": "Came",
     "voice": "en-US-AndrewNeural"
   },
+  "can-i-have-a-glass-of-water": {
+    "rate": "-15%",
+    "text": "Can I have a glass of water?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "can-i-have-a-glass-of-water-please": {
+    "rate": "-15%",
+    "text": "Can I have a glass of water, please?",
+    "voice": "en-US-AndrewNeural"
+  },
   "car": {
     "rate": "-15%",
     "text": "Car",
+    "voice": "en-US-AndrewNeural"
+  },
+  "carrot": {
+    "rate": "-15%",
+    "text": "Carrot",
     "voice": "en-US-AndrewNeural"
   },
   "cast": {
@@ -617,6 +692,16 @@
   "changed": {
     "rate": "-15%",
     "text": "Changed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cheese": {
+    "rate": "-15%",
+    "text": "Cheese",
+    "voice": "en-US-AndrewNeural"
+  },
+  "chicken": {
+    "rate": "-15%",
+    "text": "Chicken",
     "voice": "en-US-AndrewNeural"
   },
   "child-children": {
@@ -714,6 +799,11 @@
     "text": "Clung",
     "voice": "en-US-AndrewNeural"
   },
+  "coffee": {
+    "rate": "-15%",
+    "text": "Coffee",
+    "voice": "en-US-AndrewNeural"
+  },
   "come": {
     "rate": "-15%",
     "text": "Come",
@@ -762,6 +852,16 @@
   "cooked": {
     "rate": "-15%",
     "text": "Cooked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cookie": {
+    "rate": "-15%",
+    "text": "Cookie",
+    "voice": "en-US-AndrewNeural"
+  },
+  "cookies": {
+    "rate": "-15%",
+    "text": "cookies",
     "voice": "en-US-AndrewNeural"
   },
   "cost": {
@@ -964,6 +1064,16 @@
     "text": "Do. Did. Done.",
     "voice": "en-US-AndrewNeural"
   },
+  "do-you-have-any-orange-juice": {
+    "rate": "-15%",
+    "text": "Do you have any orange juice?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "do-you-like-fish-yes-i-do-no-i-don-t": {
+    "rate": "-15%",
+    "text": "Do you like fish? Yes, I do., No, I don't.",
+    "voice": "en-US-AndrewNeural"
+  },
   "don-t-worry-we-still-have-a-little-time-before-the-bus-leaves": {
     "rate": "-15%",
     "text": "Don't worry, we still have a little time before the bus leaves.",
@@ -1092,6 +1202,16 @@
   "eaten": {
     "rate": "-15%",
     "text": "Eaten",
+    "voice": "en-US-AndrewNeural"
+  },
+  "egg": {
+    "rate": "-15%",
+    "text": "Egg",
+    "voice": "en-US-AndrewNeural"
+  },
+  "eggs": {
+    "rate": "-15%",
+    "text": "eggs",
     "voice": "en-US-AndrewNeural"
   },
   "end": {
@@ -1282,6 +1402,11 @@
   "finished": {
     "rate": "-15%",
     "text": "Finished",
+    "voice": "en-US-AndrewNeural"
+  },
+  "fish": {
+    "rate": "-15%",
+    "text": "Fish",
     "voice": "en-US-AndrewNeural"
   },
   "fled": {
@@ -1524,6 +1649,16 @@
     "text": "Grandmother (Grandma)",
     "voice": "en-US-AndrewNeural"
   },
+  "grapes": {
+    "rate": "-15%",
+    "text": "Grapes",
+    "voice": "en-US-AndrewNeural"
+  },
+  "great-would-you-like-anything-to-drink": {
+    "rate": "-15%",
+    "text": "Great! Would you like anything to drink?",
+    "voice": "en-US-AndrewNeural"
+  },
   "grew": {
     "rate": "-15%",
     "text": "Grew",
@@ -1572,6 +1707,11 @@
   "half-past": {
     "rate": "-15%",
     "text": "Half past",
+    "voice": "en-US-AndrewNeural"
+  },
+  "ham": {
+    "rate": "-15%",
+    "text": "Ham",
     "voice": "en-US-AndrewNeural"
   },
   "hang": {
@@ -1694,6 +1834,11 @@
     "text": "Hello! My name is Marco. I am from Italy. My best friends are Anna and Lucas. We are students at Elm High School. We are not tired today because we are happy to learn!",
     "voice": "en-US-AndrewNeural"
   },
+  "hello-what-would-you-like-to-eat-today": {
+    "rate": "-15%",
+    "text": "Hello! What would you like to eat today?",
+    "voice": "en-US-AndrewNeural"
+  },
   "help": {
     "rate": "-15%",
     "text": "Help",
@@ -1727,6 +1872,11 @@
   "hi-alex-i-saw-your-post-on-the-online-penfriend-board-and-decide-4c466583": {
     "rate": "-15%",
     "text": "Hi Alex, I saw your post on the online penfriend board and decided to write to you right away! My name is Francesca, I'm 24 years old, and I live in Valencia. I work as a language teacher, but in my free time, I love sewing, trying out new recipes, and watching movies with my family. I'm writing to you because I'd love to practice my English with a native speaker and learn more about what everyday life is like in your country. I wonder if you could tell me a bit more about your hobbies? Also...",
+    "voice": "en-US-AndrewNeural"
+  },
+  "hi-i-would-like-some-chicken-and-rice-please": {
+    "rate": "-15%",
+    "text": "Hi! I would like some chicken and rice, please.",
     "voice": "en-US-AndrewNeural"
   },
   "hid": {
@@ -1794,6 +1944,11 @@
     "text": "House",
     "voice": "en-US-AndrewNeural"
   },
+  "how-many-apples-do-you-want": {
+    "rate": "-15%",
+    "text": "How many apples do you want?",
+    "voice": "en-US-AndrewNeural"
+  },
   "how-many-books-did-you-buy-yesterday": {
     "rate": "-15%",
     "text": "How many books did you buy yesterday?",
@@ -1804,9 +1959,24 @@
     "text": "How many brothers do you have?",
     "voice": "en-US-AndrewNeural"
   },
+  "how-many-eggs-do-we-need": {
+    "rate": "-15%",
+    "text": "How many eggs do we need?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "how-many-sandwiches-did-you-eat-yesterday": {
+    "rate": "-15%",
+    "text": "How many sandwiches did you eat yesterday?",
+    "voice": "en-US-AndrewNeural"
+  },
   "how-many-students-are-in-the-classroom": {
     "rate": "-15%",
     "text": "How many students are in the classroom?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "how-much-milk-is-in-the-fridge": {
+    "rate": "-15%",
+    "text": "How much milk is in the fridge?",
     "voice": "en-US-AndrewNeural"
   },
   "how-much-money-do-we-need": {
@@ -1874,6 +2044,21 @@
     "text": "I am ready for the test.",
     "voice": "en-US-AndrewNeural"
   },
+  "i-ate-a-few-cookies-yesterday": {
+    "rate": "-15%",
+    "text": "I ate a few cookies yesterday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-ate-a-few-strawberries-this-morning": {
+    "rate": "-15%",
+    "text": "I ate a few strawberries this morning.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-ate-some-bread-for-breakfast": {
+    "rate": "-15%",
+    "text": "I ate some bread for breakfast.",
+    "voice": "en-US-AndrewNeural"
+  },
   "i-don-t-have-any-money": {
     "rate": "-15%",
     "text": "I don't have any money.",
@@ -1889,6 +2074,11 @@
     "text": "I don't have much time.",
     "voice": "en-US-AndrewNeural"
   },
+  "i-don-t-like-onions": {
+    "rate": "-15%",
+    "text": "I don't like onions.",
+    "voice": "en-US-AndrewNeural"
+  },
   "i-eat-cereal-for-breakfast": {
     "rate": "-15%",
     "text": "I eat cereal for breakfast.",
@@ -1897,6 +2087,11 @@
   "i-eat-cereal-for-breakfast-i-study-english-for-two-hours": {
     "rate": "-15%",
     "text": "I eat cereal for breakfast. I study English for two hours.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-eat-eggs-and-bread-for-breakfast": {
+    "rate": "-15%",
+    "text": "I eat eggs and bread for breakfast.",
     "voice": "en-US-AndrewNeural"
   },
   "i-go-to-school-at-8-o-clock": {
@@ -1912,6 +2107,11 @@
   "i-have-a-few-close-friends": {
     "rate": "-15%",
     "text": "I have a few close friends.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-like-pizza-and-pasta": {
+    "rate": "-15%",
+    "text": "I like pizza and pasta.",
     "voice": "en-US-AndrewNeural"
   },
   "i-like-to-read-a-book-at-night": {
@@ -1952,6 +2152,16 @@
   "i-will-help-you-tomorrow": {
     "rate": "-15%",
     "text": "I will help you tomorrow.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-would-like-some-coffee-please": {
+    "rate": "-15%",
+    "text": "I would like some coffee, please.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "i-would-like-some-rice-and-beef-please": {
+    "rate": "-15%",
+    "text": "I would like some rice and beef, please.",
     "voice": "en-US-AndrewNeural"
   },
   "in-march-in-the-afternoon": {
@@ -2127,6 +2337,11 @@
   "j": {
     "rate": "-15%",
     "text": "Jay.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "juice": {
+    "rate": "-15%",
+    "text": "Juice",
     "voice": "en-US-AndrewNeural"
   },
   "jump": {
@@ -2342,6 +2557,11 @@
   "let-let-let": {
     "rate": "-15%",
     "text": "Let. Let. Let.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "lettuce": {
+    "rate": "-15%",
+    "text": "Lettuce",
     "voice": "en-US-AndrewNeural"
   },
   "lie": {
@@ -2624,6 +2844,11 @@
     "text": "My brother is at home.",
     "voice": "en-US-AndrewNeural"
   },
+  "my-favorite-food-is-chicken": {
+    "rate": "-15%",
+    "text": "My favorite food is chicken.",
+    "voice": "en-US-AndrewNeural"
+  },
   "myself": {
     "rate": "-15%",
     "text": "myself",
@@ -2679,6 +2904,11 @@
     "text": "Niece",
     "voice": "en-US-AndrewNeural"
   },
+  "no-thank-you": {
+    "rate": "-15%",
+    "text": "No, thank you!",
+    "voice": "en-US-AndrewNeural"
+  },
   "noon-midday": {
     "rate": "-15%",
     "text": "Noon, Midday",
@@ -2704,6 +2934,11 @@
     "text": "on Sunday, on Christmas Day",
     "voice": "en-US-AndrewNeural"
   },
+  "onion": {
+    "rate": "-15%",
+    "text": "Onion",
+    "voice": "en-US-AndrewNeural"
+  },
   "open": {
     "rate": "-15%",
     "text": "Open",
@@ -2717,6 +2952,11 @@
   "opened": {
     "rate": "-15%",
     "text": "Opened",
+    "voice": "en-US-AndrewNeural"
+  },
+  "orange": {
+    "rate": "-15%",
+    "text": "Orange",
     "voice": "en-US-AndrewNeural"
   },
   "order": {
@@ -2784,6 +3024,11 @@
     "text": "Parents",
     "voice": "en-US-AndrewNeural"
   },
+  "pasta": {
+    "rate": "-15%",
+    "text": "Pasta",
+    "voice": "en-US-AndrewNeural"
+  },
   "pay": {
     "rate": "-15%",
     "text": "Pay",
@@ -2802,6 +3047,11 @@
   "pencil": {
     "rate": "-15%",
     "text": "Pencil",
+    "voice": "en-US-AndrewNeural"
+  },
+  "pizza": {
+    "rate": "-15%",
+    "text": "Pizza",
     "voice": "en-US-AndrewNeural"
   },
   "plan": {
@@ -2872,6 +3122,11 @@
   "pointed": {
     "rate": "-15%",
     "text": "Pointed",
+    "voice": "en-US-AndrewNeural"
+  },
+  "potato": {
+    "rate": "-15%",
+    "text": "Potato",
     "voice": "en-US-AndrewNeural"
   },
   "practice": {
@@ -3034,6 +3289,11 @@
     "text": "Resisted",
     "voice": "en-US-AndrewNeural"
   },
+  "rice": {
+    "rate": "-15%",
+    "text": "Rice",
+    "voice": "en-US-AndrewNeural"
+  },
   "ridden": {
     "rate": "-15%",
     "text": "Ridden",
@@ -3112,6 +3372,11 @@
   "said": {
     "rate": "-15%",
     "text": "Said",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sandwich": {
+    "rate": "-15%",
+    "text": "Sandwich",
     "voice": "en-US-AndrewNeural"
   },
   "sang": {
@@ -3257,6 +3522,11 @@
   "she-drinks-a-little-water-every-morning": {
     "rate": "-15%",
     "text": "She drinks a little water every morning.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "she-eats-a-few-cookies-as-a-snack": {
+    "rate": "-15%",
+    "text": "She eats a few cookies as a snack.",
     "voice": "en-US-AndrewNeural"
   },
   "she-her-her-hers-herself": {
@@ -3562,6 +3832,16 @@
   "smoked": {
     "rate": "-15%",
     "text": "Smoked",
+    "voice": "en-US-AndrewNeural"
+  },
+  "snack": {
+    "rate": "-15%",
+    "text": "Snack",
+    "voice": "en-US-AndrewNeural"
+  },
+  "soda": {
+    "rate": "-15%",
+    "text": "Soda",
     "voice": "en-US-AndrewNeural"
   },
   "sold": {
@@ -3889,6 +4169,11 @@
     "text": "Stopped",
     "voice": "en-US-AndrewNeural"
   },
+  "strawberry": {
+    "rate": "-15%",
+    "text": "Strawberry",
+    "voice": "en-US-AndrewNeural"
+  },
   "stridden": {
     "rate": "-15%",
     "text": "Stridden",
@@ -3982,6 +4267,11 @@
   "sunk": {
     "rate": "-15%",
     "text": "Sunk",
+    "voice": "en-US-AndrewNeural"
+  },
+  "sure-anything-else": {
+    "rate": "-15%",
+    "text": "Sure! Anything else?",
     "voice": "en-US-AndrewNeural"
   },
   "swam": {
@@ -4134,6 +4424,11 @@
     "text": "Taught",
     "voice": "en-US-AndrewNeural"
   },
+  "tea": {
+    "rate": "-15%",
+    "text": "Tea",
+    "voice": "en-US-AndrewNeural"
+  },
   "teach": {
     "rate": "-15%",
     "text": "Teach",
@@ -4259,6 +4554,21 @@
     "text": "There are two happy girls in the park.",
     "voice": "en-US-AndrewNeural"
   },
+  "there-aren-t-any-cookies-left": {
+    "rate": "-15%",
+    "text": "There aren't any cookies left.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "there-aren-t-many-cookies-left": {
+    "rate": "-15%",
+    "text": "There aren't many cookies left.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "there-is-a-little-milk-in-the-fridge": {
+    "rate": "-15%",
+    "text": "There is a little milk in the fridge.",
+    "voice": "en-US-AndrewNeural"
+  },
   "there-is-little-water-in-the-bottle": {
     "rate": "-15%",
     "text": "There is little water in the bottle.",
@@ -4267,6 +4577,16 @@
   "there-isn-t-any-milk-in-the-fridge": {
     "rate": "-15%",
     "text": "There isn't any milk in the fridge.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "there-isn-t-much-bread-on-the-table": {
+    "rate": "-15%",
+    "text": "There isn't much bread on the table.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "there-isn-t-much-cheese-in-the-fridge": {
+    "rate": "-15%",
+    "text": "There isn't much cheese in the fridge.",
     "voice": "en-US-AndrewNeural"
   },
   "these-books-are-new": {
@@ -4302,6 +4622,11 @@
   "they-didn-t-finish-their-project-late-yesterday": {
     "rate": "-15%",
     "text": "They didn't finish their project late yesterday.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "they-eat-pasta-for-dinner": {
+    "rate": "-15%",
+    "text": "They eat pasta for dinner.",
     "voice": "en-US-AndrewNeural"
   },
   "they-emigrated-to-canada-in-2015-to-seek-new-work-opportunities": {
@@ -4452,6 +4777,11 @@
   "told": {
     "rate": "-15%",
     "text": "Told",
+    "voice": "en-US-AndrewNeural"
+  },
+  "tomato": {
+    "rate": "-15%",
+    "text": "Tomato",
     "voice": "en-US-AndrewNeural"
   },
   "took": {
@@ -4744,6 +5074,16 @@
     "text": "Washed",
     "voice": "en-US-AndrewNeural"
   },
+  "water": {
+    "rate": "-15%",
+    "text": "Water",
+    "voice": "en-US-AndrewNeural"
+  },
+  "watermelon": {
+    "rate": "-15%",
+    "text": "Watermelon",
+    "voice": "en-US-AndrewNeural"
+  },
   "we": {
     "rate": "-15%",
     "text": "We",
@@ -4777,6 +5117,21 @@
   "we-get-presents-on-christmas-day": {
     "rate": "-15%",
     "text": "We get presents on Christmas Day.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-have-a-lot-of-fruit-at-home": {
+    "rate": "-15%",
+    "text": "We have a lot of fruit at home.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-have-chicken-and-rice-for-lunch": {
+    "rate": "-15%",
+    "text": "We have chicken and rice for lunch.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "we-have-chicken-and-rice-for-lunch-at-noon": {
+    "rate": "-15%",
+    "text": "We have chicken and rice for lunch at noon.",
     "voice": "en-US-AndrewNeural"
   },
   "we-met-him-yesterday": {
@@ -4852,6 +5207,21 @@
   "wet-wet-wet": {
     "rate": "-15%",
     "text": "Wet. Wet. Wet.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "what-did-you-drink-yesterday": {
+    "rate": "-15%",
+    "text": "What did you drink yesterday?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "what-did-you-eat-for-breakfast": {
+    "rate": "-15%",
+    "text": "What did you eat for breakfast?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "what-is-your-favorite-food": {
+    "rate": "-15%",
+    "text": "What is your favorite food?",
     "voice": "en-US-AndrewNeural"
   },
   "what-s-the-time": {
@@ -4984,6 +5354,11 @@
     "text": "Would you like some tea?",
     "voice": "en-US-AndrewNeural"
   },
+  "would-you-like-some-tea-or-coffee": {
+    "rate": "-15%",
+    "text": "Would you like some tea or coffee?",
+    "voice": "en-US-AndrewNeural"
+  },
   "wound": {
     "rate": "-15%",
     "text": "Wound",
@@ -5042,6 +5417,21 @@
   "y": {
     "rate": "-15%",
     "text": "Why.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "yes-can-i-have-a-glass-of-juice-please": {
+    "rate": "-15%",
+    "text": "Yes, can I have a glass of juice, please?",
+    "voice": "en-US-AndrewNeural"
+  },
+  "yes-please-no-thank-you": {
+    "rate": "-15%",
+    "text": "Yes, please!, No, thank you.",
+    "voice": "en-US-AndrewNeural"
+  },
+  "yogurt": {
+    "rate": "-15%",
+    "text": "Yogurt",
     "voice": "en-US-AndrewNeural"
   },
   "you": {
